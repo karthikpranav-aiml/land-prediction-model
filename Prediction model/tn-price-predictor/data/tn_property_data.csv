@@ -1,0 +1,2015 @@
+district,area,property_type,land_area_sqft,built_up_sqft,bedrooms,bathrooms,age_years,road_width_ft,near_bus_stand_km,near_school_km,near_hospital_km,price_inr
+Chennai,Tambaram,Land,3572,0,0,0,0,60,2.3,1.5,7.4,27987000
+Coimbatore,RS Puram,Land,3657,0,0,0,0,20,2.0,3.7,5.7,21270000
+Madurai,Thirunagar,Land,1489,0,0,0,0,15,6.1,1.1,4.4,4548000
+Tiruchirappalli,Srirangam,Land,667,0,0,0,0,30,1.0,5.1,6.2,2700000
+Chengalpattu,Chengalpattu Town,Land,4799,0,0,0,0,24,6.7,3.8,8.7,15502000
+Kanchipuram,Kanchipuram Town,House,1521,1242,2,2,5,24,7.9,5.2,8.7,6901000
+Thiruvallur,Ambattur,House,1086,1482,3,3,12,60,7.5,4.0,6.2,7127000
+Salem,Attur,Land,630,0,0,0,0,24,6.8,4.7,2.5,1370000
+Tiruppur,Avinashi Road,Land,2467,0,0,0,0,40,7.0,2.0,6.7,8578000
+Erode,Brough Road,Land,4852,0,0,0,0,40,4.4,4.5,4.5,16784000
+Vellore,Gandhi Nagar,House,1058,769,1,1,19,15,6.1,5.2,1.8,4399000
+The Nilgiris,Kotagiri,Apartment,537,1358,3,3,3,15,5.5,0.9,8.9,4332000
+Thanjavur,New Bus Stand,House,1079,1778,3,3,9,60,7.0,1.7,5.2,6442000
+Tirunelveli,Vannarpettai,Land,632,0,0,0,0,20,4.4,4.7,5.4,1746000
+Tuticorin,Millerpuram,Apartment,336,820,2,2,2,24,2.1,1.6,5.8,3426000
+Krishnagiri,Bagalur Road,Land,4858,0,0,0,0,30,7.6,1.2,5.4,15135000
+Kanniyakumari,Vadasery,House,1865,1296,2,2,10,30,8.0,4.0,4.5,6868000
+Dindigul,Palani,House,834,581,1,1,21,15,0.8,3.9,2.5,2487000
+Karur,Vengamedu,House,1498,1171,2,2,11,40,4.7,1.6,4.9,5426000
+Namakkal,Paramathi Velur,Apartment,650,1853,4,4,3,15,5.5,5.9,1.3,4031000
+Cuddalore,Neyveli,House,863,1417,3,3,3,20,3.5,1.8,2.7,4165000
+Ranipet,Ranipet SIPCOT,Apartment,573,1767,4,4,0,20,1.5,3.0,2.4,7048000
+Villupuram,Gingee,Apartment,715,2179,4,4,6,30,2.4,4.2,7.4,5297000
+Tiruvannamalai,Girivalam Path,House,1790,1345,2,2,27,15,0.6,3.0,9.2,4929000
+Pudukkottai,Pudukkottai Town,House,1760,1291,2,2,18,20,3.3,5.7,5.8,4659000
+Sivaganga,Devakottai,Apartment,414,1045,2,2,14,20,5.4,2.0,2.9,2206000
+Virudhunagar,Sivakasi,Land,1279,0,0,0,0,40,8.0,6.0,1.0,2522000
+Theni,Bodinayakanur,Apartment,598,1338,3,3,20,20,3.1,1.1,8.4,2640000
+Tenkasi,Sankarankovil,Apartment,346,905,2,2,8,15,7.5,1.0,1.4,1947000
+Ramanathapuram,Rameswaram,House,1163,854,2,2,8,20,5.6,5.1,5.2,3043000
+Nagapattinam,Kilvelur,Apartment,551,1831,4,4,2,60,7.8,1.1,4.6,4986000
+Mayiladuthurai,Sirkazhi,House,1243,2011,4,4,27,24,4.7,1.1,1.5,3852000
+Thiruvarur,Thiruthuraipoondi,Land,2389,0,0,0,0,20,5.4,2.3,5.7,2927000
+Ariyalur,Jayankondam,Apartment,685,1560,3,3,21,20,7.1,0.3,7.4,2904000
+Perambalur,Kunnam,Land,1201,0,0,0,0,60,1.0,5.3,8.6,1600000
+Dharmapuri,Pennagaram,Land,1467,0,0,0,0,20,1.9,4.0,4.2,1745000
+Kallakurichi,Sankarapuram,House,779,1094,2,2,18,40,3.3,5.9,5.5,2523000
+Tirupathur,Vaniyambadi,Land,4880,0,0,0,0,40,3.6,4.4,3.3,8142000
+Chennai,OMR Sholinganallur,Land,3600,0,0,0,0,15,5.7,0.2,9.3,29034000
+Coimbatore,RS Puram,Apartment,458,1324,3,3,13,24,5.1,4.0,1.5,6435000
+Madurai,Teppakulam,House,1095,831,2,2,0,20,3.5,5.7,6.9,6263000
+Tiruchirappalli,Cantonment,House,2404,1944,4,4,30,40,4.9,2.1,4.6,13855000
+Chengalpattu,Guduvanchery,House,3010,4183,6,6,6,24,4.2,3.9,3.6,18537000
+Kanchipuram,Kanchipuram Town,Land,4799,0,0,0,0,30,5.0,4.7,4.7,16952000
+Thiruvallur,Thiruvallur Town,House,2977,4130,6,6,25,20,1.4,4.2,9.0,14368000
+Salem,Attur,House,3068,5200,6,6,19,40,2.1,5.1,4.7,14654000
+Tiruppur,Dharapuram Road,House,1490,2219,4,4,8,60,7.2,2.7,9.1,7993000
+Erode,Thindal,Apartment,439,1290,3,3,10,40,4.0,1.6,4.6,4878000
+Vellore,Katpadi,Land,2454,0,0,0,0,20,3.2,1.1,2.4,8093000
+The Nilgiris,Gudalur,House,2355,3782,6,6,12,20,6.7,2.5,7.8,11033000
+Thanjavur,Kumbakonam,Land,3606,0,0,0,0,30,6.9,5.7,4.4,8757000
+Tirunelveli,Melapalayam,House,2392,3989,6,6,19,15,3.2,4.1,8.0,10696000
+Tuticorin,Kovilpatti,House,1496,1085,2,2,6,60,0.4,3.9,1.6,5392000
+Krishnagiri,Krishnagiri Town,Apartment,263,870,2,2,17,30,2.4,5.7,4.4,2090000
+Kanniyakumari,Marthandam,Land,1201,0,0,0,0,15,6.3,4.0,7.6,2806000
+Dindigul,Palani,Land,1544,0,0,0,0,30,5.4,3.5,2.4,3088000
+Karur,Thanthonimalai,Apartment,535,1333,3,3,12,20,7.7,0.8,0.5,3928000
+Namakkal,Tiruchengode,Land,1480,0,0,0,0,60,6.7,1.6,7.1,3595000
+Cuddalore,Manjakuppam,Land,657,0,0,0,0,30,5.4,0.6,6.6,1540000
+Ranipet,Ranipet SIPCOT,House,1495,2520,5,5,8,24,5.2,5.0,7.2,7295000
+Villupuram,Vikravandi,House,821,1147,2,2,14,60,4.8,2.1,2.7,3153000
+Tiruvannamalai,Arni,Land,1537,0,0,0,0,30,6.8,1.3,2.4,2420000
+Pudukkottai,Aranthangi,House,1592,2509,5,5,20,40,7.6,0.7,7.3,5636000
+Sivaganga,Manamadurai,Apartment,582,1520,3,3,11,15,2.5,2.5,2.7,3123000
+Virudhunagar,Rajapalayam,House,1030,779,1,1,24,30,2.3,1.7,1.5,2904000
+Theni,Periyakulam,Land,4822,0,0,0,0,30,2.4,3.6,7.7,8205000
+Tenkasi,Courtallam,Land,1461,0,0,0,0,24,1.6,0.3,5.5,3136000
+Ramanathapuram,Paramakudi,House,896,668,1,1,10,20,5.2,4.6,1.3,2191000
+Nagapattinam,Nagapattinam Town,Land,4763,0,0,0,0,30,1.1,0.6,5.1,8271000
+Mayiladuthurai,Kuthalam,Land,4807,0,0,0,0,20,1.1,4.6,6.2,6276000
+Thiruvarur,Nannilam,House,1765,1408,3,3,30,30,2.5,3.6,4.5,3597000
+Ariyalur,Jayankondam,Land,654,0,0,0,0,15,1.4,1.2,1.0,794000
+Perambalur,Alathur,Land,809,0,0,0,0,20,2.4,1.8,8.6,896000
+Dharmapuri,Harur,House,968,782,1,1,19,40,2.0,1.1,2.9,2557000
+Kallakurichi,Sankarapuram,House,1888,1257,2,2,1,30,5.6,4.3,9.4,4572000
+Tirupathur,Vaniyambadi,House,1900,3229,6,6,21,15,0.9,5.8,8.4,7289000
+Chennai,OMR Sholinganallur,Land,1099,0,0,0,0,20,3.9,4.0,9.2,9030000
+Coimbatore,Gandhipuram,Apartment,362,1002,2,2,15,30,2.9,2.1,6.8,4127000
+Madurai,Mattuthavani,Apartment,327,908,2,2,16,40,0.5,0.7,2.7,3584000
+Tiruchirappalli,Thillai Nagar,House,1877,1505,3,3,6,40,3.8,0.5,5.3,11909000
+Chengalpattu,Guduvanchery,Apartment,388,1200,2,2,17,30,7.1,3.0,0.6,3687000
+Kanchipuram,Walajabad,Land,3024,0,0,0,0,15,3.8,0.9,8.4,7786000
+Thiruvallur,Poonamallee,House,1498,2251,4,4,28,30,7.8,1.6,5.6,7880000
+Salem,Fairlands,Land,622,0,0,0,0,30,2.9,4.8,2.9,2646000
+Tiruppur,Kangeyam,House,1235,936,2,2,14,60,4.0,1.1,5.5,4814000
+Erode,Brough Road,Apartment,267,650,1,1,22,20,4.7,1.6,7.8,2002000
+Vellore,Bagayam,House,782,600,1,1,27,60,6.4,4.0,1.8,2711000
+The Nilgiris,Gudalur,Land,969,0,0,0,0,30,0.3,1.0,8.7,2308000
+Thanjavur,Kumbakonam,Land,3647,0,0,0,0,60,3.3,0.7,3.5,11792000
+Tirunelveli,Tirunelveli Town,Apartment,531,1289,3,3,13,15,5.0,1.6,6.9,3730000
+Tuticorin,Millerpuram,House,825,607,1,1,7,60,2.5,0.4,3.4,3764000
+Krishnagiri,Bagalur Road,Land,3099,0,0,0,0,15,5.0,2.4,6.9,8364000
+Kanniyakumari,Kanyakumari Town,House,1289,951,2,2,11,30,2.2,0.3,8.1,5620000
+Dindigul,Kodaikanal,House,1573,1142,2,2,11,30,5.6,2.8,3.2,6080000
+Karur,Karur Town,Land,677,0,0,0,0,60,3.3,0.2,8.7,1996000
+Namakkal,Rasipuram,Apartment,556,1346,3,3,21,20,4.9,2.2,6.5,2770000
+Cuddalore,Neyveli,House,1843,2462,4,4,9,60,5.2,2.0,4.6,8184000
+Ranipet,Arakkonam,Land,3619,0,0,0,0,20,6.3,5.3,3.8,6501000
+Villupuram,Gingee,Apartment,386,869,2,2,4,30,7.7,1.9,8.7,1973000
+Tiruvannamalai,Tiruvannamalai Town,Apartment,615,1471,3,3,0,60,5.5,2.5,8.5,5081000
+Pudukkottai,Pudukkottai Town,House,2445,1703,3,3,0,60,6.0,1.7,4.0,8080000
+Sivaganga,Devakottai,Apartment,485,1343,3,3,4,20,5.3,3.9,4.8,3108000
+Virudhunagar,Sivakasi,Land,2466,0,0,0,0,30,1.1,1.6,5.5,5329000
+Theni,Cumbum,House,1554,2194,4,4,22,60,1.4,2.6,1.3,5343000
+Tenkasi,Kadayanallur,House,1841,1298,2,2,30,20,6.9,0.8,7.0,3382000
+Ramanathapuram,Mudukulathur,Land,1812,0,0,0,0,20,5.2,3.7,0.5,2124000
+Nagapattinam,Velankanni,Land,1787,0,0,0,0,40,1.8,1.5,8.7,3463000
+Mayiladuthurai,Mayiladuthurai Town,Land,756,0,0,0,0,20,7.9,3.3,8.0,1103000
+Thiruvarur,Thiruthuraipoondi,Apartment,382,1054,2,2,3,20,4.8,0.3,2.9,2643000
+Ariyalur,Udayarpalayam,House,1761,2929,5,5,21,24,4.2,0.8,5.2,5297000
+Perambalur,Alathur,House,2377,1977,4,4,2,15,0.7,3.0,4.2,6454000
+Dharmapuri,Palacode,House,2433,1872,3,3,9,15,1.2,3.8,6.0,5999000
+Kallakurichi,Chinnasalem,Land,3605,0,0,0,0,60,1.1,4.0,8.8,4980000
+Tirupathur,Ambur,House,1215,826,2,2,29,30,3.3,4.4,3.3,2975000
+Chennai,T. Nagar,Apartment,318,1031,2,2,17,15,3.6,4.5,3.9,7607000
+Coimbatore,Pollachi Road,Land,623,0,0,0,0,24,7.0,5.7,4.4,1956000
+Madurai,Teppakulam,Land,839,0,0,0,0,40,1.9,4.0,2.5,4352000
+Tiruchirappalli,Srirangam,Land,4892,0,0,0,0,24,4.7,4.9,8.5,16800000
+Chengalpattu,Mahindra World City,Land,596,0,0,0,0,24,5.7,2.0,3.6,2577000
+Kanchipuram,Walajabad,Land,1246,0,0,0,0,60,5.1,0.4,7.5,3753000
+Thiruvallur,Poonamallee,Land,763,0,0,0,0,24,5.8,4.7,5.8,2697000
+Salem,Attur,Land,3056,0,0,0,0,15,2.3,4.0,5.0,6678000
+Tiruppur,Kangeyam,Land,3628,0,0,0,0,30,1.1,4.1,6.1,7765000
+Erode,Gobichettipalayam,Apartment,357,1057,2,2,10,15,0.3,1.9,2.3,2731000
+Vellore,Bagayam,House,1840,1513,3,3,1,20,1.2,3.3,2.5,7660000
+The Nilgiris,Gudalur,Apartment,570,1797,4,4,0,24,4.7,3.5,7.2,5043000
+Thanjavur,New Bus Stand,Apartment,596,1773,4,4,18,40,3.8,4.2,3.8,5326000
+Tirunelveli,Palayamkottai,House,880,665,1,1,6,24,6.0,1.5,7.9,3919000
+Tuticorin,harbour Bypass,House,994,797,1,1,20,60,6.6,1.6,1.7,3544000
+Krishnagiri,Denkanikottai,House,1832,2841,5,5,4,40,6.1,2.8,9.3,8652000
+Kanniyakumari,Kanyakumari Town,House,829,545,1,1,11,24,6.4,3.6,3.7,3225000
+Dindigul,Dindigul Town,House,1760,1429,3,3,20,15,5.0,3.1,4.8,5411000
+Karur,Kulithalai,House,2371,1622,3,3,7,15,3.7,4.9,8.4,6526000
+Namakkal,Paramathi Velur,House,1536,2028,4,4,20,40,1.4,2.4,3.0,5481000
+Cuddalore,Manjakuppam,Land,4788,0,0,0,0,40,5.5,1.8,7.3,10788000
+Ranipet,Arcot,Apartment,325,849,2,2,20,24,7.7,4.3,4.1,1781000
+Villupuram,Tindivanam,House,2458,1606,3,3,9,60,8.0,5.5,1.2,6746000
+Tiruvannamalai,Tiruvannamalai Town,Land,1475,0,0,0,0,30,1.7,6.0,1.8,2865000
+Pudukkottai,Pudukkottai Town,House,2992,3941,6,6,11,40,1.2,2.4,1.9,12258000
+Sivaganga,Sivaganga Town,Apartment,511,1149,2,2,15,40,2.4,4.5,4.7,3077000
+Virudhunagar,Virudhunagar Town,House,1578,1330,2,2,26,40,7.9,2.9,3.0,4194000
+Theni,Periyakulam,Apartment,384,901,2,2,3,15,5.2,5.3,5.7,2239000
+Tenkasi,Courtallam,Land,1265,0,0,0,0,40,1.3,2.7,9.5,2718000
+Ramanathapuram,Ramanathapuram Town,House,1207,1009,2,2,26,30,4.1,1.6,9.9,3111000
+Nagapattinam,Kilvelur,Apartment,428,1057,2,2,14,20,0.5,5.5,4.9,2100000
+Mayiladuthurai,Mayiladuthurai Town,Land,3658,0,0,0,0,20,6.7,3.4,7.4,5460000
+Thiruvarur,Thiruthuraipoondi,Land,2966,0,0,0,0,15,0.6,2.6,8.0,3403000
+Ariyalur,Udayarpalayam,House,1259,907,2,2,18,15,5.1,3.5,7.3,2257000
+Perambalur,Perambalur Town,House,1891,1559,3,3,1,24,0.7,3.3,5.2,5814000
+Dharmapuri,Palacode,Land,898,0,0,0,0,15,3.0,0.6,2.6,1181000
+Kallakurichi,Sankarapuram,Land,3072,0,0,0,0,24,4.5,4.9,2.0,3557000
+Tirupathur,Ambur,Land,630,0,0,0,0,30,0.5,1.4,8.0,1213000
+Chennai,OMR Sholinganallur,House,1241,1637,3,3,20,40,3.9,0.4,6.6,14426000
+Coimbatore,RS Puram,Apartment,804,1803,4,4,15,30,7.1,4.5,9.0,8155000
+Madurai,Teppakulam,Apartment,825,1837,4,4,5,40,2.3,0.7,4.4,9296000
+Tiruchirappalli,Srirangam,Land,2392,0,0,0,0,24,5.4,2.0,6.1,9284000
+Chengalpattu,Mahindra World City,House,1164,905,2,2,11,60,7.0,2.2,10.0,6680000
+Kanchipuram,Sriperumbudur,Apartment,324,968,2,2,20,20,6.8,4.1,4.6,2894000
+Thiruvallur,Thiruvallur Town,Apartment,628,1516,3,3,18,15,4.9,4.1,9.5,3367000
+Salem,Hasthampatti,House,1077,896,2,2,3,60,2.4,5.8,0.6,6248000
+Tiruppur,Palladam Road,House,1501,1231,2,2,14,20,8.0,1.9,9.2,5397000
+Erode,Gobichettipalayam,Apartment,335,880,2,2,9,60,7.7,5.9,6.8,2465000
+Vellore,Gandhi Nagar,Apartment,356,1173,2,2,17,40,1.9,5.9,8.0,3907000
+The Nilgiris,Gudalur,Apartment,754,1851,4,4,16,40,1.2,5.3,0.9,4397000
+Thanjavur,Pattukkottai,Apartment,848,2247,4,4,4,15,1.2,2.0,1.0,6549000
+Tirunelveli,Vannarpettai,Apartment,282,876,2,2,5,20,3.6,5.5,0.8,3153000
+Tuticorin,Bryant Nagar,Land,3620,0,0,0,0,40,7.2,5.1,2.7,8925000
+Krishnagiri,Krishnagiri Town,House,993,1577,3,3,19,15,4.1,1.2,9.4,4330000
+Kanniyakumari,Nagercoil,Apartment,445,1343,3,3,18,15,0.8,5.7,7.8,4085000
+Dindigul,Dindigul Town,House,1053,699,1,1,1,60,4.5,3.9,3.2,3867000
+Karur,Kulithalai,House,1238,1674,3,3,11,20,2.9,1.0,8.7,4695000
+Namakkal,Namakkal Town,Land,624,0,0,0,0,30,1.2,2.8,1.7,1620000
+Cuddalore,Panruti,Land,1190,0,0,0,0,20,6.5,5.6,7.3,1686000
+Ranipet,Arakkonam,House,1511,1088,2,2,1,24,4.1,0.7,4.1,4805000
+Villupuram,Vikravandi,Land,1853,0,0,0,0,15,6.8,2.7,8.9,2435000
+Tiruvannamalai,Arni,Land,3665,0,0,0,0,40,1.7,3.4,1.0,6809000
+Pudukkottai,Aranthangi,Apartment,757,1807,4,4,10,40,5.5,0.9,9.8,4334000
+Sivaganga,Devakottai,Apartment,255,627,1,1,15,20,4.9,2.5,0.7,1361000
+Virudhunagar,Virudhunagar Town,House,1526,1146,2,2,16,40,1.3,5.6,3.4,4629000
+Theni,Bodinayakanur,House,1828,2906,5,5,22,15,3.1,4.1,9.8,6213000
+Tenkasi,Kadayanallur,Land,699,0,0,0,0,60,6.3,4.7,5.9,976000
+Ramanathapuram,Mudukulathur,Land,1154,0,0,0,0,60,2.1,3.5,7.1,1473000
+Nagapattinam,Vedaranyam,Land,2965,0,0,0,0,60,1.8,3.1,6.2,4103000
+Mayiladuthurai,Sirkazhi,House,1586,1143,2,2,24,60,3.9,2.4,9.6,4124000
+Thiruvarur,Thiruthuraipoondi,House,1223,1927,4,4,15,20,7.7,1.8,3.2,4072000
+Ariyalur,Sendurai,House,1551,2608,5,5,25,60,2.3,0.9,6.9,4524000
+Perambalur,Perambalur Town,Land,3004,0,0,0,0,60,0.8,5.6,6.7,4827000
+Dharmapuri,Palacode,Apartment,350,1141,2,2,16,60,2.3,0.8,7.5,2552000
+Kallakurichi,Ulundurpet,Land,951,0,0,0,0,30,2.8,2.9,6.9,1458000
+Tirupathur,Ambur,House,1223,1017,2,2,2,30,3.9,1.4,9.6,4030000
+Chennai,Adyar,House,1495,1965,4,4,26,60,6.8,0.4,9.2,22750000
+Coimbatore,Gandhipuram,Land,626,0,0,0,0,60,7.7,5.6,8.8,3270000
+Madurai,Anna Nagar,Apartment,931,2177,4,4,14,24,2.4,5.9,5.6,8808000
+Tiruchirappalli,Thillai Nagar,Land,1825,0,0,0,0,60,3.8,1.7,2.1,10070000
+Chengalpattu,Guduvanchery,Land,852,0,0,0,0,60,7.2,5.0,5.3,3507000
+Kanchipuram,Sriperumbudur,Apartment,482,1167,2,2,10,30,2.7,1.6,2.8,4790000
+Thiruvallur,Gummidipoondi,Land,3028,0,0,0,0,60,3.0,1.6,6.8,8237000
+Salem,Attur,Apartment,512,1307,3,3,7,60,6.2,4.2,6.5,3745000
+Tiruppur,Dharapuram Road,Land,3087,0,0,0,0,60,7.9,2.4,7.1,8314000
+Erode,Brough Road,Apartment,903,2227,4,4,2,60,6.1,5.3,1.1,11191000
+Vellore,Katpadi,Land,1033,0,0,0,0,40,7.2,1.4,5.5,3583000
+The Nilgiris,Gudalur,Land,2964,0,0,0,0,20,5.8,3.0,9.0,6051000
+Thanjavur,Pattukkottai,House,851,553,1,1,6,15,4.6,4.1,3.3,2615000
+Tirunelveli,Palayamkottai,House,870,636,1,1,24,60,0.7,6.0,9.4,3572000
+Tuticorin,Kovilpatti,House,888,729,1,1,3,30,3.7,5.5,4.0,2944000
+Krishnagiri,Denkanikottai,House,1268,1924,3,3,17,60,7.8,5.0,7.6,5164000
+Kanniyakumari,Vadasery,Land,758,0,0,0,0,24,1.4,1.3,8.8,2324000
+Dindigul,Oddanchatram,House,1462,963,2,2,14,15,2.1,0.6,6.1,3623000
+Karur,Vengamedu,Apartment,597,1533,3,3,21,15,1.3,6.0,2.6,3881000
+Namakkal,Tiruchengode,Land,1465,0,0,0,0,20,7.9,3.2,4.3,2928000
+Cuddalore,Neyveli,House,2447,3493,6,6,13,30,4.5,0.5,3.6,10488000
+Ranipet,Walajapet,House,2386,3974,6,6,17,40,3.9,5.1,3.2,9684000
+Villupuram,Vikravandi,House,865,1156,2,2,23,20,3.2,1.7,3.5,2821000
+Tiruvannamalai,Girivalam Path,Land,4893,0,0,0,0,60,4.9,0.4,1.0,11846000
+Pudukkottai,Alangudi,Apartment,382,1204,2,2,15,24,2.6,5.5,2.4,2612000
+Sivaganga,Sivaganga Town,House,1841,1329,2,2,28,20,4.5,4.7,4.0,4159000
+Virudhunagar,Sivakasi,Apartment,543,1500,3,3,18,60,3.9,5.1,9.2,4650000
+Theni,Periyakulam,Land,1000,0,0,0,0,40,7.5,3.6,4.4,1552000
+Tenkasi,Kadayanallur,House,1275,1984,4,4,15,20,4.1,4.0,6.9,4425000
+Ramanathapuram,Paramakudi,Land,684,0,0,0,0,60,4.5,1.3,8.9,1007000
+Nagapattinam,Nagapattinam Town,Apartment,453,1118,2,2,0,60,0.6,0.2,1.6,4486000
+Mayiladuthurai,Tarangambadi,House,2474,1871,3,3,13,40,5.2,5.6,9.2,5684000
+Thiruvarur,Thiruthuraipoondi,House,2995,2004,4,4,4,24,0.3,4.9,6.8,7009000
+Ariyalur,Sendurai,Apartment,751,2232,4,4,22,24,6.4,0.7,9.6,3221000
+Perambalur,Perambalur Town,House,1871,1219,2,2,5,60,6.1,0.7,4.0,4927000
+Dharmapuri,Pennagaram,House,1760,1461,3,3,22,24,4.6,5.2,1.2,3915000
+Kallakurichi,Chinnasalem,Land,595,0,0,0,0,15,5.5,1.8,5.6,717000
+Tirupathur,Vaniyambadi,Land,2369,0,0,0,0,20,4.8,4.6,7.2,3533000
+Chennai,OMR Sholinganallur,Land,970,0,0,0,0,30,5.5,3.3,4.0,8594000
+Coimbatore,Peelamedu,Land,4851,0,0,0,0,30,2.0,0.6,6.2,26903000
+Madurai,Teppakulam,Land,3646,0,0,0,0,24,6.3,2.8,2.5,15982000
+Tiruchirappalli,Woraiyur,House,771,559,1,1,25,15,6.2,1.9,2.7,3228000
+Chengalpattu,Chengalpattu Town,Land,1476,0,0,0,0,15,0.9,5.7,4.6,4780000
+Kanchipuram,Sriperumbudur,House,1291,993,2,2,10,40,4.5,2.6,0.6,7401000
+Thiruvallur,Avadi,Land,1296,0,0,0,0,30,6.3,4.4,5.7,4685000
+Salem,Ammapet,Land,2420,0,0,0,0,24,2.5,3.1,0.9,7366000
+Tiruppur,Dharapuram Road,Apartment,369,1168,2,2,9,24,2.2,1.6,6.4,3048000
+Erode,Gobichettipalayam,Land,2384,0,0,0,0,40,3.2,5.2,4.6,5626000
+Vellore,Gudiyatham,Apartment,614,1497,3,3,20,20,3.9,1.2,4.2,2829000
+The Nilgiris,Coonoor,Land,4801,0,0,0,0,24,6.6,2.5,1.4,17188000
+Thanjavur,New Bus Stand,House,1062,1733,3,3,2,40,0.4,4.4,9.4,6586000
+Tirunelveli,Tirunelveli Town,House,2458,3268,6,6,19,20,5.1,1.6,6.7,10499000
+Tuticorin,Kovilpatti,House,2487,2071,4,4,3,60,3.5,0.4,9.7,9547000
+Krishnagiri,Krishnagiri Town,Land,2434,0,0,0,0,40,0.5,5.9,6.9,6570000
+Kanniyakumari,Kanyakumari Town,Land,4897,0,0,0,0,15,2.2,3.2,5.3,12852000
+Dindigul,Kodaikanal,House,873,640,1,1,30,60,4.8,3.1,3.6,3111000
+Karur,Vengamedu,Land,2974,0,0,0,0,24,3.8,1.4,5.0,6756000
+Namakkal,Paramathi Velur,Land,1777,0,0,0,0,24,0.5,4.3,0.5,3052000
+Cuddalore,Neyveli,Apartment,608,1819,4,4,12,60,2.1,1.2,1.9,6382000
+Ranipet,Arcot,House,1559,1233,2,2,6,30,3.3,4.5,8.9,4719000
+Villupuram,Villupuram Town,House,1275,991,2,2,19,40,1.7,2.1,4.7,3842000
+Tiruvannamalai,Arni,House,2426,3726,6,6,21,24,2.9,2.9,2.0,8359000
+Pudukkottai,Pudukkottai Town,Land,2385,0,0,0,0,15,1.6,4.2,5.3,4044000
+Sivaganga,Manamadurai,Land,1092,0,0,0,0,60,4.4,5.5,9.3,1413000
+Virudhunagar,Rajapalayam,Land,674,0,0,0,0,24,6.8,3.8,8.7,1006000
+Theni,Cumbum,Apartment,722,2222,4,4,18,40,5.3,2.6,5.1,4297000
+Tenkasi,Courtallam,Land,4876,0,0,0,0,24,2.0,1.9,7.9,9556000
+Ramanathapuram,Ramanathapuram Town,House,2960,4370,6,6,6,24,6.2,5.0,3.9,12660000
+Nagapattinam,Nagapattinam Town,House,1517,1233,2,2,14,60,6.1,1.9,10.0,4698000
+Mayiladuthurai,Mayiladuthurai Town,Apartment,698,1781,4,4,6,20,1.8,4.5,7.0,5480000
+Thiruvarur,Thiruvarur Town,House,2424,1705,3,3,27,40,2.4,3.3,3.4,5966000
+Ariyalur,Ariyalur Town,Land,983,0,0,0,0,30,7.4,6.0,8.7,1150000
+Perambalur,Veppanthattai,Apartment,664,1808,4,4,20,60,3.3,1.0,6.4,3660000
+Dharmapuri,Dharmapuri Town,House,1533,1262,2,2,27,60,2.4,5.6,3.9,4301000
+Kallakurichi,Chinnasalem,House,1059,1586,3,3,10,60,3.0,0.6,5.5,4188000
+Tirupathur,Vaniyambadi,House,2362,1831,3,3,26,20,4.6,3.0,3.6,5796000
+Chennai,T. Nagar,Apartment,522,1198,2,2,20,20,3.6,0.2,9.6,8244000
+Coimbatore,Peelamedu,Land,963,0,0,0,0,24,2.2,2.4,9.1,4657000
+Madurai,Teppakulam,House,1072,824,1,1,16,20,3.5,0.7,1.2,6465000
+Tiruchirappalli,Thillai Nagar,Land,1072,0,0,0,0,24,6.6,5.9,4.4,4347000
+Chengalpattu,Chengalpattu Town,Land,2384,0,0,0,0,15,1.0,2.3,3.2,8582000
+Kanchipuram,Sriperumbudur,Land,1188,0,0,0,0,40,0.3,4.0,4.6,5288000
+Thiruvallur,Gummidipoondi,House,1848,1359,2,2,25,20,0.9,0.8,7.6,6055000
+Salem,Hasthampatti,House,2956,4621,6,6,9,20,4.5,3.7,6.2,17841000
+Tiruppur,Kangeyam,House,3011,2025,4,4,15,60,3.3,3.9,7.9,10571000
+Erode,Perundurai Road,House,3095,2349,4,4,5,15,7.9,5.6,1.6,13803000
+Vellore,Katpadi,Land,2479,0,0,0,0,15,0.3,1.5,9.2,7843000
+The Nilgiris,Gudalur,House,1171,880,2,2,6,30,0.8,3.3,6.3,4637000
+Thanjavur,New Bus Stand,House,2366,1744,3,3,30,30,4.8,4.6,6.6,8306000
+Tirunelveli,Palayamkottai,Land,980,0,0,0,0,30,1.1,3.8,0.8,3056000
+Tuticorin,Bryant Nagar,House,3016,2036,4,4,24,20,4.1,2.2,5.3,10541000
+Krishnagiri,Hosur,Apartment,602,1351,3,3,20,15,2.8,2.7,5.4,4179000
+Kanniyakumari,Kanyakumari Town,House,1176,1845,3,3,3,15,4.1,3.5,3.9,6409000
+Dindigul,Dindigul Town,Land,995,0,0,0,0,15,2.1,2.9,4.0,2346000
+Karur,Thanthonimalai,House,1531,1018,2,2,11,60,6.0,2.6,3.4,5437000
+Namakkal,Namakkal Town,Land,3022,0,0,0,0,40,7.9,5.7,1.0,7028000
+Cuddalore,Chidambaram,Land,1512,0,0,0,0,40,3.8,2.3,3.1,3206000
+Ranipet,Arakkonam,Apartment,422,960,2,2,0,20,5.9,3.4,8.0,2716000
+Villupuram,Gingee,House,2446,3891,6,6,3,60,7.0,5.7,0.3,10293000
+Tiruvannamalai,Tiruvannamalai Town,House,809,1219,2,2,22,15,7.8,1.0,3.0,3046000
+Pudukkottai,Iluppur,Apartment,687,1769,4,4,1,15,4.7,3.1,6.5,3714000
+Sivaganga,Sivaganga Town,Land,1831,0,0,0,0,24,6.8,5.6,4.1,2654000
+Virudhunagar,Virudhunagar Town,Land,792,0,0,0,0,20,1.3,4.7,1.4,1458000
+Theni,Bodinayakanur,House,1517,2026,4,4,25,40,3.0,4.7,4.7,4839000
+Tenkasi,Tenkasi Town,Land,2481,0,0,0,0,24,1.4,4.3,9.7,4078000
+Ramanathapuram,Paramakudi,Land,3613,0,0,0,0,20,0.4,2.5,4.7,5006000
+Nagapattinam,Nagapattinam Town,Apartment,371,1126,2,2,12,20,1.1,0.6,7.9,3091000
+Mayiladuthurai,Mayiladuthurai Town,House,1063,1421,3,3,27,24,7.4,0.6,10.0,3341000
+Thiruvarur,Thiruthuraipoondi,Land,2477,0,0,0,0,30,0.6,5.6,4.5,2986000
+Ariyalur,Udayarpalayam,Land,958,0,0,0,0,20,7.3,1.8,4.6,854000
+Perambalur,Kunnam,House,1248,860,2,2,28,30,3.4,3.4,0.9,2471000
+Dharmapuri,Harur,House,1272,950,2,2,29,40,6.4,5.9,7.9,2604000
+Kallakurichi,Sankarapuram,House,3021,2562,5,5,16,20,0.4,3.7,0.6,7148000
+Tirupathur,Ambur,Apartment,317,707,1,1,7,15,2.1,1.6,5.5,2118000
+Chennai,Velachery,House,2441,3200,6,6,22,20,1.6,3.6,8.1,27226000
+Coimbatore,Saravanampatti,House,1588,1187,2,2,2,40,7.6,5.1,8.2,8108000
+Madurai,Thirunagar,Land,1037,0,0,0,0,40,3.9,2.1,6.3,3753000
+Tiruchirappalli,Srirangam,Land,3643,0,0,0,0,20,4.8,5.5,7.8,13739000
+Chengalpattu,Mahindra World City,House,990,1459,3,3,20,60,3.3,0.8,3.2,7429000
+Kanchipuram,Oragadam,Land,1300,0,0,0,0,40,5.6,5.6,7.9,4810000
+Thiruvallur,Thiruvallur Town,Land,4850,0,0,0,0,60,2.5,1.2,0.3,18332000
+Salem,Attur,Land,4776,0,0,0,0,40,2.7,4.9,6.2,12173000
+Tiruppur,Kumaran Road,Land,835,0,0,0,0,15,2.1,5.9,1.9,2827000
+Erode,Thindal,Land,562,0,0,0,0,60,0.7,1.7,1.3,2064000
+Vellore,Bagayam,Apartment,364,871,2,2,18,30,4.0,2.4,5.6,2242000
+The Nilgiris,Coonoor,Land,1476,0,0,0,0,15,6.4,0.4,0.5,4934000
+Thanjavur,New Bus Stand,Apartment,331,853,2,2,19,20,5.9,3.4,9.0,2291000
+Tirunelveli,Palayamkottai,House,834,573,1,1,22,60,1.5,5.4,1.8,3763000
+Tuticorin,harbour Bypass,House,3075,2220,4,4,13,24,2.1,0.5,5.8,10451000
+Krishnagiri,Denkanikottai,Land,2979,0,0,0,0,15,1.8,3.9,9.8,5183000
+Kanniyakumari,Kanyakumari Town,House,1247,921,2,2,8,60,2.3,3.9,4.1,5598000
+Dindigul,Kodaikanal,Land,771,0,0,0,0,24,4.6,1.1,7.1,2053000
+Karur,Kulithalai,Apartment,736,1828,4,4,15,40,2.0,0.6,4.1,4179000
+Namakkal,Tiruchengode,House,1882,2956,5,5,19,15,3.3,5.2,0.6,7629000
+Cuddalore,Panruti,Land,2370,0,0,0,0,20,7.8,4.9,1.5,3693000
+Ranipet,Arakkonam,Land,772,0,0,0,0,60,1.4,3.7,3.4,1693000
+Villupuram,Vikravandi,House,2500,1834,3,3,13,24,4.3,5.5,0.4,6260000
+Tiruvannamalai,Girivalam Path,Apartment,513,1512,3,3,20,40,6.3,4.8,8.7,3911000
+Pudukkottai,Iluppur,Land,2359,0,0,0,0,24,3.3,3.8,6.9,2728000
+Sivaganga,Devakottai,House,836,1188,2,2,8,15,6.0,5.5,9.0,3115000
+Virudhunagar,Sivakasi,Apartment,611,1494,3,3,19,20,1.2,5.9,4.6,4091000
+Theni,Periyakulam,House,2964,2020,4,4,9,30,6.0,4.6,8.7,7888000
+Tenkasi,Kadayanallur,Land,1164,0,0,0,0,40,7.1,0.4,2.2,1568000
+Ramanathapuram,Mudukulathur,Land,3651,0,0,0,0,24,5.7,1.8,8.3,3955000
+Nagapattinam,Nagapattinam Town,House,3071,2210,4,4,5,20,3.1,3.6,2.0,9363000
+Mayiladuthurai,Kuthalam,House,3096,4290,6,6,7,60,0.9,0.4,0.8,12408000
+Thiruvarur,Mannargudi,Land,671,0,0,0,0,30,4.2,5.2,9.7,951000
+Ariyalur,Jayankondam,House,2420,1755,3,3,11,15,1.9,3.7,9.4,5337000
+Perambalur,Kunnam,House,880,1484,3,3,26,60,4.3,3.8,6.0,2693000
+Dharmapuri,Palacode,Land,1820,0,0,0,0,15,4.0,2.2,3.0,2185000
+Kallakurichi,Sankarapuram,Land,4853,0,0,0,0,40,6.2,5.4,8.1,5505000
+Tirupathur,Ambur,House,1549,2374,4,4,18,60,4.1,1.9,9.1,6392000
+Chennai,Anna Nagar,House,2441,1999,4,4,26,20,5.6,3.9,4.9,31198000
+Coimbatore,Saravanampatti,Land,3596,0,0,0,0,15,3.9,4.5,7.3,14126000
+Madurai,Teppakulam,House,3034,2327,4,4,14,20,3.0,4.5,3.3,18128000
+Tiruchirappalli,KK Nagar,Land,1278,0,0,0,0,60,4.8,5.7,1.0,4895000
+Chengalpattu,Chengalpattu Town,House,1037,792,1,1,29,30,0.6,5.2,1.6,5035000
+Kanchipuram,Sriperumbudur,Land,1030,0,0,0,0,60,1.6,0.7,3.5,4883000
+Thiruvallur,Avadi,House,1472,1084,2,2,13,20,6.1,1.2,7.7,6894000
+Salem,Ammapet,House,1285,1009,2,2,20,15,4.4,4.4,9.5,4923000
+Tiruppur,Kumaran Road,House,1192,785,1,1,30,24,2.6,0.8,5.2,4990000
+Erode,Bhavani,House,1541,2104,4,4,29,24,3.6,4.2,1.6,5939000
+Vellore,Bagayam,Land,4879,0,0,0,0,20,5.9,1.0,7.4,11035000
+The Nilgiris,Kotagiri,House,1762,1162,2,2,3,15,3.1,3.9,7.8,7325000
+Thanjavur,Medical College Road,Land,2989,0,0,0,0,15,3.5,2.4,5.6,8120000
+Tirunelveli,Palayamkottai,Land,1057,0,0,0,0,60,1.0,3.2,6.3,3931000
+Tuticorin,Millerpuram,House,1001,1634,3,3,6,40,1.1,0.9,1.3,5930000
+Krishnagiri,Denkanikottai,Land,3034,0,0,0,0,15,4.5,5.5,7.0,5040000
+Kanniyakumari,Nagercoil,House,880,699,1,1,28,15,6.7,4.1,1.7,3252000
+Dindigul,Palani,House,2960,4274,6,6,21,24,2.3,0.5,8.2,11447000
+Karur,Thanthonimalai,Land,1841,0,0,0,0,15,0.3,1.0,6.6,4644000
+Namakkal,Rasipuram,Apartment,619,1818,4,4,12,15,3.1,2.2,1.4,4636000
+Cuddalore,Panruti,Apartment,198,630,1,1,18,60,7.1,1.2,1.6,1402000
+Ranipet,Arakkonam,Land,1073,0,0,0,0,30,6.3,3.7,8.7,1976000
+Villupuram,Villupuram Town,Apartment,515,1195,2,2,16,30,0.6,1.7,3.3,3445000
+Tiruvannamalai,Girivalam Path,House,1488,2266,4,4,19,60,2.1,2.2,6.9,6300000
+Pudukkottai,Alangudi,House,1532,1293,2,2,1,30,6.8,5.2,1.0,4438000
+Sivaganga,Manamadurai,House,877,590,1,1,15,20,0.8,2.8,5.9,2044000
+Virudhunagar,Sivakasi,Land,4827,0,0,0,0,30,0.5,3.4,8.3,10745000
+Theni,Periyakulam,House,1066,856,2,2,19,30,7.6,2.3,0.8,2821000
+Tenkasi,Sankarankovil,House,1224,887,2,2,3,15,1.0,4.0,0.3,3167000
+Ramanathapuram,Rameswaram,House,998,818,1,1,6,60,6.0,2.6,2.8,3271000
+Nagapattinam,Velankanni,House,2500,2070,4,4,14,15,6.1,0.5,6.4,7244000
+Mayiladuthurai,Sirkazhi,Apartment,928,2225,4,4,5,15,4.3,0.5,9.4,5732000
+Thiruvarur,Mannargudi,House,1279,1876,3,3,19,20,1.0,4.0,6.2,4491000
+Ariyalur,Jayankondam,Land,2481,0,0,0,0,24,7.8,2.8,1.6,2724000
+Perambalur,Veppanthattai,House,1238,1675,3,3,22,40,5.1,1.4,6.4,3478000
+Dharmapuri,Harur,House,1872,1569,3,3,22,60,5.2,4.3,7.7,4551000
+Kallakurichi,Sankarapuram,Apartment,386,966,2,2,6,30,6.5,3.2,0.5,2074000
+Tirupathur,Ambur,Apartment,531,1286,3,3,1,60,2.2,5.1,7.0,4648000
+Chennai,Velachery,Land,3649,0,0,0,0,60,6.0,5.2,7.5,34666000
+Coimbatore,Pollachi Road,Land,1891,0,0,0,0,60,0.6,2.4,4.3,7307000
+Madurai,Teppakulam,Land,1900,0,0,0,0,30,6.7,5.5,7.1,8007000
+Tiruchirappalli,Woraiyur,Land,797,0,0,0,0,60,7.7,1.9,2.0,3161000
+Chengalpattu,Kelambakkam,Land,4815,0,0,0,0,15,3.5,3.4,1.6,19541000
+Kanchipuram,Walajabad,House,3027,2314,4,4,11,20,0.5,5.6,6.1,11426000
+Thiruvallur,Poonamallee,House,1887,1358,2,2,28,20,4.3,4.8,1.8,8495000
+Salem,Hasthampatti,Land,3552,0,0,0,0,24,1.9,4.6,5.4,12600000
+Tiruppur,Palladam Road,House,2432,1968,4,4,3,60,5.0,3.8,9.6,10789000
+Erode,Bhavani,House,3080,2029,4,4,28,15,7.3,5.0,3.9,8373000
+Vellore,Sathuvachari,House,766,594,1,1,6,15,1.5,5.7,5.5,3335000
+The Nilgiris,Gudalur,Apartment,778,1842,4,4,2,20,4.4,4.3,9.8,4692000
+Thanjavur,New Bus Stand,Land,1592,0,0,0,0,60,2.8,0.7,0.8,4982000
+Tirunelveli,Vannarpettai,Apartment,264,659,1,1,17,30,3.2,3.9,4.5,1969000
+Tuticorin,Millerpuram,Apartment,354,847,2,2,9,40,0.6,5.1,3.8,3259000
+Krishnagiri,Krishnagiri Town,Apartment,342,1028,2,2,12,30,3.2,5.0,0.6,3030000
+Kanniyakumari,Marthandam,Apartment,559,1461,3,3,17,20,2.5,5.3,9.7,3437000
+Dindigul,Dindigul Town,Land,1238,0,0,0,0,40,3.3,3.4,1.1,2965000
+Karur,Vengamedu,Land,4763,0,0,0,0,20,5.0,1.7,1.4,11264000
+Namakkal,Paramathi Velur,House,2498,1788,3,3,4,15,2.5,0.6,1.3,7441000
+Cuddalore,Neyveli,Land,1828,0,0,0,0,40,0.7,1.3,5.0,4350000
+Ranipet,Arcot,House,1213,1922,3,3,20,24,6.5,5.8,1.9,4520000
+Villupuram,Gingee,Land,1574,0,0,0,0,60,2.8,3.0,4.6,2489000
+Tiruvannamalai,Tiruvannamalai Town,House,1800,1489,3,3,2,15,6.8,5.2,1.7,5970000
+Pudukkottai,Pudukkottai Town,Apartment,426,1114,2,2,17,60,0.4,3.6,4.2,3542000
+Sivaganga,Manamadurai,House,2424,1818,3,3,2,20,3.1,1.5,7.8,6279000
+Virudhunagar,Sivakasi,House,995,759,1,1,27,40,5.5,4.6,1.7,3110000
+Theni,Cumbum,Apartment,456,1489,3,3,6,15,1.9,3.0,0.9,3677000
+Tenkasi,Sankarankovil,House,883,622,1,1,23,30,7.1,0.4,6.6,1893000
+Ramanathapuram,Rameswaram,House,1814,1508,3,3,16,30,3.0,4.0,8.4,5085000
+Nagapattinam,Kilvelur,House,1492,1123,2,2,8,30,7.1,0.2,8.9,3494000
+Mayiladuthurai,Sirkazhi,Land,1779,0,0,0,0,40,5.8,0.9,2.5,2847000
+Thiruvarur,Nannilam,House,782,533,1,1,20,40,1.5,5.0,0.5,1690000
+Ariyalur,Jayankondam,Land,4754,0,0,0,0,24,7.4,3.2,4.2,5478000
+Perambalur,Veppanthattai,Apartment,419,988,2,2,19,20,3.7,6.0,8.7,1491000
+Dharmapuri,Harur,House,1467,1066,2,2,3,40,2.3,4.4,3.6,3793000
+Kallakurichi,Chinnasalem,Apartment,269,710,1,1,3,40,1.0,3.0,6.3,1787000
+Tirupathur,Ambur,Apartment,663,1826,4,4,1,40,6.7,5.4,7.8,5860000
+Chennai,Velachery,Land,4775,0,0,0,0,30,6.4,2.4,6.0,43051000
+Coimbatore,Peelamedu,House,1854,1207,2,2,23,20,7.3,0.7,6.1,10615000
+Madurai,Thirunagar,House,1254,853,2,2,20,40,0.3,4.0,7.0,5853000
+Tiruchirappalli,Srirangam,Apartment,613,1856,4,4,17,30,4.6,3.7,9.9,6175000
+Chengalpattu,Chengalpattu Town,Land,1851,0,0,0,0,40,4.5,1.7,3.3,7107000
+Kanchipuram,Kanchipuram Town,House,1852,3000,5,5,19,30,6.3,5.7,1.3,10900000
+Thiruvallur,Avadi,Land,4861,0,0,0,0,60,0.2,0.7,1.7,22005000
+Salem,Hasthampatti,Land,2483,0,0,0,0,15,5.0,4.4,9.3,7985000
+Tiruppur,Kangeyam,Land,3623,0,0,0,0,20,5.2,2.7,2.3,7452000
+Erode,Bhavani,House,950,1268,2,2,8,60,2.0,1.2,0.6,4932000
+Vellore,Sathuvachari,House,773,614,1,1,17,30,4.8,3.2,7.4,3230000
+The Nilgiris,Kotagiri,Land,2497,0,0,0,0,24,2.0,5.8,4.7,7001000
+Thanjavur,New Bus Stand,House,881,1454,3,3,26,15,4.6,3.1,3.6,4079000
+Tirunelveli,Melapalayam,House,3067,5086,6,6,27,30,4.6,4.7,7.6,11857000
+Tuticorin,Millerpuram,Land,1230,0,0,0,0,30,5.1,6.0,6.9,3114000
+Krishnagiri,Krishnagiri Town,House,1537,1285,2,2,15,15,5.7,1.7,3.1,5353000
+Kanniyakumari,Vadasery,Apartment,481,1173,2,2,7,24,1.6,4.5,9.3,4214000
+Dindigul,Kodaikanal,Land,780,0,0,0,0,20,6.7,5.1,3.8,2003000
+Karur,Kulithalai,House,1276,2108,4,4,18,40,7.7,5.1,3.9,5203000
+Namakkal,Paramathi Velur,Land,684,0,0,0,0,40,2.4,1.5,5.9,1215000
+Cuddalore,Panruti,Apartment,454,1018,2,2,22,15,4.1,2.5,7.0,1745000
+Ranipet,Walajapet,House,1216,854,2,2,8,15,5.5,2.4,1.3,3405000
+Villupuram,Gingee,House,1252,858,2,2,4,30,3.5,2.6,7.6,3415000
+Tiruvannamalai,Tiruvannamalai Town,Apartment,574,1785,4,4,4,60,2.3,1.6,4.5,6558000
+Pudukkottai,Pudukkottai Town,Land,3630,0,0,0,0,30,1.2,5.4,6.4,6609000
+Sivaganga,Devakottai,Land,1215,0,0,0,0,40,0.6,0.8,1.9,2007000
+Virudhunagar,Sivakasi,House,3015,2208,4,4,11,24,2.2,2.3,5.7,10197000
+Theni,Periyakulam,House,1233,1843,3,3,23,60,5.3,1.2,7.9,4360000
+Tenkasi,Tenkasi Town,House,2436,1881,3,3,12,24,3.8,5.7,8.7,7218000
+Ramanathapuram,Ramanathapuram Town,Land,1551,0,0,0,0,24,2.0,2.0,3.1,2553000
+Nagapattinam,Vedaranyam,Apartment,420,983,2,2,4,24,6.0,3.2,4.7,2091000
+Mayiladuthurai,Kuthalam,Apartment,360,818,2,2,15,60,6.0,1.4,4.2,1796000
+Thiruvarur,Thiruvarur Town,Apartment,386,970,2,2,12,40,6.2,0.7,2.8,2707000
+Ariyalur,Jayankondam,House,758,1246,2,2,10,30,5.1,1.0,8.4,2950000
+Perambalur,Alathur,Apartment,403,1035,2,2,20,40,7.5,3.4,1.6,1838000
+Dharmapuri,Pennagaram,House,972,702,1,1,8,60,4.4,5.5,5.0,2257000
+Kallakurichi,Kallakurichi Town,Land,3072,0,0,0,0,20,2.9,2.9,0.4,4820000
+Tirupathur,Jolarpettai,Apartment,669,1831,4,4,7,40,2.0,0.2,3.9,4904000
+Chennai,Tambaram,House,1819,1452,3,3,25,30,1.9,0.7,6.4,14719000
+Coimbatore,Race Course,Apartment,888,2194,4,4,15,20,1.3,0.8,4.7,11014000
+Madurai,Anna Nagar,Land,1062,0,0,0,0,40,0.4,5.8,3.0,5909000
+Tiruchirappalli,Cantonment,Land,3045,0,0,0,0,15,4.0,2.2,3.3,13152000
+Chengalpattu,Maraimalai Nagar,Land,2996,0,0,0,0,20,0.6,4.7,1.0,10976000
+Kanchipuram,Oragadam,Apartment,899,2191,4,4,1,15,1.2,4.7,2.7,9101000
+Thiruvallur,Avadi,House,1190,783,1,1,29,20,3.9,4.2,3.3,5280000
+Salem,Fairlands,Land,1178,0,0,0,0,60,2.5,2.3,0.8,5553000
+Tiruppur,Dharapuram Road,Land,1152,0,0,0,0,20,6.4,3.6,4.1,2817000
+Erode,Bhavani,Apartment,423,1130,2,2,21,30,5.6,1.1,7.8,2266000
+Vellore,Katpadi,Land,3009,0,0,0,0,60,1.4,3.3,1.3,11716000
+The Nilgiris,Kotagiri,Apartment,431,992,2,2,15,30,5.9,0.3,4.0,3042000
+Thanjavur,Kumbakonam,House,2469,2015,4,4,29,30,1.7,1.3,3.7,9392000
+Tirunelveli,Vannarpettai,Land,2950,0,0,0,0,20,3.7,5.0,5.6,8487000
+Tuticorin,Kovilpatti,House,1166,1767,3,3,12,15,5.0,2.3,6.3,4706000
+Krishnagiri,Denkanikottai,Apartment,311,822,2,2,2,20,5.0,2.1,6.5,1868000
+Kanniyakumari,Vadasery,Land,4849,0,0,0,0,15,1.8,3.0,1.3,14603000
+Dindigul,Kodaikanal,Land,1275,0,0,0,0,20,4.9,0.6,9.3,3379000
+Karur,Thanthonimalai,House,1544,2043,4,4,19,60,0.7,3.4,9.4,6774000
+Namakkal,Namakkal Town,House,809,556,1,1,16,24,0.8,1.5,5.3,2780000
+Cuddalore,Neyveli,House,1267,1863,3,3,3,40,3.4,0.8,6.5,5981000
+Ranipet,Arcot,House,1540,2340,4,4,10,40,2.8,1.1,10.0,6931000
+Villupuram,Vikravandi,Apartment,480,1158,2,2,8,30,6.6,2.1,2.6,2828000
+Tiruvannamalai,Arni,House,882,730,1,1,0,30,0.2,0.4,3.1,2905000
+Pudukkottai,Alangudi,Land,1591,0,0,0,0,24,0.4,5.0,7.0,2167000
+Sivaganga,Sivaganga Town,Land,4813,0,0,0,0,30,3.0,1.0,3.9,7778000
+Virudhunagar,Rajapalayam,Land,1873,0,0,0,0,30,4.6,1.5,1.0,3267000
+Theni,Theni Town,House,2964,4249,6,6,28,24,0.5,4.9,4.0,10452000
+Tenkasi,Kadayanallur,Apartment,287,691,1,1,12,15,7.0,1.5,6.6,1226000
+Ramanathapuram,Ramanathapuram Town,Land,650,0,0,0,0,40,1.4,3.1,2.4,1243000
+Nagapattinam,Nagapattinam Town,Land,3096,0,0,0,0,24,6.3,1.1,3.6,5244000
+Mayiladuthurai,Tarangambadi,Land,1073,0,0,0,0,30,4.1,4.7,1.6,1492000
+Thiruvarur,Nannilam,House,1012,815,1,1,10,40,1.7,3.8,7.4,2585000
+Ariyalur,Ariyalur Town,Land,4756,0,0,0,0,30,3.5,2.2,3.4,6905000
+Perambalur,Kunnam,Apartment,949,2165,4,4,7,40,6.6,4.9,6.3,4571000
+Dharmapuri,Palacode,Land,4787,0,0,0,0,60,6.9,0.9,0.8,7264000
+Kallakurichi,Sankarapuram,Land,1803,0,0,0,0,60,6.5,2.0,4.9,2364000
+Tirupathur,Ambur,Land,954,0,0,0,0,40,6.1,3.4,6.3,1626000
+Chennai,Tambaram,House,1819,1420,3,3,0,24,1.5,1.8,8.0,15198000
+Coimbatore,Pollachi Road,Land,2409,0,0,0,0,60,3.0,0.8,3.1,10295000
+Madurai,Thirunagar,Apartment,274,833,2,2,14,15,7.3,3.0,6.1,2168000
+Tiruchirappalli,Thillai Nagar,Land,638,0,0,0,0,40,2.6,3.0,7.5,3186000
+Chengalpattu,Mahindra World City,House,815,1349,2,2,26,20,8.0,5.9,3.0,5009000
+Kanchipuram,Oragadam,Land,2483,0,0,0,0,24,7.2,4.0,1.2,9223000
+Thiruvallur,Gummidipoondi,Apartment,467,1337,3,3,17,60,2.0,1.6,1.8,3440000
+Salem,Alagapuram,House,2484,3656,6,6,29,60,6.4,5.2,3.3,14344000
+Tiruppur,Kumaran Road,House,2380,1946,4,4,4,40,7.4,2.0,5.7,12338000
+Erode,Thindal,Apartment,533,1279,3,3,3,30,7.7,2.0,7.5,4324000
+Vellore,Katpadi,Apartment,459,1139,2,2,11,40,5.0,3.7,6.2,4086000
+The Nilgiris,Gudalur,Land,2475,0,0,0,0,40,3.9,4.0,2.1,5941000
+Thanjavur,New Bus Stand,Land,2406,0,0,0,0,15,3.4,5.8,9.3,5999000
+Tirunelveli,Vannarpettai,Apartment,783,2248,4,4,14,15,1.6,5.7,4.6,7452000
+Tuticorin,Kovilpatti,House,1596,1205,2,2,28,15,4.9,5.0,7.3,4155000
+Krishnagiri,Hosur,House,1082,916,2,2,1,30,3.8,5.3,8.8,5380000
+Kanniyakumari,Nagercoil,Land,2992,0,0,0,0,30,3.3,2.0,8.3,9445000
+Dindigul,Dindigul Town,House,1778,1363,2,2,28,20,3.8,3.9,1.2,5603000
+Karur,Vengamedu,House,2401,3207,6,6,10,24,3.7,1.2,6.0,10961000
+Namakkal,Tiruchengode,House,884,1406,3,3,16,15,0.9,4.3,6.5,3944000
+Cuddalore,Neyveli,House,2988,2028,4,4,24,30,0.5,1.2,3.6,9426000
+Ranipet,Arakkonam,Land,783,0,0,0,0,60,6.2,2.8,6.4,1676000
+Villupuram,Villupuram Town,House,2951,2209,4,4,6,24,0.3,3.1,5.1,9551000
+Tiruvannamalai,Arni,House,1821,1386,3,3,26,30,0.8,3.7,2.7,4525000
+Pudukkottai,Alangudi,Land,4826,0,0,0,0,60,2.9,1.0,0.6,7791000
+Sivaganga,Karaikudi,Land,4896,0,0,0,0,30,8.0,1.1,3.1,9362000
+Virudhunagar,Virudhunagar Town,Apartment,462,1301,3,3,12,60,4.7,5.6,1.2,4134000
+Theni,Cumbum,Apartment,493,1302,3,3,16,15,2.5,1.0,7.0,2526000
+Tenkasi,Courtallam,House,873,1346,2,2,25,15,4.7,5.9,5.4,3247000
+Ramanathapuram,Paramakudi,House,1094,870,2,2,15,24,2.2,3.5,6.3,2783000
+Nagapattinam,Velankanni,Apartment,263,669,1,1,3,20,5.7,5.9,0.3,2163000
+Mayiladuthurai,Sirkazhi,Apartment,440,1111,2,2,22,30,3.4,2.1,5.7,2219000
+Thiruvarur,Thiruvarur Town,Land,1837,0,0,0,0,40,4.5,4.6,1.4,3005000
+Ariyalur,Ariyalur Town,Apartment,858,2164,4,4,15,20,2.8,2.2,6.8,5024000
+Perambalur,Alathur,Apartment,233,676,1,1,21,40,7.2,2.9,8.2,1065000
+Dharmapuri,Dharmapuri Town,Land,788,0,0,0,0,60,2.8,5.5,8.0,1362000
+Kallakurichi,Kallakurichi Town,Land,2397,0,0,0,0,30,5.1,5.1,5.8,3663000
+Tirupathur,Vaniyambadi,House,1045,877,2,2,6,24,5.7,1.8,1.1,3248000
+Chennai,Adyar,Land,673,0,0,0,0,15,6.3,5.5,4.6,7885000
+Coimbatore,Race Course,Land,975,0,0,0,0,30,5.9,3.2,7.8,6105000
+Madurai,Thirunagar,House,3083,2195,4,4,1,20,1.8,0.4,4.1,15673000
+Tiruchirappalli,Woraiyur,Apartment,487,1262,3,3,9,24,3.8,0.5,5.3,4352000
+Chengalpattu,Guduvanchery,Land,819,0,0,0,0,20,2.4,3.3,7.8,2926000
+Kanchipuram,Oragadam,Land,3631,0,0,0,0,40,4.6,0.8,5.6,13759000
+Thiruvallur,Poonamallee,House,1462,1087,2,2,21,20,0.8,3.8,3.6,6992000
+Salem,Ammapet,Land,3041,0,0,0,0,30,3.3,4.3,8.9,8539000
+Tiruppur,Kumaran Road,House,3069,2051,4,4,25,60,6.5,0.7,9.3,14723000
+Erode,Gobichettipalayam,Land,1207,0,0,0,0,24,5.5,4.3,4.8,2546000
+Vellore,Gudiyatham,Land,1866,0,0,0,0,24,3.3,4.3,6.8,3563000
+The Nilgiris,Ooty Town,House,1297,869,2,2,26,24,3.9,5.1,3.0,6172000
+Thanjavur,Medical College Road,Land,4855,0,0,0,0,60,0.8,2.0,4.8,16617000
+Tirunelveli,Vannarpettai,House,1860,2741,5,5,25,30,3.2,2.2,8.2,8576000
+Tuticorin,Bryant Nagar,Land,2979,0,0,0,0,60,0.8,5.6,5.9,8983000
+Krishnagiri,Denkanikottai,Land,777,0,0,0,0,15,6.6,1.2,9.6,1349000
+Kanniyakumari,Kanyakumari Town,Land,4750,0,0,0,0,60,5.3,0.7,8.2,15113000
+Dindigul,Palani,House,2431,1966,4,4,21,24,3.2,3.6,2.2,7469000
+Karur,Kulithalai,House,1853,3040,6,6,1,24,7.9,3.6,6.2,8477000
+Namakkal,Namakkal Town,Land,610,0,0,0,0,40,6.6,2.3,8.7,1350000
+Cuddalore,Panruti,House,2394,1646,3,3,12,60,3.2,2.4,5.6,7242000
+Ranipet,Walajapet,Apartment,245,619,1,1,4,20,2.5,5.3,1.5,1735000
+Villupuram,Vikravandi,House,1558,1154,2,2,13,20,0.9,3.9,4.3,4163000
+Tiruvannamalai,Arni,House,3010,4237,6,6,29,20,1.6,3.7,5.9,9193000
+Pudukkottai,Aranthangi,Land,2970,0,0,0,0,15,4.6,4.3,1.4,3886000
+Sivaganga,Devakottai,House,2369,3590,6,6,18,15,4.3,3.7,2.7,7896000
+Virudhunagar,Sivakasi,Apartment,915,2233,4,4,13,40,6.3,2.9,5.3,6743000
+Theni,Bodinayakanur,Land,4816,0,0,0,0,15,5.6,3.7,3.2,6465000
+Tenkasi,Kadayanallur,House,1756,1170,2,2,16,40,0.6,5.9,8.1,3871000
+Ramanathapuram,Paramakudi,Land,794,0,0,0,0,40,2.4,5.2,0.4,1285000
+Nagapattinam,Velankanni,House,1496,2460,4,4,10,24,6.5,1.7,7.1,6741000
+Mayiladuthurai,Sirkazhi,House,1510,2401,4,4,5,20,6.7,4.6,4.3,6050000
+Thiruvarur,Thiruthuraipoondi,Land,2471,0,0,0,0,24,6.1,0.9,1.9,2963000
+Ariyalur,Jayankondam,House,1453,1176,2,2,12,60,3.2,1.7,5.4,3826000
+Perambalur,Perambalur Town,Land,1535,0,0,0,0,40,5.2,5.7,4.5,2191000
+Dharmapuri,Dharmapuri Town,Land,4799,0,0,0,0,40,3.3,4.7,7.6,7963000
+Kallakurichi,Ulundurpet,Land,884,0,0,0,0,15,5.4,5.0,0.4,1140000
+Tirupathur,Jolarpettai,House,764,1193,2,2,26,60,2.4,1.3,0.5,2565000
+Chennai,OMR Sholinganallur,House,1594,2190,4,4,3,60,7.7,0.7,6.2,21308000
+Coimbatore,Peelamedu,Land,1559,0,0,0,0,60,7.5,3.9,9.3,8056000
+Madurai,Teppakulam,Land,616,0,0,0,0,15,2.4,0.6,4.1,2965000
+Tiruchirappalli,Srirangam,Land,1075,0,0,0,0,15,4.0,5.6,6.2,3681000
+Chengalpattu,Kelambakkam,Apartment,388,1273,3,3,2,20,5.0,0.8,4.6,5998000
+Kanchipuram,Oragadam,Apartment,249,695,1,1,4,15,7.2,1.1,6.5,2687000
+Thiruvallur,Thiruvallur Town,House,1467,954,2,2,30,40,5.7,4.7,4.9,5511000
+Salem,Ammapet,Land,2364,0,0,0,0,40,7.5,2.3,6.9,6963000
+Tiruppur,Avinashi Road,House,2401,1579,3,3,12,24,0.8,2.9,7.7,11683000
+Erode,Thindal,House,2462,3338,6,6,6,15,5.1,2.3,1.1,12483000
+Vellore,Gudiyatham,Land,3665,0,0,0,0,30,0.7,3.3,3.3,8210000
+The Nilgiris,Ooty Town,Land,1283,0,0,0,0,15,2.8,4.4,4.2,4794000
+Thanjavur,New Bus Stand,House,2354,1962,4,4,1,20,7.4,0.4,1.7,9683000
+Tirunelveli,Vannarpettai,Land,2993,0,0,0,0,60,0.6,2.0,8.0,10738000
+Tuticorin,Millerpuram,Apartment,303,835,2,2,21,15,1.1,3.7,6.3,2258000
+Krishnagiri,Hosur,Apartment,370,1207,2,2,5,40,4.5,2.1,9.7,5203000
+Kanniyakumari,Nagercoil,Land,1298,0,0,0,0,30,1.5,2.3,1.9,4219000
+Dindigul,Dindigul Town,Apartment,653,2170,4,4,5,60,5.0,4.7,0.5,8745000
+Karur,Karur Town,House,1865,1562,3,3,19,30,5.6,1.4,6.5,6849000
+Namakkal,Tiruchengode,House,1257,876,2,2,3,40,7.6,3.8,7.9,4475000
+Cuddalore,Manjakuppam,House,1020,685,1,1,4,40,4.2,2.9,6.4,3702000
+Ranipet,Arakkonam,House,1203,862,2,2,25,20,5.4,0.5,6.6,3310000
+Villupuram,Vikravandi,Land,674,0,0,0,0,60,0.6,3.3,1.8,1250000
+Tiruvannamalai,Girivalam Path,Apartment,620,1489,3,3,10,60,3.7,3.6,4.4,5274000
+Pudukkottai,Alangudi,House,1463,1986,4,4,29,20,3.1,1.5,4.9,4048000
+Sivaganga,Sivaganga Town,House,1201,788,1,1,18,20,3.8,1.3,3.8,2803000
+Virudhunagar,Virudhunagar Town,Land,1490,0,0,0,0,30,3.8,1.2,3.6,2915000
+Theni,Periyakulam,House,1505,1230,2,2,8,40,6.9,0.7,8.6,4178000
+Tenkasi,Kadayanallur,House,1788,2966,5,5,13,20,2.1,2.7,2.5,7264000
+Ramanathapuram,Ramanathapuram Town,Apartment,951,2249,4,4,14,60,6.2,0.4,5.5,6612000
+Nagapattinam,Nagapattinam Town,House,1225,1040,2,2,0,15,5.6,2.6,2.4,3906000
+Mayiladuthurai,Kuthalam,Land,3068,0,0,0,0,30,6.9,4.5,0.5,3996000
+Thiruvarur,Nannilam,Land,848,0,0,0,0,24,5.1,4.3,0.3,1023000
+Ariyalur,Sendurai,House,1897,3063,6,6,2,24,3.5,1.8,9.5,7463000
+Perambalur,Veppanthattai,House,778,578,1,1,1,15,4.2,5.5,3.8,1816000
+Dharmapuri,Harur,House,1211,944,2,2,23,60,0.7,4.3,2.3,3234000
+Kallakurichi,Ulundurpet,Apartment,553,1795,4,4,11,20,2.7,5.4,5.2,4250000
+Tirupathur,Jolarpettai,House,1265,1024,2,2,30,15,3.9,3.3,8.3,2737000
+Chennai,T. Nagar,Land,777,0,0,0,0,30,0.9,2.5,2.0,10535000
+Coimbatore,RS Puram,House,825,648,1,1,29,30,1.4,1.4,9.5,5675000
+Madurai,Teppakulam,House,3009,4537,6,6,10,60,5.2,1.9,0.9,23731000
+Tiruchirappalli,Srirangam,House,1863,1422,3,3,28,24,4.0,4.1,5.4,9057000
+Chengalpattu,Guduvanchery,Apartment,221,628,1,1,14,20,4.0,5.8,7.8,2098000
+Kanchipuram,Sriperumbudur,House,2389,1608,3,3,10,24,1.6,1.2,7.2,12267000
+Thiruvallur,Thiruvallur Town,Land,1787,0,0,0,0,20,1.8,4.3,6.8,5085000
+Salem,Attur,Apartment,726,2258,4,4,14,40,2.6,5.5,4.2,5693000
+Tiruppur,Kumaran Road,Land,1571,0,0,0,0,60,4.5,3.1,6.6,6368000
+Erode,Bhavani,House,872,1182,2,2,17,40,5.9,5.5,3.6,3472000
+Vellore,Katpadi,House,2399,1665,3,3,29,20,3.7,0.7,0.8,10254000
+The Nilgiris,Coonoor,Land,3650,0,0,0,0,40,6.8,4.1,9.6,12079000
+Thanjavur,Kumbakonam,House,1059,767,1,1,9,40,7.6,5.5,3.8,3889000
+Tirunelveli,Melapalayam,Apartment,623,1816,4,4,13,40,0.9,4.4,4.6,5395000
+Tuticorin,Kovilpatti,Land,3635,0,0,0,0,40,4.9,1.0,3.2,7098000
+Krishnagiri,Denkanikottai,Land,3095,0,0,0,0,30,5.2,1.8,2.0,6253000
+Kanniyakumari,Vadasery,Land,1599,0,0,0,0,30,2.5,3.0,8.3,4587000
+Dindigul,Oddanchatram,Land,2981,0,0,0,0,15,1.4,1.9,6.5,4737000
+Karur,Karur Town,House,3020,2549,5,5,19,30,7.3,3.9,0.6,11162000
+Namakkal,Paramathi Velur,House,845,646,1,1,27,24,5.1,3.0,7.0,1925000
+Cuddalore,Manjakuppam,Land,1542,0,0,0,0,30,7.1,1.0,1.9,3476000
+Ranipet,Walajapet,Land,974,0,0,0,0,24,4.3,5.6,5.3,1592000
+Villupuram,Tindivanam,House,2442,1870,3,3,26,24,6.6,4.2,3.2,5708000
+Tiruvannamalai,Tiruvannamalai Town,House,976,732,1,1,26,24,6.3,2.6,9.2,2395000
+Pudukkottai,Pudukkottai Town,House,1229,1666,3,3,14,15,1.1,1.0,0.5,4897000
+Sivaganga,Devakottai,Land,1008,0,0,0,0,24,0.4,4.9,2.5,1468000
+Virudhunagar,Virudhunagar Town,Land,673,0,0,0,0,15,3.5,4.6,1.4,1218000
+Theni,Theni Town,Land,814,0,0,0,0,15,6.4,3.2,0.9,1336000
+Tenkasi,Sankarankovil,House,997,1307,2,2,4,15,6.3,5.5,2.3,3740000
+Ramanathapuram,Paramakudi,Apartment,452,1174,2,2,3,24,2.9,5.2,7.9,3177000
+Nagapattinam,Nagapattinam Town,House,1751,2345,4,4,6,60,1.7,1.8,9.0,7748000
+Mayiladuthurai,Tarangambadi,House,3040,4467,6,6,16,40,1.6,4.1,1.3,10510000
+Thiruvarur,Thiruvarur Town,Apartment,532,1550,3,3,1,24,1.2,0.8,1.6,5085000
+Ariyalur,Udayarpalayam,Land,3007,0,0,0,0,24,3.8,4.5,7.0,2723000
+Perambalur,Veppanthattai,Apartment,797,2246,4,4,0,30,1.7,0.6,8.5,5838000
+Dharmapuri,Pennagaram,House,1051,807,1,1,3,30,3.6,4.0,1.1,2758000
+Kallakurichi,Ulundurpet,Land,809,0,0,0,0,20,2.8,3.7,9.9,1134000
+Tirupathur,Jolarpettai,Land,2441,0,0,0,0,60,6.2,3.6,7.6,3689000
+Chennai,OMR Sholinganallur,Apartment,314,842,2,2,7,30,4.2,1.1,4.7,5545000
+Coimbatore,Race Course,Land,1047,0,0,0,0,60,0.6,0.6,6.9,8057000
+Madurai,Teppakulam,Land,3676,0,0,0,0,40,5.1,4.6,6.7,17277000
+Tiruchirappalli,Cantonment,Land,3689,0,0,0,0,30,4.0,1.7,3.6,16083000
+Chengalpattu,Maraimalai Nagar,Apartment,659,2164,4,4,17,15,3.2,2.0,4.0,6726000
+Kanchipuram,Oragadam,Apartment,714,2257,4,4,21,20,4.0,1.0,7.2,6811000
+Thiruvallur,Gummidipoondi,House,850,652,1,1,12,40,3.9,3.5,1.8,3390000
+Salem,Hasthampatti,Apartment,633,1504,3,3,18,24,2.7,0.4,0.7,5139000
+Tiruppur,Palladam Road,House,2412,1880,3,3,18,30,2.9,2.3,3.7,9219000
+Erode,Perundurai Road,Apartment,963,2244,4,4,18,15,2.8,0.3,3.5,7248000
+Vellore,Bagayam,Land,4849,0,0,0,0,60,3.9,0.3,3.4,14015000
+The Nilgiris,Ooty Town,Apartment,580,1481,3,3,11,15,5.6,1.4,5.1,6028000
+Thanjavur,New Bus Stand,House,826,1206,2,2,7,15,6.8,3.3,3.1,4230000
+Tirunelveli,Palayamkottai,House,3085,2134,4,4,25,40,0.9,2.2,1.0,12668000
+Tuticorin,harbour Bypass,House,1514,1121,2,2,24,24,3.6,3.3,2.2,5017000
+Krishnagiri,Hosur,House,3069,2386,4,4,25,40,6.9,3.5,2.4,13768000
+Kanniyakumari,Kanyakumari Town,Apartment,319,990,2,2,21,60,5.1,3.2,3.8,3081000
+Dindigul,Oddanchatram,House,1191,917,2,2,12,15,5.1,5.1,2.9,3084000
+Karur,Vengamedu,Land,2458,0,0,0,0,20,6.4,2.0,5.0,5369000
+Namakkal,Namakkal Town,Land,3595,0,0,0,0,24,1.3,1.7,8.1,8437000
+Cuddalore,Manjakuppam,Apartment,529,1537,3,3,2,30,6.3,0.5,9.0,5633000
+Ranipet,Arakkonam,Apartment,313,990,2,2,16,60,5.3,0.7,9.4,2832000
+Villupuram,Gingee,House,1299,2107,4,4,23,15,2.1,0.9,8.1,4118000
+Tiruvannamalai,Arni,Land,1600,0,0,0,0,15,1.6,5.8,4.6,2340000
+Pudukkottai,Aranthangi,House,1187,941,2,2,26,15,2.7,2.7,6.9,2603000
+Sivaganga,Karaikudi,Apartment,437,1142,2,2,9,60,6.4,0.5,9.2,3962000
+Virudhunagar,Rajapalayam,Apartment,768,1761,4,4,12,60,1.2,5.2,8.6,5392000
+Theni,Bodinayakanur,Land,3031,0,0,0,0,20,2.5,5.2,1.9,4792000
+Tenkasi,Kadayanallur,Apartment,815,2254,4,4,10,24,7.0,5.0,9.4,4357000
+Ramanathapuram,Ramanathapuram Town,Apartment,613,1518,3,3,1,60,2.2,0.6,4.4,5965000
+Nagapattinam,Velankanni,House,1297,883,2,2,16,60,1.3,2.5,6.4,4000000
+Mayiladuthurai,Sirkazhi,Apartment,323,993,2,2,18,60,3.4,5.6,4.7,2491000
+Thiruvarur,Thiruthuraipoondi,Land,4807,0,0,0,0,30,3.1,2.5,4.0,5773000
+Ariyalur,Ariyalur Town,Apartment,741,2185,4,4,5,60,5.0,1.5,1.2,7009000
+Perambalur,Alathur,House,753,1109,2,2,29,20,0.9,2.3,9.5,2013000
+Dharmapuri,Pennagaram,Land,1523,0,0,0,0,60,1.8,5.7,8.2,1961000
+Kallakurichi,Chinnasalem,Land,1257,0,0,0,0,20,4.9,6.0,3.0,1397000
+Tirupathur,Ambur,Land,4867,0,0,0,0,24,2.0,2.8,2.7,8309000
+Chennai,Velachery,Land,2458,0,0,0,0,24,7.8,2.5,2.4,22610000
+Coimbatore,Peelamedu,Land,1761,0,0,0,0,40,0.7,2.1,2.6,9348000
+Madurai,Thirunagar,House,1760,1235,2,2,16,24,7.8,4.1,1.6,7522000
+Tiruchirappalli,Srirangam,Apartment,442,1274,3,3,4,20,0.9,4.3,4.5,5380000
+Chengalpattu,Mahindra World City,House,3017,2223,4,4,5,30,2.4,5.3,6.2,16654000
+Kanchipuram,Walajabad,Apartment,711,2166,4,4,1,20,4.5,5.6,6.5,6208000
+Thiruvallur,Avadi,House,1460,1237,2,2,17,20,5.7,2.7,10.0,6853000
+Salem,Ammapet,Land,1496,0,0,0,0,60,7.0,0.9,1.2,5226000
+Tiruppur,Kangeyam,Apartment,280,677,1,1,5,40,7.1,3.6,6.0,1689000
+Erode,Perundurai Road,Land,850,0,0,0,0,30,5.5,5.3,0.6,2737000
+Vellore,Katpadi,Apartment,874,2218,4,4,8,20,0.4,2.9,7.2,8827000
+The Nilgiris,Ooty Town,Land,4783,0,0,0,0,15,5.3,5.7,3.5,16530000
+Thanjavur,Medical College Road,Apartment,637,1771,4,4,5,24,2.7,0.5,1.0,7144000
+Tirunelveli,Tirunelveli Town,Land,980,0,0,0,0,20,1.5,4.7,3.1,2470000
+Tuticorin,Kovilpatti,House,844,631,1,1,28,24,7.2,3.7,3.8,2175000
+Krishnagiri,Krishnagiri Town,House,1061,709,1,1,16,30,0.9,2.7,3.9,3723000
+Kanniyakumari,Kanyakumari Town,House,2484,1847,3,3,2,60,5.6,1.1,5.1,11918000
+Dindigul,Oddanchatram,Land,2425,0,0,0,0,20,5.5,1.9,2.7,3773000
+Karur,Thanthonimalai,Apartment,441,1305,3,3,2,40,1.0,2.7,1.2,5492000
+Namakkal,Namakkal Town,Land,571,0,0,0,0,60,3.8,4.8,8.5,1387000
+Cuddalore,Chidambaram,Land,1537,0,0,0,0,60,3.7,4.1,6.4,3559000
+Ranipet,Arcot,Land,861,0,0,0,0,15,6.0,3.7,8.8,1363000
+Villupuram,Villupuram Town,House,3074,2498,5,5,19,15,1.5,3.0,7.0,8648000
+Tiruvannamalai,Arni,Apartment,311,699,1,1,0,15,1.2,0.3,1.4,2014000
+Pudukkottai,Alangudi,House,827,1124,2,2,13,30,6.8,5.2,5.5,2579000
+Sivaganga,Sivaganga Town,Apartment,751,2234,4,4,9,60,5.7,5.8,4.9,6399000
+Virudhunagar,Aruppukkottai,Land,2476,0,0,0,0,15,1.0,5.1,4.5,3482000
+Theni,Bodinayakanur,Land,3009,0,0,0,0,30,4.0,3.6,6.2,4658000
+Tenkasi,Tenkasi Town,House,1479,1239,2,2,11,24,4.5,1.8,6.6,4489000
+Ramanathapuram,Mudukulathur,Land,3606,0,0,0,0,24,5.9,2.9,4.5,3954000
+Nagapattinam,Kilvelur,Apartment,770,1813,4,4,21,60,5.3,1.0,3.1,3658000
+Mayiladuthurai,Kuthalam,Apartment,709,2176,4,4,5,20,5.1,1.8,7.6,4763000
+Thiruvarur,Thiruvarur Town,Apartment,283,655,1,1,11,30,2.6,1.4,0.8,1991000
+Ariyalur,Jayankondam,Apartment,432,1125,2,2,15,40,0.4,0.6,4.5,2674000
+Perambalur,Veppanthattai,Apartment,276,900,2,2,14,15,6.2,3.4,9.0,1553000
+Dharmapuri,Dharmapuri Town,Apartment,212,674,1,1,20,40,5.0,5.2,1.3,1579000
+Kallakurichi,Ulundurpet,Apartment,970,2253,4,4,4,20,5.9,4.3,7.7,5800000
+Tirupathur,Vaniyambadi,Apartment,272,641,1,1,15,15,6.8,2.7,4.3,1450000
+Chennai,OMR Sholinganallur,Land,1188,0,0,0,0,24,3.1,4.6,3.8,10863000
+Coimbatore,Saravanampatti,House,1582,2285,4,4,0,20,1.3,2.7,9.2,11200000
+Madurai,Anna Nagar,House,2992,2180,4,4,1,40,7.6,0.7,3.4,20162000
+Tiruchirappalli,Cantonment,Apartment,473,1313,3,3,21,15,7.8,5.9,8.1,4016000
+Chengalpattu,Mahindra World City,House,1787,2642,5,5,6,24,7.3,0.2,3.0,12978000
+Kanchipuram,Walajabad,House,887,705,1,1,23,60,3.4,1.3,3.2,3930000
+Thiruvallur,Gummidipoondi,Apartment,615,1556,3,3,0,24,1.9,3.2,3.3,4402000
+Salem,Attur,House,1778,2909,5,5,8,20,6.7,2.0,4.4,9231000
+Tiruppur,Palladam Road,Land,666,0,0,0,0,60,7.5,2.8,5.9,1922000
+Erode,Brough Road,Apartment,397,1154,2,2,21,40,4.6,5.4,6.4,3765000
+Vellore,Gudiyatham,House,1899,1530,3,3,14,60,3.1,4.5,1.3,6418000
+The Nilgiris,Gudalur,Apartment,363,1167,2,2,21,15,0.9,2.7,1.6,2369000
+Thanjavur,Pattukkottai,Apartment,1004,2253,4,4,5,40,4.1,2.7,4.6,6052000
+Tirunelveli,Vannarpettai,House,804,527,1,1,5,30,1.2,4.3,8.7,3521000
+Tuticorin,harbour Bypass,Apartment,478,1265,3,3,3,15,4.9,2.6,1.5,4015000
+Krishnagiri,Krishnagiri Town,Land,2362,0,0,0,0,30,0.4,1.0,7.9,6381000
+Kanniyakumari,Marthandam,Apartment,632,1468,3,3,13,20,1.6,4.5,0.3,4275000
+Dindigul,Kodaikanal,House,1783,2677,5,5,14,24,6.3,3.0,7.3,8717000
+Karur,Kulithalai,Land,2449,0,0,0,0,60,2.7,4.8,6.7,4383000
+Namakkal,Paramathi Velur,Land,792,0,0,0,0,15,7.7,5.4,7.4,1091000
+Cuddalore,Chidambaram,House,1897,3192,6,6,16,15,5.2,0.7,9.6,7720000
+Ranipet,Arakkonam,House,820,1146,2,2,22,15,1.1,5.6,2.0,3070000
+Villupuram,Vikravandi,Land,637,0,0,0,0,40,4.9,2.5,0.7,1036000
+Tiruvannamalai,Arni,Land,888,0,0,0,0,40,2.7,1.7,1.4,1533000
+Pudukkottai,Alangudi,Land,633,0,0,0,0,15,1.4,5.7,6.9,780000
+Sivaganga,Karaikudi,Land,2380,0,0,0,0,15,2.7,2.6,3.4,4176000
+Virudhunagar,Virudhunagar Town,Apartment,260,844,2,2,14,40,2.0,3.2,5.2,2412000
+Theni,Theni Town,House,1900,2657,5,5,17,30,5.1,5.5,0.5,7318000
+Tenkasi,Courtallam,Land,1045,0,0,0,0,30,3.7,5.1,5.2,2018000
+Ramanathapuram,Rameswaram,Apartment,257,610,1,1,19,40,7.6,5.8,5.7,1421000
+Nagapattinam,Velankanni,Land,1804,0,0,0,0,30,2.3,1.7,6.9,3299000
+Mayiladuthurai,Kuthalam,Land,785,0,0,0,0,60,4.4,0.6,1.2,1226000
+Thiruvarur,Thiruthuraipoondi,Apartment,522,1541,3,3,22,20,5.0,5.8,3.4,2526000
+Ariyalur,Jayankondam,House,784,509,1,1,15,24,2.9,2.9,6.1,1540000
+Perambalur,Perambalur Town,House,1587,1309,2,2,20,30,4.5,4.2,5.0,3757000
+Dharmapuri,Dharmapuri Town,Apartment,649,1836,4,4,5,60,3.7,0.9,9.7,6493000
+Kallakurichi,Kallakurichi Town,Land,621,0,0,0,0,24,7.5,2.8,2.4,950000
+Tirupathur,Vaniyambadi,Land,3042,0,0,0,0,40,5.1,4.9,2.4,4918000
+Chennai,Velachery,Apartment,763,1774,4,4,18,60,4.9,0.2,9.8,10731000
+Coimbatore,Race Course,House,966,772,1,1,4,60,6.0,4.1,6.1,7886000
+Madurai,Thirunagar,Apartment,280,698,1,1,19,40,5.9,1.8,8.5,1795000
+Tiruchirappalli,Woraiyur,Apartment,237,651,1,1,13,15,7.5,3.9,9.4,1694000
+Chengalpattu,Kelambakkam,House,821,1242,2,2,10,24,4.2,0.5,7.3,5423000
+Kanchipuram,Sriperumbudur,Land,2369,0,0,0,0,40,6.5,5.9,2.5,9537000
+Thiruvallur,Ambattur,Land,2356,0,0,0,0,24,0.7,3.8,0.6,10861000
+Salem,Hasthampatti,Apartment,246,652,1,1,7,20,1.0,1.6,3.6,2923000
+Tiruppur,Kangeyam,House,758,627,1,1,22,15,5.1,3.6,1.1,2286000
+Erode,Brough Road,Land,764,0,0,0,0,30,0.6,3.7,4.5,2784000
+Vellore,Sathuvachari,Apartment,238,668,1,1,13,30,0.9,4.6,2.6,2350000
+The Nilgiris,Ooty Town,Land,1177,0,0,0,0,60,6.3,2.8,3.5,4854000
+Thanjavur,Medical College Road,House,1257,973,2,2,5,20,7.3,0.9,5.2,5074000
+Tirunelveli,Palayamkottai,Land,1829,0,0,0,0,24,4.8,3.2,6.6,5410000
+Tuticorin,Bryant Nagar,Land,3700,0,0,0,0,24,4.9,1.9,9.7,9240000
+Krishnagiri,Bagalur Road,Land,1800,0,0,0,0,40,6.6,3.4,0.8,6031000
+Kanniyakumari,Vadasery,Apartment,903,2236,4,4,18,24,1.7,3.0,7.0,6753000
+Dindigul,Kodaikanal,House,876,570,1,1,7,30,2.8,0.8,8.8,3442000
+Karur,Kulithalai,House,3046,2092,4,4,0,20,3.9,4.7,8.2,8606000
+Namakkal,Namakkal Town,House,1842,1208,2,2,6,40,1.1,1.9,2.2,6689000
+Cuddalore,Neyveli,Apartment,362,1112,2,2,8,60,1.6,5.1,2.7,4143000
+Ranipet,Ranipet SIPCOT,Apartment,423,1149,2,2,11,20,3.2,4.8,1.4,3666000
+Villupuram,Tindivanam,Apartment,409,976,2,2,6,40,7.1,5.3,0.9,2806000
+Tiruvannamalai,Polur,Land,4900,0,0,0,0,30,7.8,1.6,0.7,6794000
+Pudukkottai,Aranthangi,Apartment,456,1025,2,2,15,24,2.1,3.9,3.0,2199000
+Sivaganga,Karaikudi,Apartment,575,1523,3,3,5,60,5.0,1.2,4.1,5739000
+Virudhunagar,Rajapalayam,House,1599,1105,2,2,28,30,5.8,3.1,2.9,3782000
+Theni,Periyakulam,House,3045,2030,4,4,24,24,3.5,2.4,1.8,7008000
+Tenkasi,Kadayanallur,House,1565,1145,2,2,25,20,4.8,2.9,6.3,3259000
+Ramanathapuram,Paramakudi,House,825,1241,2,2,20,20,3.6,1.7,1.0,2639000
+Nagapattinam,Kilvelur,Apartment,595,1485,3,3,8,15,1.1,2.3,5.6,3127000
+Mayiladuthurai,Kuthalam,Land,3616,0,0,0,0,40,8.0,6.0,7.6,4039000
+Thiruvarur,Thiruthuraipoondi,Land,4753,0,0,0,0,24,6.3,2.5,4.2,5592000
+Ariyalur,Jayankondam,Apartment,950,2252,4,4,10,20,2.0,4.5,4.9,5367000
+Perambalur,Veppanthattai,Apartment,679,2231,4,4,4,30,6.2,4.2,2.3,4926000
+Dharmapuri,Harur,Land,1807,0,0,0,0,60,0.3,4.9,8.4,2740000
+Kallakurichi,Chinnasalem,Apartment,202,627,1,1,10,60,4.4,2.1,0.5,1625000
+Tirupathur,Jolarpettai,Apartment,759,2173,4,4,14,20,7.6,0.6,4.0,4630000
+Chennai,Anna Nagar,Land,4875,0,0,0,0,15,5.5,1.2,8.3,50949000
+Coimbatore,Race Course,Land,866,0,0,0,0,30,2.4,1.6,6.7,5369000
+Madurai,Thirunagar,Land,783,0,0,0,0,24,6.9,2.6,1.8,2565000
+Tiruchirappalli,KK Nagar,House,1029,814,1,1,15,30,7.6,5.2,1.6,4620000
+Chengalpattu,Kelambakkam,Apartment,498,1110,2,2,14,40,1.8,4.4,4.8,4451000
+Kanchipuram,Walajabad,House,1568,1250,2,2,9,20,4.3,5.5,8.8,6177000
+Thiruvallur,Thiruvallur Town,Land,1056,0,0,0,0,60,6.4,2.5,8.3,3225000
+Salem,Attur,House,850,1119,2,2,28,30,3.2,4.0,7.1,3374000
+Tiruppur,Palladam Road,Apartment,424,1173,2,2,17,40,2.5,5.5,7.1,3064000
+Erode,Thindal,Land,1014,0,0,0,0,15,4.1,4.7,4.3,2749000
+Vellore,Katpadi,House,1252,1826,3,3,0,15,5.2,4.1,4.8,7230000
+The Nilgiris,Coonoor,Land,1262,0,0,0,0,60,3.8,2.9,1.1,5116000
+Thanjavur,Kumbakonam,Apartment,361,878,2,2,5,20,6.7,3.7,2.0,2711000
+Tirunelveli,Palayamkottai,House,2486,1962,4,4,26,20,3.6,1.2,7.2,9847000
+Tuticorin,Millerpuram,House,1501,2176,4,4,7,24,3.7,3.7,0.8,7650000
+Krishnagiri,Hosur,House,974,1589,3,3,5,15,2.8,1.3,6.8,6316000
+Kanniyakumari,Nagercoil,House,1803,2628,5,5,13,15,6.6,2.1,6.4,8918000
+Dindigul,Palani,Land,2404,0,0,0,0,24,1.6,2.5,3.4,5168000
+Karur,Thanthonimalai,House,1055,812,1,1,3,24,5.3,2.3,1.0,4133000
+Namakkal,Tiruchengode,Land,1035,0,0,0,0,15,4.9,5.9,7.1,1924000
+Cuddalore,Chidambaram,Apartment,831,2208,4,4,7,60,4.0,2.1,6.2,7341000
+Ranipet,Ranipet SIPCOT,Land,2412,0,0,0,0,40,6.1,0.9,2.6,5562000
+Villupuram,Villupuram Town,Land,610,0,0,0,0,30,2.5,1.1,2.3,1270000
+Tiruvannamalai,Arni,House,883,1294,2,2,26,24,1.2,2.0,7.9,2813000
+Pudukkottai,Pudukkottai Town,Land,1206,0,0,0,0,60,2.8,1.6,5.5,2462000
+Sivaganga,Manamadurai,House,799,677,1,1,30,20,3.7,0.2,8.7,1602000
+Virudhunagar,Sivakasi,Land,859,0,0,0,0,40,6.7,5.6,2.6,1812000
+Theni,Bodinayakanur,Land,1597,0,0,0,0,20,2.1,1.2,2.7,2497000
+Tenkasi,Courtallam,Land,1070,0,0,0,0,30,0.8,5.8,4.2,2140000
+Ramanathapuram,Mudukulathur,Apartment,508,1336,3,3,17,30,0.4,2.4,8.6,2483000
+Nagapattinam,Kilvelur,House,835,621,1,1,4,24,3.7,2.4,6.2,2225000
+Mayiladuthurai,Mayiladuthurai Town,Land,2451,0,0,0,0,40,5.9,2.4,4.2,4628000
+Thiruvarur,Thiruthuraipoondi,House,781,595,1,1,6,24,5.2,3.6,4.3,1999000
+Ariyalur,Sendurai,Apartment,478,1549,3,3,12,60,2.9,4.3,6.5,3506000
+Perambalur,Kunnam,Land,587,0,0,0,0,15,7.4,2.3,7.2,579000
+Dharmapuri,Pennagaram,Apartment,305,961,2,2,2,20,2.2,3.7,9.5,2062000
+Kallakurichi,Chinnasalem,House,1492,2090,4,4,9,40,7.8,0.7,9.1,5152000
+Tirupathur,Jolarpettai,House,777,625,1,1,11,60,3.4,5.3,7.4,2270000
+Chennai,Anna Nagar,House,3075,2041,4,4,22,60,3.3,2.0,9.9,44134000
+Coimbatore,Gandhipuram,House,1000,750,1,1,3,60,3.6,1.2,2.1,7676000
+Madurai,KK Nagar,Land,2462,0,0,0,0,15,6.0,4.9,2.2,10934000
+Tiruchirappalli,Woraiyur,Land,1466,0,0,0,0,60,1.5,1.9,4.0,5853000
+Chengalpattu,Kelambakkam,Land,699,0,0,0,0,30,5.4,0.8,0.9,3330000
+Kanchipuram,Kanchipuram Town,Land,1574,0,0,0,0,40,6.4,2.4,5.3,5600000
+Thiruvallur,Poonamallee,House,3011,4715,6,6,12,24,3.1,5.4,10.0,19214000
+Salem,Hasthampatti,Apartment,375,963,2,2,16,15,0.2,5.2,4.2,3267000
+Tiruppur,Kumaran Road,House,2398,1864,3,3,30,40,5.6,5.2,5.3,10717000
+Erode,Perundurai Road,House,1074,829,2,2,2,15,7.8,4.5,6.9,4559000
+Vellore,Bagayam,Apartment,386,1201,2,2,16,60,7.3,4.5,3.2,3488000
+The Nilgiris,Ooty Town,Land,2993,0,0,0,0,15,2.6,4.1,5.6,11711000
+Thanjavur,Medical College Road,House,2372,2013,4,4,0,40,2.1,1.4,7.6,11011000
+Tirunelveli,Melapalayam,Apartment,286,895,2,2,17,24,1.9,1.7,4.9,2321000
+Tuticorin,Kovilpatti,Land,4766,0,0,0,0,60,2.8,1.5,5.9,10809000
+Krishnagiri,Denkanikottai,Apartment,596,1789,4,4,3,60,5.9,2.4,6.5,4735000
+Kanniyakumari,Nagercoil,Land,4844,0,0,0,0,60,4.8,1.3,9.4,16089000
+Dindigul,Kodaikanal,Apartment,518,1159,2,2,10,40,5.9,2.0,6.0,4477000
+Karur,Vengamedu,House,3067,2494,5,5,9,40,4.8,0.8,0.4,12330000
+Namakkal,Paramathi Velur,House,2958,2105,4,4,22,20,4.9,1.0,6.8,6815000
+Cuddalore,Panruti,House,3035,2407,4,4,27,20,4.1,4.3,4.0,7515000
+Ranipet,Arcot,House,2450,1991,4,4,29,15,7.4,4.7,8.6,6024000
+Villupuram,Villupuram Town,House,1550,1232,2,2,9,24,3.5,2.9,3.7,4986000
+Tiruvannamalai,Tiruvannamalai Town,House,1763,2792,5,5,14,40,3.3,1.0,7.6,7766000
+Pudukkottai,Alangudi,House,2400,3128,6,6,23,30,2.5,1.0,2.4,7554000
+Sivaganga,Karaikudi,House,964,814,1,1,5,20,3.1,5.9,6.9,3286000
+Virudhunagar,Sivakasi,Apartment,546,1791,4,4,7,60,2.8,2.7,1.7,7045000
+Theni,Bodinayakanur,House,2972,4891,6,6,20,20,5.3,2.4,7.0,10418000
+Tenkasi,Kadayanallur,House,1807,1381,3,3,18,15,1.1,0.9,6.5,4244000
+Ramanathapuram,Ramanathapuram Town,Apartment,424,1333,3,3,10,20,3.2,6.0,7.1,3320000
+Nagapattinam,Velankanni,House,3085,2325,4,4,18,60,0.4,3.4,5.5,9572000
+Mayiladuthurai,Mayiladuthurai Town,Apartment,367,960,2,2,10,20,7.7,5.4,2.1,2395000
+Thiruvarur,Mannargudi,House,771,1158,2,2,11,60,1.5,3.5,8.6,3218000
+Ariyalur,Jayankondam,House,1825,2697,5,5,18,60,0.2,1.9,9.5,6077000
+Perambalur,Veppanthattai,House,2361,1623,3,3,9,24,4.9,3.2,7.0,5243000
+Dharmapuri,Harur,Apartment,676,1769,4,4,8,40,4.5,3.6,3.0,4408000
+Kallakurichi,Ulundurpet,House,1087,843,2,2,8,15,7.6,4.1,9.4,2865000
+Tirupathur,Ambur,House,1489,1202,2,2,12,40,5.3,5.0,6.2,4155000
+Chennai,OMR Sholinganallur,Land,834,0,0,0,0,24,1.2,0.8,5.6,7935000
+Coimbatore,Peelamedu,Apartment,383,858,2,2,7,24,1.3,4.8,3.0,3917000
+Madurai,Anna Nagar,Apartment,823,2172,4,4,22,15,1.6,4.4,3.3,7918000
+Tiruchirappalli,Srirangam,House,3049,2473,4,4,21,40,1.0,0.5,3.4,18083000
+Chengalpattu,Kelambakkam,House,1789,2427,4,4,18,30,3.9,0.9,0.4,12419000
+Kanchipuram,Kanchipuram Town,Apartment,682,1850,4,4,14,60,7.8,4.3,2.7,7091000
+Thiruvallur,Thiruvallur Town,House,3008,2471,4,4,30,24,7.6,3.2,7.3,10498000
+Salem,Hasthampatti,Apartment,318,1033,2,2,9,60,0.8,4.4,9.5,4649000
+Tiruppur,Dharapuram Road,Apartment,382,1021,2,2,21,15,7.7,2.7,5.2,2135000
+Erode,Bhavani,House,858,1372,2,2,7,30,0.3,1.3,8.4,4692000
+Vellore,Gudiyatham,House,3084,4224,6,6,11,15,4.9,5.8,6.8,12911000
+The Nilgiris,Kotagiri,Apartment,521,1546,3,3,17,30,4.1,1.2,9.7,4516000
+Thanjavur,Medical College Road,Land,4850,0,0,0,0,30,2.5,1.4,7.5,14181000
+Tirunelveli,Melapalayam,Apartment,765,2167,4,4,19,60,4.2,5.4,9.4,5428000
+Tuticorin,harbour Bypass,House,775,534,1,1,16,15,2.9,4.4,4.2,2545000
+Krishnagiri,Bagalur Road,House,1551,1121,2,2,28,30,0.3,4.7,2.7,6052000
+Kanniyakumari,Marthandam,Land,2351,0,0,0,0,30,5.3,2.7,1.7,5990000
+Dindigul,Palani,Land,591,0,0,0,0,24,0.5,2.5,7.5,1281000
+Karur,Kulithalai,Apartment,413,1001,2,2,12,24,1.1,3.0,5.1,2202000
+Namakkal,Paramathi Velur,Land,610,0,0,0,0,15,6.4,0.9,3.6,862000
+Cuddalore,Chidambaram,House,1471,2058,4,4,4,40,6.0,2.7,3.1,6915000
+Ranipet,Arcot,Land,2400,0,0,0,0,15,6.9,6.0,2.7,3824000
+Villupuram,Villupuram Town,House,2388,1615,3,3,1,40,5.0,1.3,8.6,7301000
+Tiruvannamalai,Tiruvannamalai Town,Apartment,686,1812,4,4,22,30,0.3,1.4,8.7,4434000
+Pudukkottai,Alangudi,Land,1478,0,0,0,0,30,3.9,3.2,6.5,1940000
+Sivaganga,Devakottai,Apartment,187,610,1,1,10,60,3.5,2.1,0.8,1660000
+Virudhunagar,Aruppukkottai,Land,1835,0,0,0,0,40,1.0,1.3,9.5,2706000
+Theni,Theni Town,House,2442,3749,6,6,19,60,4.5,5.2,3.5,9796000
+Tenkasi,Sankarankovil,Land,4780,0,0,0,0,30,0.9,0.8,6.4,6756000
+Ramanathapuram,Rameswaram,Land,1827,0,0,0,0,30,7.4,0.6,5.6,3101000
+Nagapattinam,Velankanni,House,1293,2143,4,4,14,20,0.5,1.3,5.6,5569000
+Mayiladuthurai,Mayiladuthurai Town,Apartment,246,631,1,1,22,15,4.0,3.2,9.5,1400000
+Thiruvarur,Thiruthuraipoondi,Land,2476,0,0,0,0,40,0.7,5.8,2.1,3417000
+Ariyalur,Ariyalur Town,Land,1502,0,0,0,0,40,3.2,4.7,4.2,2055000
+Perambalur,Kunnam,House,1578,2382,4,4,9,40,5.6,5.3,8.0,5803000
+Dharmapuri,Palacode,House,1160,972,2,2,8,40,1.1,1.5,5.5,3399000
+Kallakurichi,Sankarapuram,Apartment,321,810,2,2,20,15,5.2,1.6,8.3,1301000
+Tirupathur,Vaniyambadi,Land,4825,0,0,0,0,60,7.1,1.7,1.6,8787000
+Chennai,T. Nagar,House,1015,1537,3,3,27,15,6.6,1.5,9.7,14411000
+Coimbatore,Saravanampatti,Land,4891,0,0,0,0,60,5.6,5.7,2.8,20926000
+Madurai,Mattuthavani,Land,2389,0,0,0,0,24,1.8,3.9,8.6,9196000
+Tiruchirappalli,KK Nagar,House,2995,2240,4,4,23,30,0.9,1.3,2.1,14191000
+Chengalpattu,Mahindra World City,Land,1167,0,0,0,0,20,7.1,4.9,7.0,4177000
+Kanchipuram,Walajabad,Land,575,0,0,0,0,60,7.8,0.8,5.4,1672000
+Thiruvallur,Avadi,Land,1171,0,0,0,0,15,6.2,3.9,0.7,4059000
+Salem,Attur,Land,1771,0,0,0,0,15,7.7,0.8,7.4,3565000
+Tiruppur,Dharapuram Road,Apartment,426,1117,2,2,8,30,6.6,2.0,4.9,3081000
+Erode,Perundurai Road,Land,2386,0,0,0,0,15,1.0,1.9,5.3,7364000
+Vellore,Gandhi Nagar,Land,2378,0,0,0,0,30,3.2,2.2,3.1,7864000
+The Nilgiris,Ooty Town,Land,761,0,0,0,0,24,3.0,3.8,1.4,3084000
+Thanjavur,New Bus Stand,House,2427,1716,3,3,28,24,4.9,4.1,1.8,7950000
+Tirunelveli,Tirunelveli Town,House,788,1070,2,2,4,24,6.5,4.3,1.0,3890000
+Tuticorin,Kovilpatti,Apartment,382,851,2,2,5,15,4.7,5.8,3.0,2131000
+Krishnagiri,Krishnagiri Town,Land,1785,0,0,0,0,30,4.0,5.8,6.1,4333000
+Kanniyakumari,Vadasery,House,3008,2304,4,4,13,40,4.1,3.3,5.5,12821000
+Dindigul,Palani,House,1292,874,2,2,3,20,3.0,1.4,8.6,3994000
+Karur,Karur Town,House,1512,1050,2,2,23,20,2.5,1.0,8.6,4768000
+Namakkal,Tiruchengode,House,898,734,1,1,27,15,5.6,2.7,0.8,2575000
+Cuddalore,Neyveli,House,1488,2214,4,4,4,15,2.1,0.3,8.4,7216000
+Ranipet,Walajapet,House,1178,973,2,2,1,60,2.8,4.7,7.0,4116000
+Villupuram,Tindivanam,House,1591,2232,4,4,18,15,3.3,2.7,9.5,5500000
+Tiruvannamalai,Tiruvannamalai Town,House,1004,663,1,1,12,20,2.3,0.7,4.0,2833000
+Pudukkottai,Pudukkottai Town,Apartment,548,1781,4,4,11,30,3.9,4.0,4.2,5148000
+Sivaganga,Sivaganga Town,Land,611,0,0,0,0,15,0.8,3.7,8.5,905000
+Virudhunagar,Sivakasi,Land,1158,0,0,0,0,40,0.3,5.5,2.1,2562000
+Theni,Theni Town,Apartment,204,650,1,1,9,40,0.6,5.9,5.0,1948000
+Tenkasi,Sankarankovil,Apartment,598,1476,3,3,3,30,4.1,2.0,4.1,3742000
+Ramanathapuram,Ramanathapuram Town,House,2959,2013,4,4,14,20,0.4,4.8,4.9,7386000
+Nagapattinam,Nagapattinam Town,Apartment,386,1024,2,2,19,20,7.1,4.9,6.6,2248000
+Mayiladuthurai,Kuthalam,House,1460,2350,4,4,12,20,2.8,2.3,8.6,5229000
+Thiruvarur,Thiruvarur Town,Apartment,455,1058,2,2,17,40,5.1,3.1,8.1,2739000
+Ariyalur,Ariyalur Town,House,1297,866,2,2,5,30,2.6,5.6,1.9,3375000
+Perambalur,Alathur,Land,981,0,0,0,0,30,7.8,4.6,4.6,1047000
+Dharmapuri,Pennagaram,Land,1062,0,0,0,0,24,3.3,5.2,9.2,1108000
+Kallakurichi,Sankarapuram,House,2360,1837,3,3,23,60,3.4,2.8,8.8,5396000
+Tirupathur,Tirupathur Town,Land,807,0,0,0,0,15,2.5,1.1,4.2,1374000
+Chennai,Velachery,House,1477,1176,2,2,29,24,3.8,3.9,9.0,15567000
+Coimbatore,Gandhipuram,Apartment,886,2187,4,4,15,20,3.3,0.6,3.6,8767000
+Madurai,Mattuthavani,Land,4758,0,0,0,0,20,7.6,1.0,2.4,19024000
+Tiruchirappalli,KK Nagar,Land,1155,0,0,0,0,24,6.4,5.9,2.4,4091000
+Chengalpattu,Chengalpattu Town,Land,826,0,0,0,0,60,1.6,1.0,3.0,3660000
+Kanchipuram,Walajabad,Apartment,269,621,1,1,13,40,1.9,5.4,2.1,1758000
+Thiruvallur,Poonamallee,Land,1061,0,0,0,0,24,7.5,3.0,5.5,3818000
+Salem,Attur,House,2498,1785,3,3,26,15,4.6,5.4,2.2,7991000
+Tiruppur,Palladam Road,Land,2417,0,0,0,0,30,7.5,3.1,3.4,6489000
+Erode,Perundurai Road,Apartment,262,637,1,1,6,20,5.1,3.9,5.9,2318000
+Vellore,Gudiyatham,Apartment,277,657,1,1,0,40,3.1,2.2,9.5,1750000
+The Nilgiris,Kotagiri,House,1540,1168,2,2,16,15,5.7,4.0,4.7,6359000
+Thanjavur,Kumbakonam,Land,1088,0,0,0,0,20,3.8,2.4,5.7,2717000
+Tirunelveli,Melapalayam,Apartment,345,821,2,2,3,60,5.5,3.9,7.1,2604000
+Tuticorin,Millerpuram,House,1775,1332,2,2,25,30,1.0,4.5,6.4,6157000
+Krishnagiri,Krishnagiri Town,Apartment,517,1170,2,2,11,20,1.9,2.8,4.0,3483000
+Kanniyakumari,Kanyakumari Town,House,1207,849,2,2,21,60,5.7,4.5,0.4,4783000
+Dindigul,Oddanchatram,House,1045,1575,3,3,23,15,7.2,2.6,0.5,3525000
+Karur,Karur Town,Land,1250,0,0,0,0,40,7.9,1.6,9.7,3096000
+Namakkal,Paramathi Velur,Land,1882,0,0,0,0,60,3.2,4.4,4.2,3241000
+Cuddalore,Neyveli,Land,1591,0,0,0,0,20,4.1,3.9,7.9,2953000
+Ranipet,Walajapet,Land,957,0,0,0,0,15,0.4,0.3,7.8,1661000
+Villupuram,Villupuram Town,House,2441,1905,3,3,7,15,6.0,1.0,4.7,7264000
+Tiruvannamalai,Tiruvannamalai Town,House,955,731,1,1,3,30,6.2,4.0,3.0,2932000
+Pudukkottai,Pudukkottai Town,Land,1803,0,0,0,0,24,2.2,1.2,1.1,3279000
+Sivaganga,Manamadurai,Apartment,783,1808,4,4,20,30,0.8,5.8,1.0,3582000
+Virudhunagar,Virudhunagar Town,Land,580,0,0,0,0,15,7.2,4.0,6.4,977000
+Theni,Bodinayakanur,House,1181,774,1,1,0,40,4.9,0.2,5.4,3386000
+Tenkasi,Courtallam,Land,1171,0,0,0,0,24,1.1,1.5,3.5,2471000
+Ramanathapuram,Rameswaram,Land,1569,0,0,0,0,30,1.8,0.7,7.2,2874000
+Nagapattinam,Vedaranyam,House,3021,4051,6,6,25,30,7.4,1.7,2.2,8350000
+Mayiladuthurai,Kuthalam,Land,2419,0,0,0,0,20,7.6,3.0,8.9,2835000
+Thiruvarur,Thiruvarur Town,House,2966,2455,4,4,30,30,1.8,2.2,9.0,7152000
+Ariyalur,Udayarpalayam,Land,796,0,0,0,0,60,7.6,3.3,4.2,832000
+Perambalur,Alathur,Apartment,367,1059,2,2,0,24,2.1,1.4,3.9,2537000
+Dharmapuri,Dharmapuri Town,House,1766,1360,2,2,16,20,3.8,4.8,9.0,4393000
+Kallakurichi,Sankarapuram,House,3061,2185,4,4,6,60,0.8,5.4,4.4,7425000
+Tirupathur,Jolarpettai,House,1248,816,1,1,0,24,3.5,0.9,2.0,3460000
+Chennai,OMR Sholinganallur,Apartment,259,653,1,1,2,30,2.4,5.1,4.2,4505000
+Coimbatore,Gandhipuram,House,3030,1998,4,4,9,24,2.7,2.2,1.1,20670000
+Madurai,Mattuthavani,House,1776,1171,2,2,0,60,7.7,0.9,3.9,9769000
+Tiruchirappalli,Srirangam,Apartment,685,1528,3,3,22,60,3.6,1.2,2.2,5814000
+Chengalpattu,Mahindra World City,Apartment,606,1548,3,3,12,15,1.1,5.7,1.0,5874000
+Kanchipuram,Sriperumbudur,Apartment,675,1841,4,4,3,40,3.8,0.9,8.7,8482000
+Thiruvallur,Ambattur,House,1507,1210,2,2,22,60,4.0,1.8,7.8,8391000
+Salem,Attur,Apartment,365,819,2,2,1,20,5.3,4.5,2.3,2112000
+Tiruppur,Kumaran Road,House,1885,1343,2,2,30,30,1.7,0.8,2.3,8430000
+Erode,Gobichettipalayam,House,1565,2355,4,4,24,40,1.0,1.0,9.2,6770000
+Vellore,Katpadi,Land,787,0,0,0,0,20,5.6,5.7,5.9,2347000
+The Nilgiris,Ooty Town,House,1585,1114,2,2,29,20,0.3,2.9,2.9,7740000
+Thanjavur,Kumbakonam,House,1519,1002,2,2,12,20,3.3,2.7,3.5,5663000
+Tirunelveli,Tirunelveli Town,Land,3082,0,0,0,0,20,3.3,3.6,5.4,7623000
+Tuticorin,Millerpuram,House,1211,811,1,1,7,15,1.9,0.5,0.6,5052000
+Krishnagiri,Denkanikottai,House,1502,1037,2,2,20,15,1.9,5.0,7.0,4003000
+Kanniyakumari,Marthandam,House,2428,3824,6,6,5,15,1.6,5.5,6.3,12579000
+Dindigul,Dindigul Town,Land,3059,0,0,0,0,24,7.2,1.0,0.4,6775000
+Karur,Vengamedu,Apartment,588,1520,3,3,15,15,1.5,4.6,0.4,4460000
+Namakkal,Paramathi Velur,Land,3678,0,0,0,0,15,4.6,5.9,8.4,4934000
+Cuddalore,Neyveli,Apartment,517,1529,3,3,15,15,2.6,4.5,4.7,3833000
+Ranipet,Arakkonam,Land,4873,0,0,0,0,24,2.5,2.1,5.3,8858000
+Villupuram,Villupuram Town,Land,2957,0,0,0,0,30,6.9,4.0,1.7,5172000
+Tiruvannamalai,Arni,House,820,1288,2,2,28,60,0.9,5.5,4.0,3040000
+Pudukkottai,Alangudi,Land,1529,0,0,0,0,60,2.9,2.1,6.0,2297000
+Sivaganga,Devakottai,Apartment,473,1496,3,3,0,15,3.6,2.8,9.7,3787000
+Virudhunagar,Virudhunagar Town,House,1027,680,1,1,9,20,4.3,1.9,5.7,2745000
+Theni,Theni Town,Land,1750,0,0,0,0,40,1.2,3.0,0.3,3466000
+Tenkasi,Courtallam,House,1789,2836,5,5,4,24,6.3,3.1,9.6,8686000
+Ramanathapuram,Rameswaram,House,1048,883,2,2,3,15,2.5,0.4,9.3,3449000
+Nagapattinam,Kilvelur,House,1785,2462,4,4,4,20,4.6,4.1,3.4,6416000
+Mayiladuthurai,Sirkazhi,Land,1046,0,0,0,0,15,2.5,5.6,4.8,1542000
+Thiruvarur,Nannilam,Land,1869,0,0,0,0,40,3.6,2.0,9.4,2191000
+Ariyalur,Udayarpalayam,House,3057,2073,4,4,29,30,3.8,5.5,0.6,4894000
+Perambalur,Kunnam,House,1163,1694,3,3,12,24,1.2,3.4,5.8,3994000
+Dharmapuri,Pennagaram,Apartment,331,852,2,2,9,40,3.8,0.5,0.8,1911000
+Kallakurichi,Sankarapuram,Apartment,231,699,1,1,4,15,6.0,4.1,7.5,1415000
+Tirupathur,Jolarpettai,Land,674,0,0,0,0,60,5.2,1.1,6.4,1094000
+Chennai,Adyar,Land,1202,0,0,0,0,15,1.4,5.3,5.3,13792000
+Coimbatore,RS Puram,Apartment,923,2183,4,4,17,30,3.2,5.6,3.2,10033000
+Madurai,Thirunagar,House,986,1541,3,3,5,60,5.0,2.7,6.5,6674000
+Tiruchirappalli,Woraiyur,Land,3044,0,0,0,0,30,2.5,4.1,9.6,10366000
+Chengalpattu,Chengalpattu Town,House,1267,922,2,2,18,15,3.8,4.9,1.7,5483000
+Kanchipuram,Walajabad,Land,1452,0,0,0,0,24,7.7,2.9,7.3,3800000
+Thiruvallur,Poonamallee,House,1766,1201,2,2,20,40,1.8,5.4,5.4,9296000
+Salem,Hasthampatti,House,1467,2285,4,4,12,20,2.4,4.6,3.2,9710000
+Tiruppur,Kangeyam,House,1183,1816,3,3,18,40,5.7,3.1,6.7,5129000
+Erode,Bhavani,Apartment,282,895,2,2,21,15,0.6,5.1,1.8,1808000
+Vellore,Gandhi Nagar,Apartment,827,1856,4,4,2,60,6.4,0.8,8.8,7780000
+The Nilgiris,Kotagiri,Land,594,0,0,0,0,60,0.8,4.6,6.2,2026000
+Thanjavur,Pattukkottai,House,1523,1216,2,2,13,60,4.7,1.4,2.7,5635000
+Tirunelveli,Vannarpettai,Land,951,0,0,0,0,15,5.1,4.1,2.3,2589000
+Tuticorin,Kovilpatti,House,2485,2028,4,4,18,15,2.9,4.2,9.6,7493000
+Krishnagiri,Krishnagiri Town,House,2446,3736,6,6,4,40,6.9,4.8,4.6,13216000
+Kanniyakumari,Marthandam,Land,1224,0,0,0,0,30,2.0,3.7,3.5,3420000
+Dindigul,Kodaikanal,House,886,727,1,1,29,24,0.7,5.3,9.7,3098000
+Karur,Karur Town,House,1157,849,2,2,6,15,4.5,5.4,6.0,4027000
+Namakkal,Namakkal Town,Land,610,0,0,0,0,40,6.6,2.1,7.6,1377000
+Cuddalore,Manjakuppam,Land,891,0,0,0,0,15,7.6,3.7,6.2,1763000
+Ranipet,Arcot,Land,1860,0,0,0,0,15,1.0,3.1,2.5,3359000
+Villupuram,Tindivanam,Land,4847,0,0,0,0,15,0.4,4.7,2.2,8388000
+Tiruvannamalai,Girivalam Path,House,2459,1655,3,3,3,15,3.2,2.4,1.5,8581000
+Pudukkottai,Aranthangi,House,1752,1400,3,3,28,24,3.6,0.5,2.6,4213000
+Sivaganga,Karaikudi,Apartment,228,626,1,1,9,15,7.0,1.6,0.9,1781000
+Virudhunagar,Rajapalayam,House,2381,3168,6,6,30,20,8.0,1.0,4.2,7026000
+Theni,Cumbum,House,1243,1761,3,3,20,24,7.2,5.2,4.6,3797000
+Tenkasi,Sankarankovil,Land,4874,0,0,0,0,40,4.1,0.5,9.0,6900000
+Ramanathapuram,Rameswaram,Apartment,655,1552,3,3,4,40,2.0,4.5,2.3,5153000
+Nagapattinam,Velankanni,House,2958,2270,4,4,9,60,6.2,5.7,0.5,9744000
+Mayiladuthurai,Mayiladuthurai Town,Land,2961,0,0,0,0,40,3.2,0.3,4.0,5462000
+Thiruvarur,Nannilam,Land,1756,0,0,0,0,30,4.4,4.0,0.6,2201000
+Ariyalur,Sendurai,Apartment,658,1552,3,3,13,24,6.5,3.6,7.6,2812000
+Perambalur,Perambalur Town,Apartment,854,2214,4,4,18,40,3.2,4.4,6.9,5612000
+Dharmapuri,Palacode,Land,621,0,0,0,0,30,3.8,6.0,2.6,818000
+Kallakurichi,Sankarapuram,Land,620,0,0,0,0,20,6.2,1.9,5.8,665000
+Tirupathur,Vaniyambadi,Apartment,469,1282,3,3,0,40,0.3,2.0,6.7,4493000
+Chennai,Velachery,Land,698,0,0,0,0,24,3.9,5.1,2.4,6805000
+Coimbatore,Peelamedu,Apartment,556,1293,3,3,4,40,2.6,0.6,2.0,6662000
+Madurai,KK Nagar,Land,1079,0,0,0,0,40,5.3,1.5,6.6,5503000
+Tiruchirappalli,Woraiyur,Land,1515,0,0,0,0,40,5.8,0.6,7.2,4979000
+Chengalpattu,Mahindra World City,House,1478,1030,2,2,10,15,4.9,2.2,1.1,7962000
+Kanchipuram,Walajabad,Land,1835,0,0,0,0,30,7.0,1.0,3.5,5252000
+Thiruvallur,Poonamallee,House,956,661,1,1,10,24,5.1,1.1,0.7,5020000
+Salem,Attur,Apartment,283,694,1,1,12,60,2.9,1.4,8.4,1919000
+Tiruppur,Avinashi Road,Apartment,749,1828,4,4,16,20,4.6,6.0,6.4,6195000
+Erode,Bhavani,House,1825,2612,5,5,25,40,4.3,2.0,2.2,7695000
+Vellore,Sathuvachari,Land,2442,0,0,0,0,24,6.0,0.9,2.6,6693000
+The Nilgiris,Ooty Town,Apartment,501,1182,2,2,4,60,4.0,1.5,7.9,6369000
+Thanjavur,New Bus Stand,Apartment,452,1303,3,3,2,30,5.5,4.1,6.2,4670000
+Tirunelveli,Vannarpettai,House,1453,1066,2,2,24,60,7.1,1.3,2.0,6137000
+Tuticorin,Kovilpatti,House,968,797,1,1,29,20,7.0,5.0,0.5,2551000
+Krishnagiri,Denkanikottai,House,1236,955,2,2,23,30,5.6,1.6,3.1,3397000
+Kanniyakumari,Marthandam,Apartment,720,2249,4,4,5,30,5.1,4.5,4.5,7301000
+Dindigul,Dindigul Town,Land,2432,0,0,0,0,15,4.8,2.3,6.6,5109000
+Karur,Karur Town,Apartment,625,1796,4,4,10,15,2.0,3.1,0.8,6202000
+Namakkal,Tiruchengode,Land,1597,0,0,0,0,60,7.1,4.4,4.5,3860000
+Cuddalore,Chidambaram,Land,1193,0,0,0,0,24,1.5,1.9,5.0,2380000
+Ranipet,Walajapet,Apartment,502,1180,2,2,5,15,7.4,4.1,1.7,2743000
+Villupuram,Villupuram Town,Apartment,217,657,1,1,18,40,4.4,1.3,5.0,1755000
+Tiruvannamalai,Arni,House,2980,2194,4,4,8,30,2.5,0.8,7.2,8206000
+Pudukkottai,Alangudi,Apartment,374,1203,2,2,5,60,5.4,5.8,8.1,3046000
+Sivaganga,Devakottai,House,1159,969,2,2,25,60,4.2,4.7,7.2,2908000
+Virudhunagar,Virudhunagar Town,Apartment,205,641,1,1,12,60,6.7,3.8,9.5,1879000
+Theni,Periyakulam,House,1522,1182,2,2,2,24,3.9,3.0,2.1,4889000
+Tenkasi,Courtallam,Land,657,0,0,0,0,15,4.0,3.7,7.2,1205000
+Ramanathapuram,Mudukulathur,House,1026,1692,3,3,21,20,5.2,3.0,6.7,3197000
+Nagapattinam,Vedaranyam,House,3023,2235,4,4,7,40,4.0,0.8,1.4,7799000
+Mayiladuthurai,Mayiladuthurai Town,Land,1073,0,0,0,0,24,5.4,2.2,4.2,1892000
+Thiruvarur,Nannilam,House,3054,2456,4,4,8,60,2.0,1.9,5.2,8369000
+Ariyalur,Udayarpalayam,House,1506,1225,2,2,9,30,3.5,1.7,0.8,3443000
+Perambalur,Kunnam,House,1834,1390,3,3,30,20,4.4,4.7,1.4,3487000
+Dharmapuri,Pennagaram,Land,762,0,0,0,0,60,2.8,2.2,7.7,980000
+Kallakurichi,Sankarapuram,House,1191,1706,3,3,6,20,6.7,2.5,7.3,4188000
+Tirupathur,Ambur,Apartment,558,1822,4,4,9,15,6.8,4.6,5.4,4600000
+Chennai,Adyar,House,3046,4119,6,6,23,60,2.1,1.8,1.5,55375000
+Coimbatore,RS Puram,Land,688,0,0,0,0,40,5.8,4.6,4.3,4285000
+Madurai,KK Nagar,Land,1532,0,0,0,0,40,6.4,1.3,6.2,7333000
+Tiruchirappalli,Thillai Nagar,Land,3046,0,0,0,0,30,1.8,1.7,6.7,14412000
+Chengalpattu,Maraimalai Nagar,Land,3679,0,0,0,0,30,4.6,3.0,9.1,12632000
+Kanchipuram,Kanchipuram Town,Apartment,289,867,2,2,0,60,3.3,2.4,5.6,4129000
+Thiruvallur,Ambattur,House,2971,2031,4,4,27,30,4.6,3.9,3.5,15944000
+Salem,Attur,Land,4809,0,0,0,0,20,3.3,5.1,5.4,10132000
+Tiruppur,Dharapuram Road,Land,4854,0,0,0,0,24,6.0,5.0,0.7,12184000
+Erode,Thindal,House,2410,1908,3,3,16,40,6.4,3.4,3.3,10304000
+Vellore,Katpadi,Apartment,422,1026,2,2,5,30,5.7,2.4,7.6,3911000
+The Nilgiris,Ooty Town,Land,1090,0,0,0,0,30,4.1,3.8,5.4,4208000
+Thanjavur,Medical College Road,Land,1583,0,0,0,0,30,8.0,4.4,8.8,4094000
+Tirunelveli,Melapalayam,House,1845,1291,2,2,14,20,1.3,3.2,2.3,6183000
+Tuticorin,harbour Bypass,Apartment,751,2161,4,4,5,60,8.0,5.6,1.9,7084000
+Krishnagiri,Hosur,Apartment,691,2202,4,4,19,15,2.6,1.3,7.0,7319000
+Kanniyakumari,Vadasery,Land,1220,0,0,0,0,60,4.6,1.5,6.4,3905000
+Dindigul,Oddanchatram,House,1888,1303,2,2,18,24,3.1,4.6,9.4,4429000
+Karur,Vengamedu,Land,2434,0,0,0,0,24,4.6,0.9,5.4,5562000
+Namakkal,Rasipuram,Apartment,400,960,2,2,6,60,7.0,4.1,4.9,2671000
+Cuddalore,Neyveli,Land,585,0,0,0,0,30,7.0,2.1,9.0,1137000
+Ranipet,Arakkonam,House,1850,1345,2,2,15,30,2.8,3.1,1.4,5540000
+Villupuram,Gingee,House,3021,4942,6,6,17,40,6.8,5.7,9.5,10605000
+Tiruvannamalai,Polur,House,3043,4894,6,6,11,40,7.2,4.0,2.0,12475000
+Pudukkottai,Alangudi,House,800,604,1,1,0,20,3.2,1.2,7.6,2227000
+Sivaganga,Devakottai,Land,1458,0,0,0,0,24,7.3,3.1,0.4,2061000
+Virudhunagar,Aruppukkottai,House,1757,2935,5,5,19,60,5.7,1.8,0.9,6839000
+Theni,Cumbum,Land,644,0,0,0,0,60,7.0,4.6,8.1,900000
+Tenkasi,Courtallam,House,2980,2316,4,4,1,20,7.0,1.0,4.4,9592000
+Ramanathapuram,Paramakudi,Apartment,504,1550,3,3,18,20,5.3,4.5,3.5,3206000
+Nagapattinam,Kilvelur,House,799,1198,2,2,23,60,3.3,5.1,6.8,2450000
+Mayiladuthurai,Sirkazhi,House,2350,1790,3,3,3,24,4.9,4.2,4.3,6513000
+Thiruvarur,Thiruvarur Town,House,797,617,1,1,0,30,0.9,5.5,2.1,2561000
+Ariyalur,Ariyalur Town,Land,1498,0,0,0,0,24,3.8,5.3,9.4,1936000
+Perambalur,Kunnam,Land,1855,0,0,0,0,30,5.7,1.2,1.7,2112000
+Dharmapuri,Harur,Land,1473,0,0,0,0,20,1.6,1.9,7.1,1973000
+Kallakurichi,Sankarapuram,Land,959,0,0,0,0,60,4.3,5.0,7.0,1269000
+Tirupathur,Jolarpettai,Land,1503,0,0,0,0,40,1.8,4.3,3.7,2285000
+Chennai,OMR Sholinganallur,House,1205,790,1,1,3,60,6.4,0.7,7.8,13710000
+Coimbatore,Pollachi Road,Land,4758,0,0,0,0,20,3.8,2.1,5.8,15379000
+Madurai,Anna Nagar,House,797,1133,2,2,14,15,1.4,3.0,3.6,5836000
+Tiruchirappalli,Thillai Nagar,House,1571,2201,4,4,11,40,3.8,3.5,4.5,11613000
+Chengalpattu,Chengalpattu Town,House,1777,1430,3,3,30,24,0.5,5.6,2.6,8033000
+Kanchipuram,Kanchipuram Town,Land,3600,0,0,0,0,20,7.4,5.3,9.7,11424000
+Thiruvallur,Gummidipoondi,Apartment,355,849,2,2,4,20,5.4,4.8,0.8,2330000
+Salem,Ammapet,House,1228,856,2,2,6,30,0.2,1.1,8.9,5371000
+Tiruppur,Kumaran Road,Land,1775,0,0,0,0,40,6.8,2.4,4.9,6260000
+Erode,Gobichettipalayam,House,2974,2122,4,4,29,30,5.4,5.0,7.2,8432000
+Vellore,Sathuvachari,Apartment,318,854,2,2,18,60,5.9,2.7,4.1,2587000
+The Nilgiris,Coonoor,Apartment,702,1769,4,4,4,24,3.0,3.1,0.3,7757000
+Thanjavur,Medical College Road,Land,1022,0,0,0,0,30,0.9,2.4,2.0,3204000
+Tirunelveli,Tirunelveli Town,Land,869,0,0,0,0,30,1.6,2.5,5.3,2432000
+Tuticorin,harbour Bypass,House,1031,774,1,1,21,15,5.3,2.5,8.1,3216000
+Krishnagiri,Denkanikottai,House,1179,955,2,2,14,60,3.3,4.7,3.2,4038000
+Kanniyakumari,Kanyakumari Town,House,1586,2613,5,5,2,40,7.8,0.8,2.0,9233000
+Dindigul,Kodaikanal,Apartment,680,2215,4,4,9,60,4.8,1.3,8.2,8623000
+Karur,Kulithalai,House,1225,1604,3,3,8,15,7.1,4.2,2.7,4391000
+Namakkal,Rasipuram,House,1159,845,2,2,5,30,2.7,3.9,6.1,3522000
+Cuddalore,Manjakuppam,Land,3012,0,0,0,0,20,5.1,2.7,3.0,6942000
+Ranipet,Arakkonam,Land,847,0,0,0,0,24,3.1,1.1,9.8,1559000
+Villupuram,Villupuram Town,Land,1470,0,0,0,0,60,6.0,2.7,0.5,3212000
+Tiruvannamalai,Arni,Apartment,502,1198,2,2,11,20,4.7,6.0,6.3,2674000
+Pudukkottai,Alangudi,Apartment,247,687,1,1,5,30,2.3,4.2,2.1,1785000
+Sivaganga,Devakottai,Land,1568,0,0,0,0,20,0.3,2.6,1.6,2400000
+Virudhunagar,Rajapalayam,Land,1567,0,0,0,0,20,0.3,2.1,0.9,2925000
+Theni,Bodinayakanur,House,1263,1036,2,2,15,30,7.5,0.3,3.6,3288000
+Tenkasi,Courtallam,House,874,628,1,1,6,24,3.3,4.0,5.8,2820000
+Ramanathapuram,Paramakudi,Land,4792,0,0,0,0,24,3.7,2.9,1.8,6986000
+Nagapattinam,Vedaranyam,House,1046,1414,3,3,19,15,6.1,1.8,7.5,3129000
+Mayiladuthurai,Mayiladuthurai Town,Land,1052,0,0,0,0,20,1.8,0.8,3.1,1907000
+Thiruvarur,Thiruthuraipoondi,Apartment,387,895,2,2,20,30,7.2,1.8,7.8,1599000
+Ariyalur,Sendurai,House,1523,2253,4,4,29,40,3.3,5.2,5.1,3998000
+Perambalur,Alathur,Land,848,0,0,0,0,40,6.7,4.6,6.7,899000
+Dharmapuri,Pennagaram,Apartment,341,886,2,2,13,30,1.7,0.4,2.5,1904000
+Kallakurichi,Sankarapuram,House,1155,1909,3,3,20,20,4.6,2.9,1.2,3719000
+Tirupathur,Ambur,Apartment,986,2251,4,4,10,20,3.8,4.4,2.6,6029000
+Chennai,T. Nagar,Apartment,918,2190,4,4,14,20,4.7,2.9,6.9,16840000
+Coimbatore,RS Puram,Apartment,333,810,2,2,21,24,7.0,5.5,2.7,3346000
+Madurai,Thirunagar,Apartment,375,901,2,2,20,30,0.7,2.6,2.8,2688000
+Tiruchirappalli,Thillai Nagar,House,2360,1872,3,3,16,60,0.7,4.9,8.3,15607000
+Chengalpattu,Chengalpattu Town,House,1778,2572,5,5,21,15,1.0,5.1,7.7,9300000
+Kanchipuram,Sriperumbudur,Apartment,840,2250,4,4,7,20,2.3,2.1,7.0,9500000
+Thiruvallur,Poonamallee,Land,1459,0,0,0,0,30,2.8,2.8,2.8,6242000
+Salem,Alagapuram,House,1228,1674,3,3,20,15,1.9,2.4,3.8,6539000
+Tiruppur,Dharapuram Road,House,1248,868,2,2,27,20,6.0,4.2,1.7,3813000
+Erode,Thindal,Land,3653,0,0,0,0,15,2.2,4.4,7.5,10301000
+Vellore,Gandhi Nagar,Apartment,648,1508,3,3,15,60,1.4,5.1,3.3,5983000
+The Nilgiris,Gudalur,Land,1502,0,0,0,0,30,0.3,5.7,3.6,3450000
+Thanjavur,Kumbakonam,House,1595,2651,5,5,26,60,6.4,4.0,3.8,7767000
+Tirunelveli,Vannarpettai,House,1279,972,2,2,17,24,5.4,2.5,1.3,5370000
+Tuticorin,Millerpuram,Apartment,461,1048,2,2,7,15,3.7,3.2,2.7,3525000
+Krishnagiri,Denkanikottai,Land,783,0,0,0,0,40,2.3,1.8,7.5,1600000
+Kanniyakumari,Nagercoil,Land,3563,0,0,0,0,20,4.8,3.6,4.8,10543000
+Dindigul,Dindigul Town,Land,4805,0,0,0,0,15,3.6,3.0,1.3,10878000
+Karur,Karur Town,House,1499,1164,2,2,24,40,3.6,5.4,7.3,5129000
+Namakkal,Namakkal Town,Land,3673,0,0,0,0,30,4.9,3.1,2.0,8526000
+Cuddalore,Chidambaram,Land,1562,0,0,0,0,40,2.1,1.8,5.7,3203000
+Ranipet,Arcot,House,966,1515,3,3,3,24,7.2,3.2,5.1,4603000
+Villupuram,Vikravandi,Land,1204,0,0,0,0,60,4.4,1.3,7.9,1995000
+Tiruvannamalai,Polur,Land,1296,0,0,0,0,40,3.9,4.2,9.3,1905000
+Pudukkottai,Aranthangi,Land,1033,0,0,0,0,30,6.3,5.1,6.2,1466000
+Sivaganga,Manamadurai,House,1527,1086,2,2,23,30,6.3,1.8,9.3,3099000
+Virudhunagar,Rajapalayam,House,1464,2110,4,4,25,30,4.6,4.6,0.4,4785000
+Theni,Cumbum,Apartment,551,1297,3,3,0,15,6.6,1.4,6.7,3075000
+Tenkasi,Kadayanallur,Land,3020,0,0,0,0,40,6.0,4.8,6.3,3742000
+Ramanathapuram,Rameswaram,Land,649,0,0,0,0,60,3.9,4.4,4.9,1255000
+Nagapattinam,Vedaranyam,Land,1820,0,0,0,0,40,4.8,0.5,0.8,2350000
+Mayiladuthurai,Tarangambadi,Apartment,766,1779,4,4,18,15,3.9,5.3,1.0,3250000
+Thiruvarur,Mannargudi,House,1292,915,2,2,0,30,2.1,3.5,7.7,3437000
+Ariyalur,Ariyalur Town,Apartment,975,2255,4,4,5,60,5.7,2.0,8.6,6913000
+Perambalur,Kunnam,House,1755,1366,2,2,13,24,1.8,5.8,2.8,3998000
+Dharmapuri,Pennagaram,Apartment,783,1764,4,4,10,40,0.7,5.9,3.9,3869000
+Kallakurichi,Chinnasalem,Land,3578,0,0,0,0,24,5.1,4.5,5.8,4172000
+Tirupathur,Tirupathur Town,House,3060,4548,6,6,28,30,5.0,6.0,7.6,10176000
+Chennai,Tambaram,Land,3660,0,0,0,0,24,0.8,4.0,3.6,26620000
+Coimbatore,Gandhipuram,House,1259,1033,2,2,18,15,5.1,2.5,0.4,8141000
+Madurai,Teppakulam,House,1297,1043,2,2,6,60,5.4,4.7,5.9,8161000
+Tiruchirappalli,Thillai Nagar,Land,1767,0,0,0,0,40,7.6,0.4,1.5,8446000
+Chengalpattu,Mahindra World City,Apartment,567,1289,3,3,6,60,1.8,2.0,4.4,6809000
+Kanchipuram,Kanchipuram Town,Land,1247,0,0,0,0,30,1.2,5.7,0.5,4416000
+Thiruvallur,Thiruvallur Town,House,1079,1715,3,3,3,20,6.2,3.6,1.5,6172000
+Salem,Alagapuram,Land,2398,0,0,0,0,30,6.0,2.3,10.0,7791000
+Tiruppur,Avinashi Road,Apartment,217,610,1,1,13,24,3.9,3.2,9.5,2146000
+Erode,Perundurai Road,House,1208,1611,3,3,20,24,6.7,2.7,8.5,6047000
+Vellore,Bagayam,Land,1195,0,0,0,0,24,5.9,5.4,0.7,2914000
+The Nilgiris,Coonoor,House,3003,4697,6,6,11,20,5.6,4.6,0.9,18577000
+Thanjavur,New Bus Stand,House,2996,2501,5,5,25,20,7.5,5.8,7.5,9582000
+Tirunelveli,Tirunelveli Town,Land,1757,0,0,0,0,30,5.1,5.5,2.9,4589000
+Tuticorin,harbour Bypass,Land,688,0,0,0,0,30,0.5,5.3,9.2,1616000
+Krishnagiri,Bagalur Road,Land,778,0,0,0,0,15,2.9,1.5,4.4,2468000
+Kanniyakumari,Kanyakumari Town,Apartment,241,649,1,1,8,40,3.6,5.2,8.2,2109000
+Dindigul,Kodaikanal,Apartment,374,1126,2,2,4,60,5.8,3.0,7.6,5043000
+Karur,Vengamedu,Land,4776,0,0,0,0,15,6.0,4.4,3.0,9716000
+Namakkal,Rasipuram,Land,4883,0,0,0,0,60,2.5,4.3,4.8,10507000
+Cuddalore,Chidambaram,Apartment,307,705,1,1,12,20,2.8,2.4,1.7,1983000
+Ranipet,Arcot,Apartment,351,1010,2,2,18,15,1.3,0.4,8.0,2282000
+Villupuram,Gingee,Land,1589,0,0,0,0,40,3.4,6.0,4.7,2208000
+Tiruvannamalai,Polur,House,1237,1849,3,3,17,40,7.4,2.2,9.0,4272000
+Pudukkottai,Pudukkottai Town,House,1456,1966,4,4,7,24,6.2,1.7,7.9,6000000
+Sivaganga,Karaikudi,Land,2491,0,0,0,0,60,2.5,5.3,3.3,5686000
+Virudhunagar,Sivakasi,Apartment,480,1128,2,2,7,40,1.6,5.0,8.9,4040000
+Theni,Periyakulam,House,1884,1425,3,3,17,24,4.3,4.7,5.8,4699000
+Tenkasi,Courtallam,House,988,830,2,2,13,15,5.5,3.9,8.6,3079000
+Ramanathapuram,Paramakudi,Land,3069,0,0,0,0,30,2.5,5.4,9.7,4104000
+Nagapattinam,Kilvelur,Land,4767,0,0,0,0,24,5.7,4.1,2.3,5429000
+Mayiladuthurai,Tarangambadi,Land,1250,0,0,0,0,30,6.6,4.6,8.1,1620000
+Thiruvarur,Nannilam,House,1185,1599,3,3,23,20,2.1,2.2,2.5,3345000
+Ariyalur,Jayankondam,Land,883,0,0,0,0,20,5.4,4.6,0.4,984000
+Perambalur,Perambalur Town,Apartment,361,879,2,2,14,40,3.9,4.0,3.2,2279000
+Dharmapuri,Palacode,Apartment,858,2214,4,4,22,15,3.2,5.4,1.4,3878000
+Kallakurichi,Chinnasalem,Apartment,641,1490,3,3,21,20,4.3,0.7,7.4,2585000
+Tirupathur,Jolarpettai,House,2420,3765,6,6,10,60,1.0,4.7,8.5,9806000
+Chennai,Anna Nagar,Apartment,850,2188,4,4,21,15,0.3,4.3,5.0,14040000
+Coimbatore,Pollachi Road,House,2447,1643,3,3,26,40,6.7,2.4,5.3,10825000
+Madurai,Anna Nagar,House,2457,3900,6,6,1,15,7.7,1.6,5.9,18737000
+Tiruchirappalli,KK Nagar,Apartment,804,1845,4,4,6,40,6.9,0.4,4.2,7136000
+Chengalpattu,Maraimalai Nagar,House,2466,3455,6,6,26,24,1.0,5.5,8.1,13395000
+Kanchipuram,Oragadam,Apartment,569,1358,3,3,6,20,2.4,4.7,3.4,5459000
+Thiruvallur,Gummidipoondi,House,3077,4410,6,6,19,60,3.3,2.2,8.2,14931000
+Salem,Alagapuram,Land,1877,0,0,0,0,24,1.0,4.4,6.5,6849000
+Tiruppur,Dharapuram Road,Land,1790,0,0,0,0,60,4.0,2.2,4.5,5362000
+Erode,Thindal,Land,3625,0,0,0,0,20,4.7,5.5,7.1,10273000
+Vellore,Gudiyatham,Land,4853,0,0,0,0,40,5.6,1.4,1.2,10742000
+The Nilgiris,Coonoor,House,3025,2553,5,5,10,40,3.0,1.0,4.0,17344000
+Thanjavur,Pattukkottai,Apartment,929,2188,4,4,7,20,4.5,4.1,3.0,5288000
+Tirunelveli,Vannarpettai,House,3073,4504,6,6,17,20,1.3,1.9,9.7,16292000
+Tuticorin,Bryant Nagar,House,1516,2566,5,5,25,40,4.7,3.8,8.9,7194000
+Krishnagiri,Denkanikottai,House,1032,1748,3,3,7,20,2.7,2.3,9.6,5153000
+Kanniyakumari,Vadasery,Land,4808,0,0,0,0,40,5.7,3.3,1.3,15157000
+Dindigul,Palani,House,1861,1580,3,3,0,40,6.7,2.9,4.5,7015000
+Karur,Thanthonimalai,Apartment,307,902,2,2,8,30,7.0,1.1,6.9,3008000
+Namakkal,Namakkal Town,House,1505,2143,4,4,22,30,3.6,4.6,1.6,6337000
+Cuddalore,Chidambaram,Land,4830,0,0,0,0,40,7.6,1.0,5.5,10039000
+Ranipet,Ranipet SIPCOT,House,885,603,1,1,6,24,4.8,4.7,1.0,2835000
+Villupuram,Tindivanam,Apartment,363,822,2,2,18,15,5.3,3.1,1.5,1866000
+Tiruvannamalai,Arni,Apartment,299,849,2,2,22,30,5.6,1.0,3.6,1690000
+Pudukkottai,Aranthangi,House,2370,1896,3,3,16,20,2.2,1.4,3.7,5962000
+Sivaganga,Karaikudi,Apartment,212,610,1,1,9,15,5.5,0.8,0.3,1797000
+Virudhunagar,Rajapalayam,Apartment,362,1154,2,2,21,20,1.7,3.8,2.1,2725000
+Theni,Bodinayakanur,House,1063,699,1,1,17,30,5.7,5.3,2.0,2676000
+Tenkasi,Tenkasi Town,Apartment,364,972,2,2,19,24,7.5,0.8,6.9,2157000
+Ramanathapuram,Paramakudi,Apartment,342,895,2,2,10,60,4.5,2.5,4.6,2404000
+Nagapattinam,Velankanni,Land,2975,0,0,0,0,30,1.7,2.5,3.8,5759000
+Mayiladuthurai,Mayiladuthurai Town,House,1850,2880,5,5,9,24,7.3,3.5,7.1,7423000
+Thiruvarur,Nannilam,Apartment,264,872,2,2,3,24,7.6,2.7,4.5,1836000
+Ariyalur,Udayarpalayam,House,2364,1556,3,3,30,24,4.1,4.8,3.1,3507000
+Perambalur,Kunnam,House,1498,1134,2,2,26,60,0.6,0.4,9.7,3383000
+Dharmapuri,Pennagaram,House,804,675,1,1,28,40,6.8,3.2,6.9,1543000
+Kallakurichi,Sankarapuram,Land,647,0,0,0,0,20,4.1,3.5,6.2,690000
+Tirupathur,Tirupathur Town,Apartment,664,1482,3,3,7,15,7.3,4.0,9.2,3755000
+Chennai,Velachery,Land,2496,0,0,0,0,20,4.9,3.8,2.8,23184000
+Coimbatore,Pollachi Road,Land,2455,0,0,0,0,60,5.9,1.8,7.0,8948000
+Madurai,KK Nagar,Apartment,290,699,1,1,4,30,2.2,0.3,7.0,3597000
+Tiruchirappalli,Cantonment,Land,1087,0,0,0,0,15,1.1,5.4,5.0,4608000
+Chengalpattu,Mahindra World City,Apartment,451,1332,3,3,3,60,7.5,2.5,5.5,6336000
+Kanchipuram,Sriperumbudur,Apartment,249,670,1,1,3,40,6.8,1.4,5.3,2907000
+Thiruvallur,Thiruvallur Town,Land,2986,0,0,0,0,60,6.5,1.6,6.3,9584000
+Salem,Fairlands,House,1161,974,2,2,10,40,6.2,1.3,2.3,6909000
+Tiruppur,Palladam Road,Apartment,786,1779,4,4,16,24,3.8,5.4,0.8,4560000
+Erode,Brough Road,House,812,574,1,1,5,24,5.3,2.7,8.8,3499000
+Vellore,Sathuvachari,Land,1032,0,0,0,0,60,0.7,3.2,0.5,3622000
+The Nilgiris,Coonoor,Apartment,715,1858,4,4,7,60,2.0,2.4,5.8,9013000
+Thanjavur,Medical College Road,House,1848,1428,3,3,14,15,0.4,5.0,4.9,7904000
+Tirunelveli,Vannarpettai,House,1489,1229,2,2,7,40,2.2,5.9,6.5,6401000
+Tuticorin,Bryant Nagar,Apartment,279,665,1,1,4,30,8.0,5.3,3.9,2103000
+Krishnagiri,Denkanikottai,House,2440,1784,3,3,28,40,6.8,5.9,1.5,6557000
+Kanniyakumari,Kanyakumari Town,House,1085,752,1,1,6,30,3.8,2.2,6.8,4440000
+Dindigul,Kodaikanal,Apartment,461,1287,3,3,15,40,6.9,4.8,3.9,4096000
+Karur,Kulithalai,Land,1048,0,0,0,0,40,3.4,1.4,3.6,1991000
+Namakkal,Paramathi Velur,Land,1019,0,0,0,0,30,0.4,1.4,5.8,1836000
+Cuddalore,Neyveli,House,1512,2044,4,4,29,40,6.3,1.3,4.3,5350000
+Ranipet,Ranipet SIPCOT,House,834,1188,2,2,28,15,0.9,0.3,8.7,2983000
+Villupuram,Tindivanam,Apartment,778,2220,4,4,5,24,6.8,2.3,9.1,5704000
+Tiruvannamalai,Girivalam Path,Apartment,683,1780,4,4,20,20,7.2,1.1,4.3,4529000
+Pudukkottai,Aranthangi,House,1474,1996,4,4,12,20,7.8,4.1,1.7,4991000
+Sivaganga,Manamadurai,Land,3099,0,0,0,0,15,4.8,5.9,3.8,3671000
+Virudhunagar,Aruppukkottai,Apartment,265,857,2,2,4,30,7.6,3.5,8.9,1898000
+Theni,Cumbum,Apartment,608,1497,3,3,2,15,7.9,4.8,6.8,3258000
+Tenkasi,Kadayanallur,Land,1281,0,0,0,0,40,3.5,1.2,8.6,1722000
+Ramanathapuram,Ramanathapuram Town,House,1560,1099,2,2,24,20,0.6,1.6,3.3,4007000
+Nagapattinam,Nagapattinam Town,Land,4754,0,0,0,0,15,1.2,5.9,6.4,7402000
+Mayiladuthurai,Sirkazhi,Apartment,639,1802,4,4,16,30,3.2,4.2,2.9,4341000
+Thiruvarur,Nannilam,House,1075,716,1,1,14,24,1.2,2.2,2.8,2479000
+Ariyalur,Ariyalur Town,Apartment,334,1057,2,2,2,24,6.9,5.4,0.5,2940000
+Perambalur,Perambalur Town,Land,637,0,0,0,0,20,6.3,5.2,0.4,922000
+Dharmapuri,Dharmapuri Town,Land,1777,0,0,0,0,60,7.7,5.8,6.4,2976000
+Kallakurichi,Kallakurichi Town,House,2373,1918,3,3,7,20,7.4,5.6,2.1,6376000
+Tirupathur,Tirupathur Town,House,1497,1192,2,2,18,60,4.3,3.0,2.2,4794000
+Chennai,T. Nagar,House,1088,748,1,1,3,40,0.2,1.2,2.2,18619000
+Coimbatore,RS Puram,Land,4825,0,0,0,0,24,6.1,1.5,4.1,29056000
+Madurai,Thirunagar,House,1751,2954,5,5,8,20,3.5,5.0,7.4,10698000
+Tiruchirappalli,Cantonment,Land,2370,0,0,0,0,15,4.1,5.4,0.9,10342000
+Chengalpattu,Chengalpattu Town,Land,1766,0,0,0,0,60,5.5,2.0,7.8,6762000
+Kanchipuram,Oragadam,House,1530,1222,2,2,7,60,6.5,2.3,3.2,8575000
+Thiruvallur,Avadi,House,3053,2533,5,5,14,30,3.8,2.9,9.3,14716000
+Salem,Ammapet,House,2988,1950,4,4,25,15,7.0,4.8,4.0,10665000
+Tiruppur,Kumaran Road,Land,1536,0,0,0,0,20,1.9,0.3,4.9,5336000
+Erode,Gobichettipalayam,House,1074,805,1,1,13,24,6.7,5.2,3.0,3810000
+Vellore,Gandhi Nagar,House,1272,862,2,2,16,60,0.7,5.8,0.9,6414000
+The Nilgiris,Coonoor,House,1259,969,2,2,16,15,7.7,3.9,3.6,5398000
+Thanjavur,Kumbakonam,Apartment,800,2207,4,4,6,20,3.1,5.8,0.9,7784000
+Tirunelveli,Vannarpettai,Apartment,467,1331,3,3,10,24,5.1,5.4,4.9,4535000
+Tuticorin,Bryant Nagar,Apartment,425,1141,2,2,15,60,4.7,5.5,7.2,3837000
+Krishnagiri,Krishnagiri Town,House,1875,1556,3,3,30,15,3.2,1.1,3.4,6440000
+Kanniyakumari,Marthandam,Land,1043,0,0,0,0,30,6.3,4.8,3.0,2680000
+Dindigul,Dindigul Town,House,1593,1122,2,2,10,20,5.1,2.1,8.3,5200000
+Karur,Karur Town,House,1780,1178,2,2,28,40,1.8,4.9,2.1,5868000
+Namakkal,Rasipuram,Land,1502,0,0,0,0,30,3.5,4.9,0.4,2798000
+Cuddalore,Manjakuppam,Land,1064,0,0,0,0,60,6.1,0.7,4.8,2738000
+Ranipet,Arcot,House,2466,1892,3,3,10,24,1.0,1.8,3.0,8153000
+Villupuram,Villupuram Town,Land,2490,0,0,0,0,24,4.5,2.3,3.4,4312000
+Tiruvannamalai,Arni,House,2422,1940,4,4,1,30,1.6,3.8,7.7,7959000
+Pudukkottai,Pudukkottai Town,House,976,817,1,1,7,60,1.2,0.6,1.0,3311000
+Sivaganga,Devakottai,Apartment,565,1829,4,4,13,24,0.8,2.2,1.0,4510000
+Virudhunagar,Aruppukkottai,House,816,539,1,1,21,40,6.6,4.9,4.7,1824000
+Theni,Theni Town,House,989,1340,2,2,10,60,2.0,0.4,2.4,4272000
+Tenkasi,Kadayanallur,Land,3567,0,0,0,0,24,4.0,4.1,7.1,4254000
+Ramanathapuram,Ramanathapuram Town,Land,1880,0,0,0,0,40,4.0,2.2,1.1,3496000
+Nagapattinam,Velankanni,House,1218,916,2,2,5,20,4.4,5.5,7.5,3689000
+Mayiladuthurai,Kuthalam,Land,2957,0,0,0,0,24,7.2,2.5,6.6,3487000
+Thiruvarur,Nannilam,Land,1201,0,0,0,0,15,0.5,4.9,7.5,1382000
+Ariyalur,Sendurai,Apartment,860,2166,4,4,7,60,1.9,3.6,3.2,5359000
+Perambalur,Veppanthattai,Land,1802,0,0,0,0,15,2.6,1.5,2.1,1962000
+Dharmapuri,Pennagaram,House,1572,1111,2,2,21,30,7.9,3.7,1.9,3238000
+Kallakurichi,Ulundurpet,Land,620,0,0,0,0,15,7.1,5.1,6.3,814000
+Tirupathur,Vaniyambadi,House,998,1593,3,3,11,60,4.6,1.1,0.8,4214000
+Chennai,Velachery,House,1266,2095,4,4,25,24,6.2,5.4,3.2,15171000
+Coimbatore,RS Puram,Apartment,659,2182,4,4,2,60,7.6,4.8,8.8,13510000
+Madurai,Mattuthavani,Apartment,888,2168,4,4,4,40,5.6,1.8,0.5,9031000
+Tiruchirappalli,KK Nagar,House,953,627,1,1,2,15,0.5,2.7,4.8,4956000
+Chengalpattu,Mahindra World City,House,1198,886,2,2,0,60,3.9,4.9,0.5,8145000
+Kanchipuram,Kanchipuram Town,Apartment,229,646,1,1,19,30,4.6,4.3,8.0,1888000
+Thiruvallur,Thiruvallur Town,House,1032,1484,3,3,5,24,5.3,2.4,5.6,5828000
+Salem,Hasthampatti,House,1588,1337,2,2,2,24,6.2,1.1,6.8,8405000
+Tiruppur,Kumaran Road,Land,960,0,0,0,0,24,5.2,2.8,5.5,3181000
+Erode,Brough Road,House,1785,2886,5,5,26,40,5.1,4.5,8.6,9591000
+Vellore,Katpadi,Apartment,282,642,1,1,21,15,7.9,3.4,5.3,1857000
+The Nilgiris,Coonoor,House,1290,1946,4,4,26,24,4.0,2.1,8.4,6731000
+Thanjavur,Kumbakonam,House,1489,2468,4,4,6,60,6.1,0.8,6.5,8886000
+Tirunelveli,Palayamkottai,House,1203,805,1,1,26,15,5.6,2.0,7.6,4136000
+Tuticorin,Millerpuram,Land,814,0,0,0,0,15,1.8,5.0,6.9,2077000
+Krishnagiri,Hosur,House,1249,887,2,2,19,24,5.4,0.3,6.1,5497000
+Kanniyakumari,Kanyakumari Town,House,1239,978,2,2,27,40,0.5,3.0,0.6,5259000
+Dindigul,Dindigul Town,House,1456,1226,2,2,24,40,5.0,2.2,9.7,5007000
+Karur,Kulithalai,Land,866,0,0,0,0,15,0.8,4.4,7.2,1365000
+Namakkal,Rasipuram,Land,3005,0,0,0,0,30,0.5,2.0,7.8,6017000
+Cuddalore,Manjakuppam,Land,3663,0,0,0,0,20,4.8,4.1,0.6,7701000
+Ranipet,Arcot,House,2362,1590,3,3,16,60,4.6,4.8,5.5,6883000
+Villupuram,Vikravandi,Land,969,0,0,0,0,20,0.5,3.7,4.4,1449000
+Tiruvannamalai,Arni,Land,2361,0,0,0,0,30,6.3,4.9,9.1,3404000
+Pudukkottai,Alangudi,Land,775,0,0,0,0,60,4.8,3.1,7.2,1103000
+Sivaganga,Sivaganga Town,House,2460,1857,3,3,22,40,4.6,2.7,3.9,6273000
+Virudhunagar,Sivakasi,House,772,648,1,1,11,15,2.4,3.4,4.4,2558000
+Theni,Periyakulam,Apartment,465,1167,2,2,17,20,1.1,1.1,5.8,2652000
+Tenkasi,Sankarankovil,House,1001,677,1,1,22,60,1.6,2.6,5.7,2439000
+Ramanathapuram,Paramakudi,Land,627,0,0,0,0,15,1.1,4.1,6.0,901000
+Nagapattinam,Velankanni,Land,3072,0,0,0,0,20,6.9,4.8,2.1,4988000
+Mayiladuthurai,Mayiladuthurai Town,Land,982,0,0,0,0,40,5.1,3.3,8.1,1775000
+Thiruvarur,Mannargudi,Apartment,390,991,2,2,13,15,3.9,5.9,1.0,2383000
+Ariyalur,Sendurai,Apartment,559,1559,3,3,6,24,3.4,4.6,0.7,3412000
+Perambalur,Veppanthattai,House,1580,2462,4,4,24,40,6.7,1.5,9.1,4592000
+Dharmapuri,Harur,House,1466,1159,2,2,24,24,4.1,0.6,6.1,3169000
+Kallakurichi,Kallakurichi Town,House,1227,1892,3,3,29,30,2.4,4.0,9.9,3711000
+Tirupathur,Jolarpettai,House,1896,1360,2,2,22,30,6.1,5.1,6.0,4227000
+Chennai,Anna Nagar,House,1223,850,2,2,29,40,5.1,1.7,2.9,17721000
+Coimbatore,Race Course,House,2455,1889,3,3,21,24,7.8,1.3,3.5,17915000
+Madurai,Thirunagar,Apartment,591,1551,3,3,10,20,6.5,4.2,2.1,4373000
+Tiruchirappalli,KK Nagar,House,1002,778,1,1,10,20,1.1,4.4,3.1,4812000
+Chengalpattu,Chengalpattu Town,House,1837,1416,3,3,8,30,4.0,1.8,5.8,8686000
+Kanchipuram,Walajabad,Apartment,976,2218,4,4,17,30,0.2,1.3,9.4,5839000
+Thiruvallur,Poonamallee,House,1477,1074,2,2,3,30,1.8,0.5,4.4,8029000
+Salem,Fairlands,House,1818,1216,2,2,23,15,0.5,0.6,1.3,9523000
+Tiruppur,Kumaran Road,Land,4820,0,0,0,0,60,4.6,0.3,3.6,19155000
+Erode,Brough Road,Land,1810,0,0,0,0,40,4.9,4.6,9.3,5794000
+Vellore,Gudiyatham,House,1754,2344,4,4,23,20,1.5,5.8,4.0,6472000
+The Nilgiris,Kotagiri,Apartment,727,2238,4,4,5,15,0.9,5.1,2.4,8106000
+Thanjavur,Kumbakonam,Land,2464,0,0,0,0,20,5.4,2.7,8.7,5668000
+Tirunelveli,Palayamkottai,Apartment,758,1838,4,4,0,30,5.8,2.8,7.5,7585000
+Tuticorin,harbour Bypass,Land,1755,0,0,0,0,60,4.0,4.8,5.4,4600000
+Krishnagiri,Denkanikottai,Apartment,744,1781,4,4,6,40,1.8,1.0,1.1,4685000
+Kanniyakumari,Marthandam,House,1456,2220,4,4,20,20,5.8,5.4,4.0,6582000
+Dindigul,Oddanchatram,House,1561,2596,5,5,2,15,3.2,2.2,4.0,7226000
+Karur,Karur Town,Land,1299,0,0,0,0,24,7.3,1.7,1.8,3198000
+Namakkal,Tiruchengode,Apartment,380,971,2,2,17,30,3.0,4.6,1.2,2530000
+Cuddalore,Manjakuppam,House,1197,852,2,2,16,24,3.7,1.9,8.6,3649000
+Ranipet,Ranipet SIPCOT,House,2395,1781,3,3,13,40,5.3,4.7,9.6,8051000
+Villupuram,Tindivanam,Land,1495,0,0,0,0,20,4.9,0.6,7.8,2413000
+Tiruvannamalai,Arni,House,952,651,1,1,8,24,5.8,1.1,9.3,2531000
+Pudukkottai,Pudukkottai Town,House,2983,2302,4,4,11,15,3.3,1.2,4.8,8724000
+Sivaganga,Devakottai,House,2360,1712,3,3,0,30,1.6,0.8,2.7,6746000
+Virudhunagar,Aruppukkottai,House,1583,1220,2,2,22,30,4.5,4.4,8.9,3767000
+Theni,Cumbum,Apartment,319,964,2,2,19,40,7.5,1.2,8.6,1950000
+Tenkasi,Sankarankovil,Land,3000,0,0,0,0,30,3.2,1.9,0.5,4630000
+Ramanathapuram,Rameswaram,House,2985,2120,4,4,7,60,6.1,2.8,6.0,8650000
+Nagapattinam,Velankanni,Apartment,373,1169,2,2,1,24,4.0,2.9,4.8,3805000
+Mayiladuthurai,Sirkazhi,Apartment,793,1843,4,4,2,15,2.5,0.5,4.8,5243000
+Thiruvarur,Thiruthuraipoondi,Apartment,765,2168,4,4,6,40,3.9,5.6,8.7,4878000
+Ariyalur,Jayankondam,Land,680,0,0,0,0,15,1.3,4.3,2.9,768000
+Perambalur,Veppanthattai,Land,1822,0,0,0,0,30,2.8,3.8,3.7,1997000
+Dharmapuri,Dharmapuri Town,Apartment,364,829,2,2,12,30,3.6,3.2,6.8,2209000
+Kallakurichi,Chinnasalem,House,848,588,1,1,1,60,2.3,1.0,9.2,2226000
+Tirupathur,Ambur,Land,2490,0,0,0,0,40,1.7,4.8,8.9,4493000
+Chennai,Adyar,Land,806,0,0,0,0,15,1.5,0.4,7.4,9981000
+Coimbatore,Race Course,Apartment,629,1538,3,3,11,30,1.1,4.1,8.2,8792000
+Madurai,Teppakulam,House,2433,1906,3,3,26,40,7.1,4.9,3.5,13669000
+Tiruchirappalli,Woraiyur,House,1573,1318,2,2,9,40,6.3,1.6,8.2,7695000
+Chengalpattu,Chengalpattu Town,Land,1092,0,0,0,0,40,2.5,5.2,1.3,3987000
+Kanchipuram,Sriperumbudur,Apartment,622,1512,3,3,13,20,3.8,1.1,1.3,5855000
+Thiruvallur,Poonamallee,Land,1764,0,0,0,0,20,5.1,5.7,6.7,6302000
+Salem,Ammapet,Land,1510,0,0,0,0,30,7.8,2.1,3.9,4305000
+Tiruppur,Dharapuram Road,Apartment,505,1291,3,3,5,30,4.8,2.6,8.5,3571000
+Erode,Bhavani,Land,588,0,0,0,0,30,6.9,0.8,1.1,1316000
+Vellore,Bagayam,Apartment,308,964,2,2,11,60,5.3,6.0,0.3,3110000
+The Nilgiris,Kotagiri,House,899,591,1,1,0,15,0.5,5.4,3.5,4032000
+Thanjavur,New Bus Stand,Apartment,569,1338,3,3,2,30,6.6,3.0,2.9,5158000
+Tirunelveli,Melapalayam,Land,3574,0,0,0,0,30,4.9,1.7,6.5,8272000
+Tuticorin,Bryant Nagar,House,1565,1176,2,2,9,15,3.3,2.2,1.9,6122000
+Krishnagiri,Denkanikottai,House,1011,799,1,1,1,20,6.4,5.1,6.8,3126000
+Kanniyakumari,Nagercoil,Land,1831,0,0,0,0,30,1.2,4.4,3.0,6201000
+Dindigul,Oddanchatram,House,2500,1979,4,4,28,15,7.5,4.1,6.8,5542000
+Karur,Thanthonimalai,House,3014,2448,4,4,14,30,1.7,0.6,0.6,11878000
+Namakkal,Paramathi Velur,Apartment,640,1844,4,4,18,24,3.7,4.9,7.5,3454000
+Cuddalore,Neyveli,Land,1787,0,0,0,0,20,7.6,2.6,5.0,3210000
+Ranipet,Arcot,Land,1056,0,0,0,0,40,4.1,1.8,2.3,1936000
+Villupuram,Villupuram Town,House,873,1473,3,3,6,60,2.9,3.8,3.6,4234000
+Tiruvannamalai,Polur,House,1800,1511,3,3,25,60,6.0,1.8,4.1,4374000
+Pudukkottai,Aranthangi,House,2366,1953,4,4,29,30,0.5,2.1,4.3,5615000
+Sivaganga,Sivaganga Town,Apartment,255,639,1,1,18,40,1.9,1.7,8.9,1503000
+Virudhunagar,Rajapalayam,Land,2350,0,0,0,0,20,0.5,5.7,4.7,4020000
+Theni,Theni Town,Apartment,290,674,1,1,20,24,4.4,5.4,9.4,1563000
+Tenkasi,Tenkasi Town,House,810,1179,2,2,23,40,1.9,4.0,3.1,2930000
+Ramanathapuram,Rameswaram,Land,575,0,0,0,0,30,0.8,4.0,9.5,942000
+Nagapattinam,Kilvelur,Land,1191,0,0,0,0,24,5.4,2.6,9.1,1356000
+Mayiladuthurai,Kuthalam,Land,981,0,0,0,0,40,5.6,3.9,1.0,1373000
+Thiruvarur,Thiruvarur Town,Apartment,403,974,2,2,10,15,6.3,4.8,9.5,2232000
+Ariyalur,Udayarpalayam,House,2973,2163,4,4,6,30,5.4,1.8,1.1,6566000
+Perambalur,Veppanthattai,House,791,539,1,1,26,40,6.5,4.8,1.1,1496000
+Dharmapuri,Harur,House,3060,2302,4,4,25,60,2.9,2.2,4.1,7310000
+Kallakurichi,Ulundurpet,Land,1276,0,0,0,0,60,4.0,3.6,7.1,2031000
+Tirupathur,Jolarpettai,House,950,620,1,1,21,60,3.1,5.4,0.7,2477000
+Chennai,Tambaram,Land,784,0,0,0,0,60,6.7,5.8,8.7,5549000
+Coimbatore,Saravanampatti,House,1837,1491,3,3,25,15,4.8,2.9,5.7,9271000
+Madurai,Teppakulam,Land,626,0,0,0,0,40,6.6,1.9,8.6,2864000
+Tiruchirappalli,Cantonment,House,885,663,1,1,23,30,8.0,1.8,8.5,4441000
+Chengalpattu,Maraimalai Nagar,Land,3575,0,0,0,0,24,2.8,4.3,8.7,12385000
+Kanchipuram,Kanchipuram Town,Apartment,257,839,2,2,9,24,2.7,0.9,5.9,3280000
+Thiruvallur,Gummidipoondi,Apartment,530,1330,3,3,3,15,6.5,3.4,5.9,3498000
+Salem,Fairlands,Land,967,0,0,0,0,30,0.9,2.1,7.5,3889000
+Tiruppur,Kangeyam,Land,817,0,0,0,0,30,0.5,4.9,4.2,1803000
+Erode,Bhavani,Apartment,375,890,2,2,15,20,0.8,1.2,6.6,1986000
+Vellore,Gandhi Nagar,Land,3619,0,0,0,0,60,4.2,5.9,0.4,13123000
+The Nilgiris,Coonoor,House,1085,734,1,1,18,20,0.7,1.4,6.8,5015000
+Thanjavur,Kumbakonam,Land,4877,0,0,0,0,40,6.9,0.9,4.4,12226000
+Tirunelveli,Palayamkottai,House,3098,2429,4,4,4,20,6.0,4.2,5.9,13549000
+Tuticorin,Bryant Nagar,Apartment,508,1145,2,2,18,60,0.6,0.6,4.1,3769000
+Krishnagiri,Bagalur Road,House,987,1593,3,3,27,60,0.3,0.8,2.3,5472000
+Kanniyakumari,Kanyakumari Town,House,2387,1720,3,3,27,40,5.5,2.8,2.3,9136000
+Dindigul,Palani,House,965,1576,3,3,23,24,3.6,1.7,4.5,3931000
+Karur,Karur Town,Land,2353,0,0,0,0,15,7.1,1.0,3.0,5468000
+Namakkal,Namakkal Town,House,3020,5089,6,6,8,24,2.6,1.5,2.2,15135000
+Cuddalore,Neyveli,House,1091,912,2,2,3,20,0.3,1.6,5.0,3912000
+Ranipet,Walajapet,House,1253,956,2,2,28,60,1.0,5.2,5.3,3308000
+Villupuram,Gingee,Land,4897,0,0,0,0,20,6.1,4.1,5.7,6347000
+Tiruvannamalai,Tiruvannamalai Town,House,2491,1789,3,3,15,40,0.2,5.8,3.5,7399000
+Pudukkottai,Pudukkottai Town,House,1801,1411,3,3,30,60,6.2,1.7,8.1,4807000
+Sivaganga,Devakottai,Land,1841,0,0,0,0,30,5.1,5.4,3.4,2572000
+Virudhunagar,Virudhunagar Town,House,776,525,1,1,13,30,2.0,5.8,0.5,2368000
+Theni,Periyakulam,House,1862,2585,5,5,6,40,8.0,0.6,6.9,7154000
+Tenkasi,Tenkasi Town,Land,4865,0,0,0,0,15,7.4,2.6,9.9,7849000
+Ramanathapuram,Ramanathapuram Town,Land,4887,0,0,0,0,20,5.0,0.7,2.7,8136000
+Nagapattinam,Velankanni,Land,675,0,0,0,0,60,2.4,1.2,7.6,1418000
+Mayiladuthurai,Sirkazhi,Apartment,458,1260,3,3,11,24,1.0,3.1,2.5,3419000
+Thiruvarur,Nannilam,House,820,667,1,1,7,20,0.4,0.8,6.4,2158000
+Ariyalur,Jayankondam,Land,3007,0,0,0,0,20,1.7,1.9,0.9,3763000
+Perambalur,Perambalur Town,Land,1560,0,0,0,0,60,1.8,3.8,8.8,2456000
+Dharmapuri,Dharmapuri Town,Apartment,446,1047,2,2,13,20,3.9,0.2,3.9,2694000
+Kallakurichi,Ulundurpet,Land,1018,0,0,0,0,20,3.4,2.7,7.1,1442000
+Tirupathur,Vaniyambadi,Apartment,424,1167,2,2,19,20,6.7,3.6,6.7,2579000
+Chennai,Velachery,Land,600,0,0,0,0,24,4.9,5.6,8.0,5120000
+Coimbatore,Gandhipuram,Apartment,323,966,2,2,22,30,7.4,5.3,1.4,3380000
+Madurai,Anna Nagar,House,963,729,1,1,7,30,7.3,3.6,7.5,6005000
+Tiruchirappalli,Cantonment,Apartment,323,853,2,2,2,40,6.9,3.4,1.0,4196000
+Chengalpattu,Mahindra World City,House,1006,1343,2,2,4,20,0.5,3.0,8.4,6966000
+Kanchipuram,Kanchipuram Town,House,1020,1463,3,3,1,60,4.5,4.5,3.4,7197000
+Thiruvallur,Avadi,Apartment,612,1481,3,3,20,60,0.4,4.9,0.6,5839000
+Salem,Fairlands,House,1845,1432,3,3,30,30,7.6,0.8,7.9,8714000
+Tiruppur,Kumaran Road,Apartment,466,1356,3,3,5,24,3.2,0.9,9.2,5203000
+Erode,Brough Road,House,2969,2419,4,4,9,40,4.4,1.9,5.4,14817000
+Vellore,Katpadi,Land,4762,0,0,0,0,30,0.5,2.7,0.6,16310000
+The Nilgiris,Kotagiri,Apartment,427,1327,3,3,12,30,2.9,2.2,3.8,4335000
+Thanjavur,New Bus Stand,House,843,576,1,1,18,24,4.2,5.9,3.9,2957000
+Tirunelveli,Palayamkottai,House,1592,1147,2,2,0,15,5.1,0.5,2.3,7271000
+Tuticorin,Bryant Nagar,Land,2414,0,0,0,0,15,2.3,0.5,1.5,6700000
+Krishnagiri,Hosur,Apartment,455,1030,2,2,15,40,6.0,1.7,7.4,4023000
+Kanniyakumari,Vadasery,House,1518,1191,2,2,4,30,5.8,1.3,6.6,6746000
+Dindigul,Kodaikanal,House,1526,1065,2,2,13,40,4.7,4.1,7.4,5902000
+Karur,Vengamedu,House,3014,2485,5,5,26,60,6.8,2.7,1.3,10371000
+Namakkal,Paramathi Velur,Land,2408,0,0,0,0,24,6.1,5.2,0.7,3773000
+Cuddalore,Chidambaram,Land,571,0,0,0,0,60,1.7,1.3,8.7,1301000
+Ranipet,Walajapet,House,1879,2459,4,4,7,24,6.9,3.2,9.6,7260000
+Villupuram,Gingee,Land,1784,0,0,0,0,60,4.1,1.2,9.8,2669000
+Tiruvannamalai,Girivalam Path,House,3024,2519,5,5,6,24,0.5,4.2,0.9,11776000
+Pudukkottai,Aranthangi,Land,2406,0,0,0,0,40,2.2,2.0,7.2,3823000
+Sivaganga,Karaikudi,Land,889,0,0,0,0,60,4.9,3.3,7.3,1724000
+Virudhunagar,Virudhunagar Town,Land,2432,0,0,0,0,15,5.1,1.3,2.4,4531000
+Theni,Theni Town,Apartment,1002,2257,4,4,12,15,5.8,5.7,9.2,5222000
+Tenkasi,Kadayanallur,Apartment,417,986,2,2,0,60,6.9,5.4,0.4,2709000
+Ramanathapuram,Paramakudi,Apartment,258,641,1,1,10,15,4.5,5.1,5.4,1435000
+Nagapattinam,Vedaranyam,Land,2350,0,0,0,0,24,6.6,3.7,9.6,2580000
+Mayiladuthurai,Sirkazhi,House,1168,1925,4,4,20,40,6.4,1.0,0.9,4499000
+Thiruvarur,Thiruthuraipoondi,Land,700,0,0,0,0,24,2.0,2.5,4.9,841000
+Ariyalur,Udayarpalayam,Land,968,0,0,0,0,60,1.4,1.5,6.1,1045000
+Perambalur,Veppanthattai,Land,1483,0,0,0,0,30,0.8,1.7,0.7,1783000
+Dharmapuri,Pennagaram,Apartment,557,1490,3,3,12,15,6.7,3.9,7.8,2455000
+Kallakurichi,Kallakurichi Town,House,760,1253,2,2,1,15,1.1,0.9,7.9,3507000
+Tirupathur,Ambur,House,848,628,1,1,10,30,7.1,0.7,8.8,2524000
+Chennai,Adyar,Land,660,0,0,0,0,20,6.2,1.7,3.6,7940000
+Coimbatore,Race Course,House,1786,1512,3,3,26,15,4.0,5.1,4.4,12106000
+Madurai,Anna Nagar,Land,2999,0,0,0,0,24,7.2,0.2,5.4,13973000
+Tiruchirappalli,Cantonment,House,1461,1138,2,2,19,60,7.3,4.5,5.4,8742000
+Chengalpattu,Maraimalai Nagar,Land,679,0,0,0,0,24,3.7,4.2,6.2,2373000
+Kanchipuram,Kanchipuram Town,Apartment,849,2192,4,4,5,24,4.7,5.6,7.2,7887000
+Thiruvallur,Gummidipoondi,House,3046,4760,6,6,26,40,7.6,2.6,6.4,13209000
+Salem,Attur,Apartment,940,2171,4,4,9,60,5.9,4.1,9.8,5343000
+Tiruppur,Palladam Road,House,825,618,1,1,9,60,7.6,1.6,3.5,3611000
+Erode,Brough Road,Apartment,478,1147,2,2,13,20,1.0,5.1,8.1,4009000
+Vellore,Gudiyatham,Apartment,783,2179,4,4,3,15,3.4,4.3,9.9,4965000
+The Nilgiris,Gudalur,Apartment,459,1176,2,2,10,15,5.2,1.2,2.4,2797000
+Thanjavur,Kumbakonam,House,3022,5013,6,6,30,40,1.3,5.4,7.6,13171000
+Tirunelveli,Palayamkottai,Apartment,392,1011,2,2,11,60,4.6,2.7,0.6,4279000
+Tuticorin,Bryant Nagar,House,1254,1046,2,2,6,24,0.9,3.4,5.9,4884000
+Krishnagiri,Denkanikottai,Apartment,408,1177,2,2,10,15,5.4,4.2,1.7,2624000
+Kanniyakumari,Nagercoil,Land,4829,0,0,0,0,20,6.3,2.5,1.7,15437000
+Dindigul,Kodaikanal,House,3007,2356,4,4,16,15,6.9,5.0,1.9,10615000
+Karur,Kulithalai,Apartment,602,1824,4,4,2,30,0.7,0.5,8.4,4921000
+Namakkal,Rasipuram,Apartment,436,1270,3,3,19,15,0.6,0.6,5.4,2708000
+Cuddalore,Chidambaram,Land,4863,0,0,0,0,30,6.2,5.2,5.4,9263000
+Ranipet,Arcot,Land,3062,0,0,0,0,24,1.9,1.8,0.5,5805000
+Villupuram,Gingee,House,1555,2392,4,4,11,15,5.8,2.8,1.7,5427000
+Tiruvannamalai,Girivalam Path,House,791,661,1,1,2,30,5.9,5.0,9.3,2855000
+Pudukkottai,Aranthangi,Land,1201,0,0,0,0,40,5.5,1.7,9.7,1705000
+Sivaganga,Karaikudi,Apartment,656,1773,4,4,2,24,3.0,5.6,2.3,6194000
+Virudhunagar,Virudhunagar Town,Apartment,590,1774,4,4,13,20,5.5,0.7,1.9,4578000
+Theni,Bodinayakanur,Land,1205,0,0,0,0,30,4.5,5.9,3.9,1784000
+Tenkasi,Sankarankovil,Land,1762,0,0,0,0,40,0.6,5.8,8.7,2457000
+Ramanathapuram,Mudukulathur,Land,610,0,0,0,0,15,7.8,0.7,3.0,638000
+Nagapattinam,Kilvelur,Apartment,943,2254,4,4,21,30,3.9,0.8,1.7,4135000
+Mayiladuthurai,Sirkazhi,Land,4887,0,0,0,0,20,5.2,5.3,9.0,6842000
+Thiruvarur,Thiruvarur Town,House,1837,2749,5,5,23,24,4.3,5.8,2.0,6217000
+Ariyalur,Udayarpalayam,Land,1179,0,0,0,0,30,7.0,1.5,8.3,1098000
+Perambalur,Kunnam,House,1455,1150,2,2,17,24,3.4,2.2,5.9,3307000
+Dharmapuri,Pennagaram,House,1510,2276,4,4,25,15,3.7,4.3,4.2,4010000
+Kallakurichi,Kallakurichi Town,House,996,716,1,1,21,15,3.1,1.0,6.7,2309000
+Tirupathur,Jolarpettai,House,1476,2157,4,4,4,60,3.1,4.7,5.5,6363000
+Chennai,OMR Sholinganallur,House,1566,2633,5,5,17,20,0.8,3.5,3.5,19547000
+Coimbatore,Pollachi Road,Land,590,0,0,0,0,30,5.1,3.3,7.9,1841000
+Madurai,Anna Nagar,Apartment,721,1852,4,4,22,15,7.6,4.2,2.5,5956000
+Tiruchirappalli,Srirangam,House,1891,1473,3,3,9,24,7.1,2.2,7.4,9344000
+Chengalpattu,Kelambakkam,House,1010,1475,3,3,12,15,5.6,2.8,3.8,6650000
+Kanchipuram,Sriperumbudur,Land,4766,0,0,0,0,40,3.7,2.4,1.1,20583000
+Thiruvallur,Thiruvallur Town,House,1861,1477,3,3,4,40,4.0,3.3,8.6,8792000
+Salem,Alagapuram,Land,3631,0,0,0,0,40,1.7,6.0,0.7,14481000
+Tiruppur,Avinashi Road,House,2418,3785,6,6,27,20,5.5,4.8,3.9,12407000
+Erode,Gobichettipalayam,House,2381,1976,4,4,5,40,2.8,2.8,0.7,10111000
+Vellore,Sathuvachari,Apartment,573,1785,4,4,19,24,2.2,5.6,4.1,4916000
+The Nilgiris,Coonoor,House,3050,4236,6,6,30,20,5.5,4.5,8.5,13901000
+Thanjavur,Medical College Road,Land,1086,0,0,0,0,20,2.2,4.2,9.2,3130000
+Tirunelveli,Tirunelveli Town,Land,4806,0,0,0,0,24,3.2,5.8,2.0,12810000
+Tuticorin,Bryant Nagar,Land,3577,0,0,0,0,40,6.3,2.3,2.5,9747000
+Krishnagiri,Denkanikottai,House,1593,1229,2,2,24,15,7.6,3.0,2.8,4272000
+Kanniyakumari,Marthandam,Apartment,360,824,2,2,19,20,0.3,2.0,6.3,2146000
+Dindigul,Dindigul Town,Land,843,0,0,0,0,60,2.8,1.6,8.0,2108000
+Karur,Karur Town,Land,805,0,0,0,0,24,3.7,2.1,3.5,2079000
+Namakkal,Rasipuram,House,1774,1304,2,2,27,20,6.6,3.0,8.5,4338000
+Cuddalore,Manjakuppam,Apartment,374,846,2,2,2,24,7.6,1.1,8.7,2657000
+Ranipet,Walajapet,Land,4884,0,0,0,0,30,5.0,5.7,1.5,8225000
+Villupuram,Villupuram Town,House,1081,887,2,2,11,20,6.1,0.2,3.8,3291000
+Tiruvannamalai,Tiruvannamalai Town,Apartment,279,651,1,1,18,40,6.5,4.9,4.5,1596000
+Pudukkottai,Iluppur,House,1280,1021,2,2,21,24,2.5,1.2,5.1,2790000
+Sivaganga,Devakottai,House,2423,1637,3,3,30,30,7.7,4.8,3.4,4954000
+Virudhunagar,Sivakasi,Apartment,188,615,1,1,9,60,3.5,2.1,1.6,2329000
+Theni,Periyakulam,House,2979,4907,6,6,2,20,0.8,1.6,6.5,13410000
+Tenkasi,Sankarankovil,Land,975,0,0,0,0,15,4.3,3.9,4.4,1248000
+Ramanathapuram,Paramakudi,Apartment,816,2178,4,4,22,40,5.0,2.4,6.3,4672000
+Nagapattinam,Velankanni,House,1488,2011,4,4,27,60,6.4,4.4,3.1,5003000
+Mayiladuthurai,Sirkazhi,Apartment,400,1050,2,2,3,24,1.8,5.8,5.4,2960000
+Thiruvarur,Mannargudi,Apartment,238,690,1,1,2,20,1.8,1.0,8.5,1871000
+Ariyalur,Ariyalur Town,Apartment,669,2204,4,4,5,40,2.1,1.7,1.9,7424000
+Perambalur,Alathur,House,1272,893,2,2,11,15,5.4,1.2,2.1,2728000
+Dharmapuri,Palacode,House,973,783,1,1,21,30,1.4,3.5,0.6,2386000
+Kallakurichi,Chinnasalem,Apartment,384,1051,2,2,3,40,2.1,0.8,0.8,2972000
+Tirupathur,Ambur,Land,1294,0,0,0,0,60,1.9,2.8,7.3,2622000
+Chennai,Adyar,Apartment,435,1204,2,2,5,15,2.7,1.2,5.9,11312000
+Coimbatore,Pollachi Road,House,1091,760,1,1,5,24,5.3,3.6,6.5,4916000
+Madurai,Teppakulam,House,1292,1817,3,3,3,20,6.4,5.2,5.5,8985000
+Tiruchirappalli,KK Nagar,House,896,737,1,1,18,30,1.9,4.9,3.1,4591000
+Chengalpattu,Chengalpattu Town,House,3099,2130,4,4,5,60,1.1,5.4,6.2,16339000
+Kanchipuram,Sriperumbudur,Land,2978,0,0,0,0,20,5.4,3.7,7.7,10142000
+Thiruvallur,Poonamallee,Land,575,0,0,0,0,40,7.6,3.2,1.6,2212000
+Salem,Hasthampatti,House,817,1221,2,2,25,60,6.9,3.4,2.0,5112000
+Tiruppur,Dharapuram Road,House,2445,3528,6,6,7,40,6.9,2.7,6.9,12547000
+Erode,Gobichettipalayam,Apartment,575,1842,4,4,18,15,1.8,1.8,3.2,4397000
+Vellore,Gudiyatham,Land,1296,0,0,0,0,30,0.7,5.0,1.9,2864000
+The Nilgiris,Ooty Town,Land,4839,0,0,0,0,20,5.2,1.2,9.3,18042000
+Thanjavur,Medical College Road,Land,600,0,0,0,0,30,2.4,5.2,5.3,1868000
+Tirunelveli,Tirunelveli Town,Apartment,297,828,2,2,20,15,1.8,3.6,1.2,2062000
+Tuticorin,Bryant Nagar,Land,3054,0,0,0,0,20,1.1,4.2,7.1,7775000
+Krishnagiri,Bagalur Road,Land,2453,0,0,0,0,40,6.2,4.1,1.4,7360000
+Kanniyakumari,Vadasery,Land,3662,0,0,0,0,40,5.8,2.8,7.3,11277000
+Dindigul,Palani,Apartment,633,1808,4,4,17,60,5.9,0.4,5.8,4817000
+Karur,Vengamedu,House,3022,2018,4,4,0,60,6.5,4.7,1.3,11906000
+Namakkal,Paramathi Velur,House,1184,837,2,2,4,20,7.4,5.2,5.9,2995000
+Cuddalore,Neyveli,House,2966,4728,6,6,0,24,8.0,2.2,4.0,15436000
+Ranipet,Arcot,House,1454,2023,4,4,14,40,4.9,0.9,7.0,5457000
+Villupuram,Gingee,Land,1004,0,0,0,0,24,4.5,3.3,4.1,1396000
+Tiruvannamalai,Polur,Apartment,211,664,1,1,19,60,6.3,0.3,9.9,1283000
+Pudukkottai,Alangudi,House,2371,1949,4,4,0,24,0.7,3.7,0.9,7032000
+Sivaganga,Sivaganga Town,Land,1816,0,0,0,0,24,4.3,5.7,1.3,2977000
+Virudhunagar,Virudhunagar Town,Apartment,426,1264,3,3,3,60,5.1,0.2,7.1,4199000
+Theni,Bodinayakanur,Apartment,802,2207,4,4,9,30,7.7,3.5,7.8,5055000
+Tenkasi,Sankarankovil,House,2994,4193,6,6,26,60,6.3,2.2,3.1,8881000
+Ramanathapuram,Paramakudi,House,3081,2130,4,4,25,15,1.1,3.4,7.8,6936000
+Nagapattinam,Vedaranyam,House,1491,981,2,2,0,15,3.7,1.8,9.4,3478000
+Mayiladuthurai,Kuthalam,House,1165,802,1,1,1,20,4.8,5.2,1.3,2900000
+Thiruvarur,Thiruvarur Town,Land,1542,0,0,0,0,30,5.8,2.1,9.7,2429000
+Ariyalur,Sendurai,House,754,517,1,1,17,20,6.4,1.2,7.1,1465000
+Perambalur,Veppanthattai,House,893,615,1,1,21,60,3.5,1.7,0.6,1988000
+Dharmapuri,Harur,House,1261,1859,3,3,4,20,6.6,5.5,4.6,4569000
+Kallakurichi,Kallakurichi Town,House,1253,839,2,2,30,20,5.7,3.0,0.6,2689000
+Tirupathur,Tirupathur Town,Apartment,257,842,2,2,20,15,0.6,3.6,6.8,1923000
+Chennai,Adyar,House,3019,2152,4,4,21,40,0.7,4.3,7.6,46671000
+Coimbatore,RS Puram,Land,4826,0,0,0,0,20,0.5,3.7,5.2,30363000
+Madurai,Thirunagar,Apartment,369,1192,2,2,14,30,6.3,3.3,5.1,3386000
+Tiruchirappalli,Thillai Nagar,Apartment,571,1772,4,4,15,30,4.9,4.5,1.3,7235000
+Chengalpattu,Maraimalai Nagar,House,1261,1005,2,2,30,40,2.3,1.6,2.0,6292000
+Kanchipuram,Oragadam,House,2417,1779,3,3,30,15,8.0,2.8,0.4,10347000
+Thiruvallur,Avadi,Land,977,0,0,0,0,15,4.2,5.0,5.5,3244000
+Salem,Fairlands,Apartment,543,1272,3,3,17,60,5.4,0.4,8.1,5551000
+Tiruppur,Avinashi Road,Land,3699,0,0,0,0,60,5.7,3.8,5.3,14584000
+Erode,Brough Road,Apartment,505,1344,3,3,2,15,7.8,5.8,7.4,5205000
+Vellore,Bagayam,Apartment,575,1526,3,3,7,24,4.4,1.1,1.5,4771000
+The Nilgiris,Gudalur,Apartment,244,643,1,1,13,24,3.6,0.3,2.0,1531000
+Thanjavur,Pattukkottai,House,1853,1444,3,3,2,20,6.8,2.4,1.1,6662000
+Tirunelveli,Tirunelveli Town,House,1879,1494,3,3,12,40,2.3,1.2,6.8,7689000
+Tuticorin,Kovilpatti,House,816,1089,2,2,18,15,2.3,3.6,2.5,3044000
+Krishnagiri,Krishnagiri Town,House,1291,925,2,2,12,30,7.2,3.9,2.0,4446000
+Kanniyakumari,Kanyakumari Town,House,857,1211,2,2,19,60,5.4,2.5,3.1,4319000
+Dindigul,Palani,House,966,657,1,1,10,40,3.5,1.7,5.3,3061000
+Karur,Vengamedu,Land,1588,0,0,0,0,24,4.7,1.6,6.4,3554000
+Namakkal,Namakkal Town,House,1586,2206,4,4,1,40,7.7,4.7,2.9,8124000
+Cuddalore,Neyveli,Apartment,864,2237,4,4,13,30,3.9,5.9,7.6,5646000
+Ranipet,Ranipet SIPCOT,Land,1241,0,0,0,0,15,1.9,5.0,6.0,2585000
+Villupuram,Tindivanam,Apartment,618,1760,4,4,7,20,5.8,0.8,2.4,4580000
+Tiruvannamalai,Polur,Land,592,0,0,0,0,40,0.9,2.1,8.4,906000
+Pudukkottai,Aranthangi,Apartment,470,1543,3,3,6,30,1.3,0.9,1.2,4411000
+Sivaganga,Devakottai,Land,2966,0,0,0,0,40,3.4,5.1,4.9,4546000
+Virudhunagar,Virudhunagar Town,House,1888,3005,5,5,27,40,4.4,4.6,6.4,6639000
+Theni,Periyakulam,Land,807,0,0,0,0,15,3.7,2.6,8.5,1249000
+Tenkasi,Courtallam,Apartment,535,1199,2,2,12,60,3.1,1.7,4.4,4359000
+Ramanathapuram,Mudukulathur,Land,833,0,0,0,0,40,3.2,2.0,9.0,958000
+Nagapattinam,Kilvelur,Apartment,412,967,2,2,15,60,0.6,0.9,1.6,2467000
+Mayiladuthurai,Sirkazhi,House,1470,1169,2,2,7,30,7.1,0.5,1.4,4385000
+Thiruvarur,Nannilam,Land,881,0,0,0,0,24,2.1,5.9,6.6,1002000
+Ariyalur,Sendurai,House,2496,1690,3,3,16,15,3.2,0.2,0.5,5176000
+Perambalur,Veppanthattai,Land,1592,0,0,0,0,24,7.4,6.0,6.9,1543000
+Dharmapuri,Pennagaram,House,3029,2492,5,5,15,15,2.7,2.7,1.9,7191000
+Kallakurichi,Sankarapuram,House,1206,906,2,2,19,15,4.7,4.7,3.3,2352000
+Tirupathur,Ambur,Land,997,0,0,0,0,24,2.2,2.5,4.0,1830000
+Chennai,Anna Nagar,House,1208,1574,3,3,29,15,1.0,3.9,6.2,16758000
+Coimbatore,Race Course,Apartment,984,2214,4,4,15,15,1.6,1.9,9.6,10946000
+Madurai,Mattuthavani,Land,770,0,0,0,0,20,6.2,3.8,4.1,2734000
+Tiruchirappalli,Thillai Nagar,Land,2365,0,0,0,0,40,6.6,1.7,8.0,10287000
+Chengalpattu,Kelambakkam,Land,3093,0,0,0,0,30,4.8,5.9,5.0,12570000
+Kanchipuram,Kanchipuram Town,Land,619,0,0,0,0,40,7.1,2.3,9.3,2096000
+Thiruvallur,Thiruvallur Town,Apartment,255,831,2,2,16,20,5.2,2.7,1.7,2144000
+Salem,Ammapet,Land,3562,0,0,0,0,30,2.9,3.6,4.0,10765000
+Tiruppur,Palladam Road,Apartment,318,999,2,2,21,60,1.5,5.9,9.5,2722000
+Erode,Brough Road,House,758,1115,2,2,9,24,3.0,4.6,9.5,4446000
+Vellore,Sathuvachari,House,778,535,1,1,29,24,6.0,5.2,8.5,2675000
+The Nilgiris,Gudalur,Land,4771,0,0,0,0,40,5.0,4.5,9.8,10436000
+Thanjavur,Pattukkottai,Apartment,332,1022,2,2,6,20,5.4,3.9,6.9,2580000
+Tirunelveli,Tirunelveli Town,House,1765,2341,4,4,25,15,7.2,2.3,0.4,6973000
+Tuticorin,Bryant Nagar,Apartment,469,1151,2,2,16,24,2.8,3.9,0.6,3647000
+Krishnagiri,Krishnagiri Town,House,776,615,1,1,12,20,2.8,1.5,3.3,2873000
+Kanniyakumari,Marthandam,House,1215,2043,4,4,8,15,6.8,2.2,2.0,6262000
+Dindigul,Dindigul Town,Apartment,878,2237,4,4,14,20,6.6,5.3,7.0,5952000
+Karur,Thanthonimalai,Land,1811,0,0,0,0,60,5.3,5.5,7.3,4631000
+Namakkal,Namakkal Town,Land,3648,0,0,0,0,30,7.7,3.2,2.8,8310000
+Cuddalore,Panruti,Apartment,291,649,1,1,10,40,4.2,1.1,8.9,1519000
+Ranipet,Arcot,Apartment,546,1789,4,4,2,15,2.3,2.8,1.6,5561000
+Villupuram,Vikravandi,House,2407,1642,3,3,7,20,2.3,5.4,8.4,6027000
+Tiruvannamalai,Girivalam Path,Land,2390,0,0,0,0,15,7.9,4.0,5.1,4689000
+Pudukkottai,Alangudi,Apartment,364,1131,2,2,1,40,7.0,5.6,7.2,2874000
+Sivaganga,Karaikudi,Land,2468,0,0,0,0,20,7.1,0.3,7.0,4299000
+Virudhunagar,Sivakasi,Land,3673,0,0,0,0,15,4.2,3.9,6.8,7155000
+Theni,Theni Town,Land,823,0,0,0,0,15,6.6,1.3,4.0,1341000
+Tenkasi,Courtallam,Apartment,333,885,2,2,1,24,7.4,4.0,6.5,3001000
+Ramanathapuram,Paramakudi,House,3100,2434,4,4,3,40,5.2,1.3,3.3,8518000
+Nagapattinam,Velankanni,House,844,1191,2,2,10,15,3.8,4.6,9.2,3398000
+Mayiladuthurai,Tarangambadi,House,1549,1035,2,2,0,15,2.8,5.4,0.7,4206000
+Thiruvarur,Nannilam,Apartment,344,1146,2,2,14,24,7.0,4.3,7.1,2015000
+Ariyalur,Ariyalur Town,House,1753,1336,2,2,6,40,2.3,3.8,0.7,4833000
+Perambalur,Kunnam,Land,2390,0,0,0,0,20,3.1,4.4,5.8,2594000
+Dharmapuri,Pennagaram,Apartment,330,870,2,2,21,40,2.0,2.7,5.7,1540000
+Kallakurichi,Chinnasalem,Apartment,370,1006,2,2,2,15,3.0,2.4,6.0,2408000
+Tirupathur,Jolarpettai,Land,2441,0,0,0,0,40,2.0,0.3,1.1,3984000
+Chennai,Tambaram,House,891,1429,3,3,28,40,6.7,1.3,0.4,8483000
+Coimbatore,Race Course,Apartment,323,868,2,2,9,30,3.0,3.2,9.7,4875000
+Madurai,KK Nagar,House,2491,1664,3,3,22,30,4.9,4.7,1.2,14375000
+Tiruchirappalli,Cantonment,House,1900,1255,2,2,22,20,1.5,3.7,4.9,10669000
+Chengalpattu,Mahindra World City,House,1225,1000,2,2,1,24,2.3,1.0,8.3,7104000
+Kanchipuram,Sriperumbudur,Land,697,0,0,0,0,40,1.3,5.1,3.9,2726000
+Thiruvallur,Avadi,Land,1463,0,0,0,0,30,1.9,4.3,3.6,5741000
+Salem,Alagapuram,Apartment,403,1031,2,2,8,24,6.8,2.9,2.0,3621000
+Tiruppur,Avinashi Road,House,2417,3374,6,6,4,60,7.6,4.9,2.1,16784000
+Erode,Perundurai Road,House,1466,1055,2,2,17,40,7.4,4.8,3.9,6371000
+Vellore,Katpadi,Land,2977,0,0,0,0,40,3.1,0.2,2.0,11639000
+The Nilgiris,Ooty Town,Land,1262,0,0,0,0,30,0.8,5.3,7.5,4745000
+Thanjavur,New Bus Stand,Land,551,0,0,0,0,15,3.8,4.9,6.1,1453000
+Tirunelveli,Melapalayam,Apartment,532,1549,3,3,20,60,0.9,3.1,7.9,4008000
+Tuticorin,Kovilpatti,House,1015,755,1,1,3,40,4.7,5.2,4.3,3365000
+Krishnagiri,Hosur,Apartment,414,1328,3,3,2,60,4.2,1.0,4.9,6573000
+Kanniyakumari,Marthandam,Land,967,0,0,0,0,24,6.2,4.1,4.2,2316000
+Dindigul,Kodaikanal,Land,1236,0,0,0,0,60,3.0,1.7,7.7,3921000
+Karur,Vengamedu,House,859,659,1,1,7,15,3.4,1.8,5.6,3205000
+Namakkal,Rasipuram,Apartment,532,1489,3,3,20,40,4.1,3.4,9.7,3404000
+Cuddalore,Chidambaram,House,3063,4845,6,6,12,20,4.4,2.1,0.8,13415000
+Ranipet,Walajapet,House,2352,1783,3,3,10,24,7.7,1.1,5.8,6954000
+Villupuram,Gingee,Land,4776,0,0,0,0,30,5.1,2.0,0.6,7070000
+Tiruvannamalai,Girivalam Path,Apartment,219,628,1,1,9,15,3.8,3.1,4.1,2022000
+Pudukkottai,Iluppur,House,1544,2201,4,4,29,15,5.6,1.2,6.4,4172000
+Sivaganga,Karaikudi,House,1294,1090,2,2,0,15,7.2,4.1,2.1,4112000
+Virudhunagar,Aruppukkottai,Apartment,528,1202,2,2,11,60,7.4,0.7,1.4,3074000
+Theni,Bodinayakanur,House,3076,2271,4,4,6,40,2.9,2.7,0.7,9467000
+Tenkasi,Kadayanallur,House,1157,1812,3,3,26,15,7.5,4.3,6.0,3171000
+Ramanathapuram,Ramanathapuram Town,Apartment,256,636,1,1,18,24,7.7,3.8,9.7,1308000
+Nagapattinam,Kilvelur,Land,1466,0,0,0,0,15,7.1,2.7,5.2,1559000
+Mayiladuthurai,Kuthalam,House,1794,2589,5,5,24,15,7.7,5.9,3.6,5181000
+Thiruvarur,Thiruthuraipoondi,House,854,1304,2,2,18,24,1.3,2.3,1.0,2698000
+Ariyalur,Ariyalur Town,House,889,655,1,1,8,30,7.6,5.5,5.6,2052000
+Perambalur,Kunnam,Apartment,392,1194,2,2,9,40,2.3,4.1,7.3,2656000
+Dharmapuri,Palacode,Apartment,349,1002,2,2,6,15,0.2,3.0,4.0,2287000
+Kallakurichi,Sankarapuram,Apartment,330,1010,2,2,3,15,4.0,5.9,3.3,2155000
+Tirupathur,Vaniyambadi,Land,1006,0,0,0,0,15,5.1,4.0,5.9,1578000
+Chennai,Anna Nagar,Land,657,0,0,0,0,15,0.7,4.5,0.6,8405000
+Coimbatore,RS Puram,House,1580,1031,2,2,28,15,5.2,5.8,5.7,10365000
+Madurai,Anna Nagar,House,1235,2061,4,4,14,30,1.9,1.0,9.3,9478000
+Tiruchirappalli,Woraiyur,House,793,609,1,1,13,40,3.7,5.2,8.6,3615000
+Chengalpattu,Chengalpattu Town,Land,586,0,0,0,0,20,3.5,4.9,2.0,1996000
+Kanchipuram,Oragadam,House,2382,1760,3,3,2,15,2.2,5.9,8.9,11943000
+Thiruvallur,Ambattur,Land,975,0,0,0,0,40,0.2,1.3,7.1,4729000
+Salem,Attur,House,883,660,1,1,0,20,0.7,5.5,5.4,3463000
+Tiruppur,Kangeyam,Land,1835,0,0,0,0,15,6.2,3.1,2.4,3780000
+Erode,Perundurai Road,House,974,733,1,1,22,24,4.6,2.9,9.7,3733000
+Vellore,Sathuvachari,Apartment,427,1118,2,2,12,30,4.4,4.9,6.2,3549000
+The Nilgiris,Coonoor,House,1229,1920,3,3,16,40,3.9,1.2,5.2,7327000
+Thanjavur,Pattukkottai,Land,1008,0,0,0,0,15,1.6,1.4,3.2,1957000
+Tirunelveli,Vannarpettai,Land,1183,0,0,0,0,15,2.4,3.0,3.0,3610000
+Tuticorin,Millerpuram,Land,953,0,0,0,0,24,4.7,4.3,7.1,2328000
+Krishnagiri,Bagalur Road,Apartment,397,976,2,2,15,24,7.5,4.2,2.4,2965000
+Kanniyakumari,Vadasery,House,2983,2188,4,4,28,15,2.1,4.4,0.7,10499000
+Dindigul,Kodaikanal,House,3009,4441,6,6,14,15,5.5,5.0,3.6,13802000
+Karur,Thanthonimalai,House,972,803,1,1,21,20,1.2,0.6,0.5,3724000
+Namakkal,Namakkal Town,House,1885,1581,3,3,0,30,6.9,0.4,9.5,6942000
+Cuddalore,Chidambaram,Land,1180,0,0,0,0,30,3.3,1.1,1.1,2480000
+Ranipet,Ranipet SIPCOT,House,1550,1240,2,2,28,24,3.4,5.3,9.7,4170000
+Villupuram,Tindivanam,House,1165,824,1,1,24,20,0.9,3.2,4.1,3066000
+Tiruvannamalai,Polur,House,1198,1829,3,3,11,30,7.7,2.5,2.2,4300000
+Pudukkottai,Iluppur,Land,772,0,0,0,0,20,1.2,1.2,1.6,960000
+Sivaganga,Sivaganga Town,Land,3632,0,0,0,0,30,5.4,5.5,7.5,5243000
+Virudhunagar,Virudhunagar Town,Land,3676,0,0,0,0,40,6.8,3.9,9.6,6687000
+Theni,Theni Town,House,2971,4540,6,6,12,30,1.4,1.6,3.3,12517000
+Tenkasi,Courtallam,House,1267,1741,3,3,11,20,7.1,4.4,9.6,4959000
+Ramanathapuram,Paramakudi,House,811,641,1,1,11,20,2.1,5.7,9.5,2151000
+Nagapattinam,Vedaranyam,House,3049,4651,6,6,8,24,7.8,1.7,8.7,10893000
+Mayiladuthurai,Tarangambadi,House,3035,4383,6,6,7,60,7.2,4.8,2.9,11688000
+Thiruvarur,Nannilam,Apartment,644,1768,4,4,8,24,3.3,5.6,6.1,3452000
+Ariyalur,Jayankondam,Land,1828,0,0,0,0,24,0.4,4.2,0.4,2297000
+Perambalur,Veppanthattai,Land,4847,0,0,0,0,30,4.8,2.1,9.4,5009000
+Dharmapuri,Pennagaram,Land,1244,0,0,0,0,20,0.3,5.2,3.0,1480000
+Kallakurichi,Kallakurichi Town,Land,1589,0,0,0,0,30,1.2,4.9,0.8,2694000
+Tirupathur,Ambur,Apartment,497,1499,3,3,1,20,7.5,4.9,3.2,4462000
+Chennai,Velachery,Land,557,0,0,0,0,30,2.0,5.8,6.9,5226000
+Coimbatore,Pollachi Road,House,980,780,1,1,14,30,7.5,5.0,9.2,4086000
+Madurai,Thirunagar,Land,1060,0,0,0,0,20,1.8,4.9,6.7,3614000
+Tiruchirappalli,Woraiyur,Apartment,686,2166,4,4,6,24,2.3,4.1,8.9,7492000
+Chengalpattu,Guduvanchery,Apartment,430,988,2,2,14,60,0.4,3.3,8.0,3943000
+Kanchipuram,Walajabad,House,1165,768,1,1,24,24,3.4,1.3,0.3,4369000
+Thiruvallur,Poonamallee,Apartment,596,1501,3,3,21,30,7.5,0.6,9.3,4924000
+Salem,Fairlands,Land,829,0,0,0,0,20,4.0,4.2,7.4,3019000
+Tiruppur,Dharapuram Road,House,1781,2470,4,4,12,20,1.1,0.4,3.2,8734000
+Erode,Perundurai Road,House,1838,1251,2,2,24,20,7.3,1.4,2.2,7218000
+Vellore,Katpadi,House,1038,752,1,1,19,20,4.7,3.9,5.0,4216000
+The Nilgiris,Coonoor,Apartment,886,2189,4,4,6,20,1.5,3.9,7.8,9159000
+Thanjavur,New Bus Stand,Land,1240,0,0,0,0,24,6.9,4.2,8.3,2921000
+Tirunelveli,Vannarpettai,House,762,565,1,1,16,15,4.2,5.8,4.9,2781000
+Tuticorin,Kovilpatti,Apartment,354,1158,2,2,0,15,6.2,4.9,8.3,2836000
+Krishnagiri,Bagalur Road,House,1092,1695,3,3,5,24,5.2,5.7,9.8,6249000
+Kanniyakumari,Kanyakumari Town,House,3016,4498,6,6,10,60,3.6,4.3,2.8,17044000
+Dindigul,Kodaikanal,Land,986,0,0,0,0,20,7.8,5.8,9.8,2339000
+Karur,Thanthonimalai,House,2494,2027,4,4,21,40,2.5,6.0,3.7,9013000
+Namakkal,Tiruchengode,Land,4836,0,0,0,0,24,3.4,2.4,8.3,9879000
+Cuddalore,Manjakuppam,Apartment,478,1118,2,2,3,20,6.7,3.9,7.3,3605000
+Ranipet,Walajapet,House,2430,1851,3,3,9,30,2.4,5.0,0.4,7629000
+Villupuram,Gingee,Land,680,0,0,0,0,60,0.8,4.7,2.0,1144000
+Tiruvannamalai,Arni,Land,1571,0,0,0,0,60,3.9,2.3,0.9,2820000
+Pudukkottai,Aranthangi,Land,1772,0,0,0,0,15,6.4,5.6,6.7,2195000
+Sivaganga,Devakottai,Land,1454,0,0,0,0,40,6.2,4.1,3.5,2128000
+Virudhunagar,Sivakasi,House,1877,1289,2,2,15,30,4.8,1.4,3.4,6050000
+Theni,Periyakulam,Land,4877,0,0,0,0,20,3.6,1.1,0.4,7663000
+Tenkasi,Tenkasi Town,Land,2453,0,0,0,0,15,7.5,3.5,7.6,3797000
+Ramanathapuram,Mudukulathur,House,1575,2193,4,4,25,40,7.6,3.0,1.0,4356000
+Nagapattinam,Velankanni,Land,1897,0,0,0,0,60,3.2,4.6,4.8,3953000
+Mayiladuthurai,Tarangambadi,House,2496,3941,6,6,9,30,2.9,5.1,9.4,9314000
+Thiruvarur,Thiruvarur Town,House,2498,1714,3,3,3,30,2.8,1.3,9.6,6718000
+Ariyalur,Jayankondam,Land,2419,0,0,0,0,15,2.9,0.3,3.7,3022000
+Perambalur,Alathur,Apartment,676,1831,4,4,9,24,3.9,4.3,0.3,3726000
+Dharmapuri,Pennagaram,House,857,1246,2,2,11,24,4.7,3.6,9.3,2812000
+Kallakurichi,Kallakurichi Town,Land,1270,0,0,0,0,24,0.5,2.6,3.7,2026000
+Tirupathur,Jolarpettai,Apartment,356,824,2,2,18,40,3.5,1.3,4.8,1864000
+Chennai,Adyar,House,1869,2563,5,5,11,30,1.9,1.4,7.0,28490000
+Coimbatore,Saravanampatti,Land,830,0,0,0,0,30,5.5,2.7,2.6,3452000
+Madurai,Thirunagar,House,1222,900,2,2,9,40,6.8,4.6,6.2,5961000
+Tiruchirappalli,Srirangam,Apartment,332,849,2,2,12,24,6.0,2.0,2.8,3109000
+Chengalpattu,Kelambakkam,House,1298,902,2,2,28,40,2.1,4.3,8.6,6770000
+Kanchipuram,Walajabad,Land,987,0,0,0,0,40,6.1,5.1,7.1,2526000
+Thiruvallur,Gummidipoondi,Land,1297,0,0,0,0,30,1.2,4.4,7.3,3333000
+Salem,Attur,House,976,1658,3,3,24,40,4.7,5.6,1.3,4496000
+Tiruppur,Kumaran Road,Land,1827,0,0,0,0,20,1.1,3.0,0.7,7028000
+Erode,Bhavani,Land,3099,0,0,0,0,24,5.1,4.7,3.9,6206000
+Vellore,Gandhi Nagar,Land,1547,0,0,0,0,15,0.5,1.8,4.5,5233000
+The Nilgiris,Coonoor,House,2441,1966,4,4,6,20,4.6,5.0,1.7,12485000
+Thanjavur,Pattukkottai,Land,1234,0,0,0,0,30,6.9,3.3,6.1,2369000
+Tirunelveli,Tirunelveli Town,Apartment,379,1118,2,2,11,40,7.5,5.8,1.1,3398000
+Tuticorin,Bryant Nagar,Land,3690,0,0,0,0,24,3.3,1.5,1.0,9859000
+Krishnagiri,Bagalur Road,Land,958,0,0,0,0,20,1.7,2.6,9.3,2965000
+Kanniyakumari,Vadasery,Land,627,0,0,0,0,24,1.6,2.6,6.7,1796000
+Dindigul,Oddanchatram,House,1588,2085,4,4,25,30,4.1,4.2,8.1,5091000
+Karur,Karur Town,House,789,1232,2,2,20,20,4.6,1.8,7.6,3563000
+Namakkal,Paramathi Velur,House,1203,1592,3,3,7,24,0.7,1.7,9.9,4680000
+Cuddalore,Chidambaram,Apartment,634,1810,4,4,14,20,1.5,3.4,9.5,4725000
+Ranipet,Arcot,Land,584,0,0,0,0,20,4.3,1.1,8.0,944000
+Villupuram,Gingee,House,1000,743,1,1,2,15,1.9,5.3,2.5,2773000
+Tiruvannamalai,Girivalam Path,House,1559,1162,2,2,19,30,6.3,2.3,8.2,4606000
+Pudukkottai,Aranthangi,Land,570,0,0,0,0,60,0.6,1.8,3.9,1044000
+Sivaganga,Sivaganga Town,Apartment,301,990,2,2,8,60,4.7,4.7,8.2,2930000
+Virudhunagar,Virudhunagar Town,Land,4754,0,0,0,0,40,2.5,0.6,9.7,8678000
+Theni,Periyakulam,Apartment,281,666,1,1,13,60,6.4,1.9,8.8,1797000
+Tenkasi,Sankarankovil,House,1576,1106,2,2,3,40,3.8,4.7,1.3,4412000
+Ramanathapuram,Rameswaram,Apartment,911,2179,4,4,15,15,3.2,3.9,2.5,5804000
+Nagapattinam,Kilvelur,House,1837,1472,3,3,9,15,1.6,2.0,0.7,4845000
+Mayiladuthurai,Sirkazhi,Apartment,262,833,2,2,2,30,2.1,1.3,5.9,2342000
+Thiruvarur,Thiruvarur Town,Land,3656,0,0,0,0,30,7.7,0.4,7.1,5712000
+Ariyalur,Ariyalur Town,House,1159,1939,4,4,19,15,3.7,0.5,8.3,3838000
+Perambalur,Perambalur Town,House,1178,806,1,1,4,40,5.0,4.2,2.0,3369000
+Dharmapuri,Pennagaram,House,1224,823,1,1,5,20,1.9,2.8,1.9,2806000
+Kallakurichi,Sankarapuram,House,999,1299,2,2,17,24,4.8,3.9,8.5,2969000
+Tirupathur,Ambur,Apartment,564,1324,3,3,15,24,2.6,5.3,8.4,3333000
+Chennai,OMR Sholinganallur,Apartment,618,1538,3,3,16,15,2.3,0.3,1.9,8747000
+Coimbatore,RS Puram,House,1796,1395,3,3,6,24,1.7,4.2,5.1,13223000
+Madurai,Thirunagar,House,1531,2088,4,4,11,30,2.0,1.3,9.2,8995000
+Tiruchirappalli,Thillai Nagar,House,957,1463,3,3,29,30,2.9,0.7,8.2,5941000
+Chengalpattu,Kelambakkam,Land,2405,0,0,0,0,15,2.7,5.2,9.3,9130000
+Kanchipuram,Oragadam,Land,2989,0,0,0,0,60,5.7,2.5,4.5,12433000
+Thiruvallur,Ambattur,Apartment,563,1808,4,4,21,60,2.5,4.6,2.0,7300000
+Salem,Attur,Land,807,0,0,0,0,60,4.5,0.8,2.3,2247000
+Tiruppur,Avinashi Road,Land,966,0,0,0,0,40,4.4,5.1,7.1,3663000
+Erode,Perundurai Road,Land,1825,0,0,0,0,20,0.9,5.0,7.9,5820000
+Vellore,Katpadi,House,1552,1011,2,2,24,40,1.4,2.7,4.3,6950000
+The Nilgiris,Kotagiri,Land,950,0,0,0,0,40,0.7,2.0,3.3,3057000
+Thanjavur,Pattukkottai,Land,3012,0,0,0,0,40,7.3,3.1,6.5,6143000
+Tirunelveli,Melapalayam,Apartment,559,1359,3,3,19,30,5.2,1.8,8.7,3121000
+Tuticorin,Bryant Nagar,Land,2387,0,0,0,0,60,1.6,3.7,7.2,6821000
+Krishnagiri,Bagalur Road,Land,1586,0,0,0,0,24,5.6,0.5,1.9,4728000
+Kanniyakumari,Nagercoil,Land,773,0,0,0,0,30,7.5,5.5,5.8,2252000
+Dindigul,Oddanchatram,Land,4884,0,0,0,0,30,4.8,3.6,6.2,7202000
+Karur,Vengamedu,House,1558,1242,2,2,23,20,1.1,3.4,0.9,5020000
+Namakkal,Namakkal Town,Land,1289,0,0,0,0,24,7.5,4.5,5.5,2636000
+Cuddalore,Manjakuppam,Land,3610,0,0,0,0,60,0.6,4.9,2.9,9750000
+Ranipet,Ranipet SIPCOT,Apartment,435,1044,2,2,19,40,5.6,5.6,8.5,2564000
+Villupuram,Vikravandi,House,1008,767,1,1,28,60,3.6,5.0,7.6,2387000
+Tiruvannamalai,Arni,House,879,591,1,1,20,20,1.9,3.0,9.0,2257000
+Pudukkottai,Iluppur,Land,750,0,0,0,0,30,1.0,2.7,3.3,1026000
+Sivaganga,Sivaganga Town,Land,4789,0,0,0,0,40,6.4,1.4,2.5,7567000
+Virudhunagar,Virudhunagar Town,Land,3672,0,0,0,0,20,3.8,3.7,8.6,6094000
+Theni,Theni Town,House,3044,4160,6,6,20,30,4.0,0.8,0.7,11914000
+Tenkasi,Tenkasi Town,Apartment,702,2212,4,4,16,24,2.1,0.6,1.5,6314000
+Ramanathapuram,Paramakudi,Apartment,520,1304,3,3,5,30,4.7,3.3,2.7,3602000
+Nagapattinam,Nagapattinam Town,Apartment,653,1828,4,4,5,60,1.4,2.5,3.9,6792000
+Mayiladuthurai,Kuthalam,House,1894,2585,5,5,10,15,1.3,2.8,3.3,6330000
+Thiruvarur,Thiruthuraipoondi,House,1098,1437,3,3,8,60,5.2,4.6,7.5,3851000
+Ariyalur,Jayankondam,Apartment,877,2233,4,4,15,30,3.5,5.9,3.3,4523000
+Perambalur,Perambalur Town,House,1840,3018,5,5,9,40,3.8,4.2,5.1,7540000
+Dharmapuri,Dharmapuri Town,Apartment,318,862,2,2,9,20,6.5,4.9,8.5,2266000
+Kallakurichi,Sankarapuram,Land,2424,0,0,0,0,60,4.7,4.9,1.3,3285000
+Tirupathur,Tirupathur Town,Land,3650,0,0,0,0,24,0.3,3.7,6.7,6747000
+Chennai,Anna Nagar,Apartment,311,1018,2,2,12,15,6.7,5.9,1.9,7043000
+Coimbatore,Saravanampatti,Apartment,493,1305,3,3,7,15,6.8,1.2,5.5,4178000
+Madurai,Thirunagar,House,1288,996,2,2,23,20,7.0,4.9,3.5,5285000
+Tiruchirappalli,Thillai Nagar,House,1544,2036,4,4,6,30,7.9,1.6,1.7,10358000
+Chengalpattu,Mahindra World City,House,1841,1203,2,2,30,60,3.3,3.6,8.7,10399000
+Kanchipuram,Walajabad,Land,3625,0,0,0,0,40,2.2,3.5,8.3,10219000
+Thiruvallur,Gummidipoondi,Land,3670,0,0,0,0,30,7.3,5.5,6.6,7974000
+Salem,Fairlands,Land,762,0,0,0,0,60,6.1,2.7,8.9,3154000
+Tiruppur,Palladam Road,Land,3020,0,0,0,0,24,1.2,3.7,0.7,9024000
+Erode,Gobichettipalayam,House,846,681,1,1,3,30,6.6,2.4,3.2,3176000
+Vellore,Sathuvachari,House,2995,2458,4,4,3,30,7.0,1.0,9.3,13065000
+The Nilgiris,Kotagiri,Land,1577,0,0,0,0,60,5.3,1.9,8.0,5066000
+Thanjavur,Pattukkottai,Land,4861,0,0,0,0,24,5.5,2.1,6.1,9158000
+Tirunelveli,Palayamkottai,Apartment,283,827,2,2,11,20,4.4,2.0,5.0,2809000
+Tuticorin,Bryant Nagar,House,2397,4008,6,6,2,40,0.6,4.5,4.1,15201000
+Krishnagiri,Denkanikottai,Land,2419,0,0,0,0,60,1.3,5.8,5.1,5299000
+Kanniyakumari,Vadasery,House,996,708,1,1,21,40,2.7,4.1,5.7,4165000
+Dindigul,Palani,House,1544,1142,2,2,1,24,1.0,0.9,5.2,5439000
+Karur,Thanthonimalai,House,1566,1165,2,2,24,60,0.6,2.0,1.2,5922000
+Namakkal,Tiruchengode,House,3025,2443,4,4,14,20,2.5,5.3,7.4,9461000
+Cuddalore,Chidambaram,House,1802,1254,2,2,16,40,3.8,1.7,8.5,5514000
+Ranipet,Arcot,Land,1211,0,0,0,0,40,1.9,0.7,7.9,2440000
+Villupuram,Tindivanam,House,3092,2501,5,5,15,15,4.2,3.1,8.9,8405000
+Tiruvannamalai,Tiruvannamalai Town,Land,981,0,0,0,0,40,3.6,2.0,0.9,2004000
+Pudukkottai,Aranthangi,House,3081,2318,4,4,27,60,1.9,2.1,2.5,7426000
+Sivaganga,Manamadurai,House,2472,1794,3,3,5,20,2.5,5.2,5.1,6258000
+Virudhunagar,Aruppukkottai,House,1100,771,1,1,12,15,7.9,1.5,8.2,2582000
+Theni,Cumbum,Land,559,0,0,0,0,24,0.6,3.6,6.0,786000
+Tenkasi,Sankarankovil,House,2437,1927,4,4,17,40,0.3,5.5,8.4,6321000
+Ramanathapuram,Paramakudi,Apartment,552,1339,3,3,21,20,5.3,2.5,7.4,2550000
+Nagapattinam,Vedaranyam,House,3075,2435,4,4,11,30,1.5,5.5,3.9,7722000
+Mayiladuthurai,Sirkazhi,Apartment,356,866,2,2,14,60,1.1,3.6,2.0,2497000
+Thiruvarur,Thiruvarur Town,Apartment,801,2170,4,4,10,24,4.3,1.3,6.2,6163000
+Ariyalur,Sendurai,Apartment,435,1164,2,2,5,24,7.4,4.9,8.0,2226000
+Perambalur,Alathur,Apartment,441,1177,2,2,13,15,0.8,4.4,6.5,2292000
+Dharmapuri,Dharmapuri Town,Apartment,373,845,2,2,10,40,2.1,5.9,5.1,2517000
+Kallakurichi,Kallakurichi Town,House,1792,2648,5,5,18,40,5.3,5.2,8.5,5939000
+Tirupathur,Vaniyambadi,Land,1772,0,0,0,0,30,7.4,3.6,2.4,2894000
+Chennai,Tambaram,Land,631,0,0,0,0,40,4.4,0.3,7.3,4291000
+Coimbatore,Pollachi Road,House,1770,1489,3,3,17,60,6.0,0.9,2.6,8801000
+Madurai,Thirunagar,Apartment,437,1202,2,2,18,24,1.2,5.2,3.7,3124000
+Tiruchirappalli,Woraiyur,Land,622,0,0,0,0,40,6.4,5.2,7.3,1998000
+Chengalpattu,Guduvanchery,Land,3677,0,0,0,0,60,3.8,2.5,9.1,15052000
+Kanchipuram,Walajabad,Land,4852,0,0,0,0,30,0.8,4.2,5.2,13917000
+Thiruvallur,Ambattur,House,1260,978,2,2,9,40,0.7,0.2,3.5,7878000
+Salem,Alagapuram,Land,3095,0,0,0,0,24,6.9,5.0,2.6,9991000
+Tiruppur,Palladam Road,Apartment,222,694,1,1,16,15,1.0,1.9,4.1,1997000
+Erode,Gobichettipalayam,House,3046,2188,4,4,7,30,0.4,1.1,6.1,11236000
+Vellore,Gudiyatham,Land,758,0,0,0,0,24,2.2,4.9,6.9,1534000
+The Nilgiris,Gudalur,Apartment,556,1312,3,3,1,24,5.1,1.4,5.5,3748000
+Thanjavur,Medical College Road,Land,1152,0,0,0,0,60,4.6,0.2,5.1,3793000
+Tirunelveli,Tirunelveli Town,House,1216,1801,3,3,16,30,1.2,5.2,8.8,5953000
+Tuticorin,Bryant Nagar,House,857,601,1,1,24,20,7.4,3.5,5.9,2860000
+Krishnagiri,Hosur,House,1880,1323,2,2,10,20,4.1,4.6,3.0,8711000
+Kanniyakumari,Marthandam,Land,2984,0,0,0,0,60,2.0,5.0,3.5,9135000
+Dindigul,Dindigul Town,House,1780,2853,5,5,26,20,0.4,5.8,8.1,7439000
+Karur,Karur Town,Apartment,326,874,2,2,17,15,1.8,5.7,6.0,2420000
+Namakkal,Rasipuram,Apartment,669,2217,4,4,8,20,5.9,1.4,3.1,5459000
+Cuddalore,Manjakuppam,House,1857,2552,5,5,4,40,7.3,5.7,3.7,8596000
+Ranipet,Walajapet,Land,1009,0,0,0,0,20,7.8,5.6,1.0,1646000
+Villupuram,Villupuram Town,House,1166,922,2,2,15,24,3.7,1.0,2.9,3619000
+Tiruvannamalai,Polur,Land,3569,0,0,0,0,20,1.4,2.4,7.9,4825000
+Pudukkottai,Iluppur,House,3020,2244,4,4,18,24,1.0,3.9,1.7,7033000
+Sivaganga,Manamadurai,Land,1196,0,0,0,0,30,7.9,5.2,5.9,1348000
+Virudhunagar,Sivakasi,Apartment,410,1132,2,2,3,24,6.4,1.3,0.4,4066000
+Theni,Theni Town,Land,1162,0,0,0,0,24,3.2,2.7,7.0,2098000
+Tenkasi,Courtallam,House,958,686,1,1,25,30,5.6,1.2,9.4,2495000
+Ramanathapuram,Mudukulathur,House,1757,1305,2,2,19,15,4.7,1.3,9.6,3455000
+Nagapattinam,Nagapattinam Town,Land,556,0,0,0,0,20,1.3,5.7,5.8,943000
+Mayiladuthurai,Sirkazhi,House,991,684,1,1,26,15,1.7,4.7,6.6,2148000
+Thiruvarur,Thiruvarur Town,House,980,798,1,1,10,30,7.1,4.0,5.1,2840000
+Ariyalur,Sendurai,House,2967,1932,4,4,8,15,8.0,0.8,1.9,5775000
+Perambalur,Alathur,Land,997,0,0,0,0,20,6.6,4.6,3.1,983000
+Dharmapuri,Dharmapuri Town,House,1171,932,2,2,29,15,1.3,1.3,9.1,2847000
+Kallakurichi,Kallakurichi Town,House,1046,723,1,1,5,24,6.0,2.8,8.5,2746000
+Tirupathur,Vaniyambadi,Land,3026,0,0,0,0,20,7.4,2.9,1.1,4887000

@@ -1,0 +1,477 @@
+/* ==========================================================================
+   THALAIVAR LAND & HOUSE PRICE PREDICTOR — MASS CINEMA POSTER THEME
+   Palette: Deep Black (#09090b), Mass Gold (#ffd700), Superstar Red (#e50914)
+   ========================================================================== */
+
+:root {
+  --bg-dark: #09090b;
+  --bg-card: #131318;
+  --bg-input: #1c1c24;
+  --gold: #ffd700;
+  --gold-dim: #d4a017;
+  --red: #e50914;
+  --red-dark: #a8060f;
+  --text-main: #f5f5f7;
+  --text-muted: #a1a1aa;
+  --border-gold: rgba(255, 215, 0, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top center, #1b1014 0%, var(--bg-dark) 55%);
+  color: var(--text-main);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Subtle Film-Reel Sprocket Border */
+.film-strip {
+  height: 18px;
+  background-color: #050507;
+  border-top: 2px solid var(--gold-dim);
+  border-bottom: 2px solid var(--gold-dim);
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 14px,
+    rgba(255, 215, 0, 0.45) 14px,
+    rgba(255, 215, 0, 0.45) 26px
+  );
+  background-size: 40px 8px;
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+/* Hero Section */
+.hero {
+  padding: 1.25rem 1.5rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border-gold);
+  background: linear-gradient(180deg, rgba(229, 9, 20, 0.14) 0%, rgba(9, 9, 11, 0) 100%);
+}
+
+.hero-top-bar {
+  max-width: 1280px;
+  margin: 0 auto 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.badge-pill {
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 1.5px;
+  font-size: 0.78rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  border-radius: 999px;
+  background: rgba(255, 215, 0, 0.08);
+}
+
+.lang-btn {
+  background: var(--bg-input);
+  color: var(--gold);
+  border: 1px solid var(--border-gold);
+  padding: 0.35rem 0.85rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.lang-btn:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+.thalaivar-emblem {
+  margin: 0 auto 0.35rem;
+  filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.45));
+}
+
+.hero-title {
+  font-family: "Bebas Neue", "Oswald", sans-serif;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  letter-spacing: 3px;
+  background: linear-gradient(90deg, #fff5b8, var(--gold), #ff9900);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 4px 25px rgba(255, 215, 0, 0.2);
+}
+
+.hero-tagline {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.2rem;
+  color: var(--red);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 0.2rem;
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  margin-top: 0.35rem;
+}
+
+/* Main Layout */
+.container {
+  max-width: 1280px;
+  margin: 1.75rem auto;
+  padding: 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.grid-main {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 1.5rem;
+}
+
+.grid-bottom {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1.5rem;
+}
+
+.side-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  gap: 0.5rem;
+}
+
+.card-header h2 {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+
+.card-hint {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.selected-chip {
+  background: var(--red);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+/* Map */
+.map-box {
+  height: 430px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  background: #0d0d12;
+  z-index: 1;
+}
+
+/* Form */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  margin-bottom: 0.9rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: var(--bg-input);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 0.92rem;
+  transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(255, 215, 0, 0.2);
+}
+
+.split-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+/* Predict Button + Sunglasses Flip Animation */
+.btn-predict {
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.95rem 1.25rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold) 0%, #ff9d00 100%);
+  color: #09090b;
+  font-family: "Bebas Neue", "Oswald", sans-serif;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  box-shadow: 0 0 20px rgba(255, 215, 0, 0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-predict:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 32px rgba(255, 215, 0, 0.8);
+}
+
+.btn-predict .glasses-flip {
+  display: inline-block;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-predict:hover .glasses-flip,
+.btn-predict.flipping .glasses-flip {
+  transform: rotate(360deg) scale(1.25);
+}
+
+/* Alert Error */
+.alert-error {
+  background: rgba(229, 9, 20, 0.18);
+  border: 1px solid var(--red);
+  color: #ffb3b8;
+  padding: 0.65rem 0.85rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 0.9rem;
+}
+
+/* Movie Title Card Result */
+.result-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #16090c 0%, #141419 55%, #1c1505 100%);
+  border: 2px solid var(--gold);
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.25);
+}
+
+.result-card.spark-animate {
+  animation: sparkPop 0.65s ease-out;
+}
+
+@keyframes sparkPop {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 rgba(255, 215, 0, 0);
+  }
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 55px rgba(255, 215, 0, 0.75);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.25);
+  }
+}
+
+.result-kicker {
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 3px;
+  color: var(--red);
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.result-main {
+  font-family: "Bebas Neue", "Oswald", sans-serif;
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.result-amount {
+  color: var(--gold);
+  text-shadow: 0 0 18px rgba(255, 215, 0, 0.55);
+}
+
+.result-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-top: 1.15rem;
+}
+
+.meta-box {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 10px;
+  padding: 0.65rem;
+}
+
+.meta-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.meta-box strong {
+  color: var(--gold);
+  font-size: 1rem;
+}
+
+/* Chart */
+.chart-wrap {
+  height: 330px;
+  position: relative;
+}
+
+/* History */
+.history-list {
+  list-style: none;
+  max-height: 190px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--bg-input);
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border-left: 3px solid var(--gold);
+  font-size: 0.82rem;
+}
+
+.history-price {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.btn-small-danger {
+  background: transparent;
+  border: 1px solid var(--red);
+  color: #ff7a82;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.78rem;
+}
+
+.btn-small-danger:hover {
+  background: var(--red);
+  color: #fff;
+}
+
+/* Retrain */
+.retrain-controls {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.retrain-controls input[type="file"] {
+  flex: 1;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.btn-gold-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 0.5rem 0.95rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-gold-outline:hover {
+  background: var(--gold);
+  color: #000;
+}
+
+.retrain-status {
+  margin-top: 0.65rem;
+  font-size: 0.82rem;
+  color: #86efac;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .grid-main,
+  .grid-bottom {
+    grid-template-columns: 1fr;
+  }
+  .result-meta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

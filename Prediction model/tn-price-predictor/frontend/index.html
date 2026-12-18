@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THALAIVAR PRICE PREDICTOR – Tamil Nadu</title>
+
+  <!-- Google Fonts: Bebas Neue, Oswald & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Leaflet.js CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+
+  <!-- Custom Thalaivar Styles -->
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- Top Film-Reel Border -->
+  <div class="film-strip" aria-hidden="true"></div>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-top-bar">
+      <div class="badge-pill" data-i18n="badge">TAMIL NADU • 38 DISTRICTS</div>
+      <button id="langToggle" class="lang-btn" type="button" title="Switch Language">
+        🌐 தமிழ் / EN
+      </button>
+    </div>
+
+    <div class="hero-content">
+      <!-- Original SVG Art: Star + Classic Sunglasses Silhouette -->
+      <div class="thalaivar-emblem" aria-hidden="true">
+        <svg viewBox="0 0 140 70" width="120" height="60" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff3b0" />
+              <stop offset="50%" stop-color="#ffd700" />
+              <stop offset="100%" stop-color="#d48800" />
+            </linearGradient>
+          </defs>
+          <!-- Star behind sunglasses -->
+          <polygon
+            points="70,2 76,18 93,18 79,28 84,44 70,34 56,44 61,28 47,18 64,18"
+            fill="#e50914"
+            opacity="0.9"
+          />
+          <!-- Sunglasses frame -->
+          <path
+            d="M12,26 L128,26 L124,36 C122,50 110,58 96,58 C82,58 76,49 74,38 L66,38 C64,49 58,58 44,58 C30,58 18,50 16,36 Z"
+            fill="#0b0b0e"
+            stroke="url(#goldGrad)"
+            stroke-width="3.5"
+          />
+          <!-- Lens shine -->
+          <line x1="25" y1="33" x2="38" y2="50" stroke="#ffd700" stroke-width="2" opacity="0.55" />
+          <line x1="85" y1="33" x2="98" y2="50" stroke="#ffd700" stroke-width="2" opacity="0.55" />
+        </svg>
+      </div>
+
+      <h1 class="hero-title" data-i18n="title">THALAIVAR PRICE PREDICTOR</h1>
+      <p class="hero-tagline" data-i18n="tagline">
+        "Style-a Predict Pannu, Mass-a Invest Pannu"
+      </p>
+      <p class="hero-sub" data-i18n="subtitle">
+        Instant Land, House &amp; Apartment Valuation Across All 38 Districts of Tamil Nadu
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Main 2-Column Workspace: Map + Prediction Form -->
+    <section class="grid-main">
+      <!-- Left: Interactive Tamil Nadu Map -->
+      <div class="card map-card">
+        <div class="card-header">
+          <h2 data-i18n="mapTitle">1. PICK LOCATION ON TAMIL NADU MAP</h2>
+          <span class="selected-chip" id="mapSelectedBadge">Chennai</span>
+        </div>
+        <p class="card-hint" data-i18n="mapHint">
+          Hover over a district to see avg ₹/sq ft. Click to select it!
+        </p>
+        <div id="tnMap" class="map-box"></div>
+      </div>
+
+      <!-- Right: Property Details Form -->
+      <div class="card form-card">
+        <div class="card-header">
+          <h2 data-i18n="formTitle">2. ENTER PROPERTY DETAILS</h2>
+        </div>
+
+        <form id="predictForm" novalidate>
+          <!-- Error Banner -->
+          <div id="formError" class="alert-error hidden" role="alert"></div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="districtSelect" data-i18n="lblDistrict">District</label>
+              <select id="districtSelect" name="district" required></select>
+            </div>
+            <div class="form-group">
+              <label for="areaSelect" data-i18n="lblArea">Area / Locality</label>
+              <select id="areaSelect" name="area" required></select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="propertyType" data-i18n="lblPropType">Property Type</label>
+              <select id="propertyType" name="property_type">
+                <option value="House">House</option>
+                <option value="Land">Land</option>
+                <option value="Apartment">Apartment</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="landArea" data-i18n="lblLandArea">Land / UDS Area (sq ft)</label>
+              <input
+                type="number"
+                id="landArea"
+                name="land_area_sqft"
+                value="1200"
+                min="200"
+                max="100000"
+                required
+              />
+            </div>
+          </div>
+
+          <div class="form-row" id="buildingRow">
+            <div class="form-group">
+              <label for="builtUpArea" data-i18n="lblBuiltUp">Built-up Area (sq ft)</label>
+              <input
+                type="number"
+                id="builtUpArea"
+                name="built_up_sqft"
+                value="1000"
+                min="0"
+                max="50000"
+              />
+            </div>
+            <div class="form-group split-2">
+              <div>
+                <label for="bedrooms" data-i18n="lblBedrooms">Bedrooms</label>
+                <input type="number" id="bedrooms" name="bedrooms" value="2" min="0" max="15" />
+              </div>
+              <div>
+                <label for="bathrooms" data-i18n="lblBathrooms">Bathrooms</label>
+                <input type="number" id="bathrooms" name="bathrooms" value="2" min="0" max="15" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group split-2">
+              <div>
+                <label for="ageYears" data-i18n="lblAge">Age (Years)</label>
+                <input type="number" id="ageYears" name="age_years" value="5" min="0" max="100" />
+              </div>
+              <div>
+                <label for="roadWidth" data-i18n="lblRoad">Road (ft)</label>
+                <input type="number" id="roadWidth" name="road_width_ft" value="30" min="5" max="200" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="busDist" data-i18n="lblBus">Bus Stand Distance (km)</label>
+              <input
+                type="number"
+                id="busDist"
+                name="near_bus_stand_km"
+                value="1.5"
+                step="0.5"
+                min="0"
+                max="50"
+              />
+            </div>
+          </div>
+
+          <button id="predictBtn" class="btn-predict" type="submit">
+            <span class="glasses-flip" aria-hidden="true">🕶️</span>
+            <span data-i18n="btnPredict">PREDICT PRICE</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Movie Title Card Result Section -->
+    <section id="resultSection" class="result-card hidden" aria-live="polite">
+      <div class="spark-overlay" aria-hidden="true"></div>
+      <div class="result-kicker" data-i18n="resKicker">SUPERSTAR VALUATION REPORT</div>
+      <div class="result-main">
+        <span data-i18n="resPrefix">ESTIMATED PRICE:</span>
+        <span id="resEstimate" class="result-amount">₹ 0 Lakhs</span>
+      </div>
+      <div class="result-meta">
+        <div class="meta-box">
+          <span class="meta-label" data-i18n="resRangeLbl">Expected Range (±10%)</span>
+          <strong id="resRange">-</strong>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label" data-i18n="resSqftLbl">Price per Sq Ft</span>
+          <strong id="resSqft">-</strong>
+        </div>
+        <div class="meta-box">
+          <span class="meta-label" data-i18n="resLocLbl">Selected Location</span>
+          <strong id="resLocation">-</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chart & History Grid -->
+    <section class="grid-bottom">
+      <!-- District Comparison Chart -->
+      <div class="card chart-card">
+        <div class="card-header">
+          <h2 data-i18n="chartTitle">DISTRICT PRICE COMPARISON (AVG ₹ / SQ FT)</h2>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="districtChart"></canvas>
+        </div>
+      </div>
+
+      <!-- Prediction History & Model Retrain -->
+      <div class="side-stack">
+        <!-- Prediction History -->
+        <div class="card history-card">
+          <div class="card-header">
+            <h2 data-i18n="histTitle">RECENT PREDICTIONS</h2>
+            <button id="clearHistoryBtn" class="btn-small-danger" type="button" data-i18n="btnClear">
+              Clear
+            </button>
+          </div>
+          <ul id="historyList" class="history-list"></ul>
+        </div>
+
+        <!-- One-Click Retrain Model -->
+        <div class="card retrain-card">
+          <div class="card-header">
+            <h2 data-i18n="retrainTitle">RETRAIN MODEL (CSV)</h2>
+          </div>
+          <p class="card-hint" data-i18n="retrainHint">
+            Upload your own Tamil Nadu property CSV to retrain the ML model in one click.
+          </p>
+          <div class="retrain-controls">
+            <input type="file" id="csvUpload" accept=".csv" />
+            <button id="retrainBtn" class="btn-gold-outline" type="button" data-i18n="btnRetrain">
+              Retrain Model
+            </button>
+          </div>
+          <div id="retrainStatus" class="retrain-status"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Bottom Film-Reel Border -->
+  <div class="film-strip" aria-hidden="true"></div>
+
+  <footer class="footer">
+    <p data-i18n="footerNote">
+      Note: Bundled dataset (2,014 rows) is synthetic sample data for demonstration. Upload your own CSV anytime to retrain!
+    </p>
+  </footer>
+
+  <!-- Leaflet.js & Chart.js CDNs -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
